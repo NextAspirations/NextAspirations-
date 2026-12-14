@@ -1,0 +1,2867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Next Aspirations — Ashoknagar Govt. Exam Coaching Hub</title>
+  <meta name="description" content="Structured classroom coaching in Ashoknagar, North 24 Parganas for WBCS, WBPSC Clerkship, WBP & KP Police, SSC, and Railways — with automated daily current affairs, CBT mocks, and free study materials." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ea580c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='800' font-size='28'%3ENA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #fffbf5;
+      --bg-warm: #f6efe4;
+      --bg-surface: #ffffff;
+      --bg-ink: #0f1d3a;
+      --bg-ink-soft: #18294d;
+      --text-main: #13203b;
+      --text-body: #3e4c66;
+      --text-muted: #64748b;
+      --text-on-dark: #f8fafc;
+      --text-on-dark-muted: #cbd5e1;
+      --border-soft: rgba(19, 32, 59, 0.1);
+      --border-strong: rgba(19, 32, 59, 0.18);
+
+      /* Vibrant Academic Palette */
+      --saffron: #ea580c;
+      --saffron-dark: #c2410c;
+      --saffron-soft: #fff1e6;
+      --cobalt: #1d4ed8;
+      --cobalt-dark: #1e40af;
+      --cobalt-soft: #eff6ff;
+      --emerald: #059669;
+      --emerald-dark: #047857;
+      --emerald-soft: #ecfdf5;
+      --teal: #0d9488;
+      --teal-soft: #f0fdfa;
+      --crimson: #e11d48;
+      --crimson-soft: #fff1f2;
+      --amber: #d97706;
+      --amber-soft: #fef9c3;
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 2px 10px rgba(15, 29, 58, 0.05);
+      --shadow-md: 0 12px 30px rgba(15, 29, 58, 0.08);
+      --shadow-lg: 0 20px 48px rgba(15, 29, 58, 0.12);
+      --nav-height: 70px;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Bengali", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ==================== TOP COLOR RIBBON ==================== */
+    .top-ribbon {
+      height: 5px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--saffron) 0%, var(--amber) 25%, var(--emerald) 55%, var(--cobalt) 80%, var(--crimson) 100%);
+    }
+
+    /* ==================== STICKY NAVBAR (ZERO CRAMPING / ZERO OVERLAP) ==================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 251, 245, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+      box-shadow: 0 2px 14px rgba(15, 29, 58, 0.04);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: var(--nav-height);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      flex-shrink: 0;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--saffron), var(--amber));
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: -0.02em;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      white-space: nowrap;
+    }
+
+    .brand-name span {
+      color: var(--saffron);
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-body);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .nav-btn:hover {
+      background: var(--bg-warm);
+      color: var(--text-main);
+    }
+
+    .nav-btn.active {
+      background: var(--saffron-soft);
+      color: var(--saffron-dark);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      background: var(--bg-warm);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-body);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 9px;
+      border-radius: 7px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--saffron);
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(234, 88, 12, 0.25);
+    }
+
+    .btn-wa-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--emerald);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 14px;
+      border-radius: 10px;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
+      transition: transform 0.15s ease, background 0.15s ease;
+      flex-shrink: 0;
+    }
+
+    .btn-wa-nav:hover {
+      background: var(--emerald-dark);
+      transform: translateY(-1px);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--text-main);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-strong);
+      padding: 14px 20px 18px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-nav-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .mobile-nav-list .nav-btn {
+      text-align: left;
+      background: var(--bg-page);
+      border: 1px solid var(--border-soft);
+      padding: 11px 13px;
+    }
+
+    .mobile-nav-list .nav-btn.active {
+      background: var(--saffron-soft);
+      border-color: rgba(234, 88, 12, 0.35);
+      color: var(--saffron-dark);
+    }
+
+    .mobile-drawer-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    /* ==================== PAGE VIEWS (CONSISTENT MULTI-PAGE PORTAL) ==================== */
+    .page-view {
+      display: none;
+      animation: fadeSlide 0.24s ease;
+    }
+
+    .page-view.active {
+      display: block;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==================== HERO (NO SYLLABUS COVERAGE SECTION!) ==================== */
+    .hero {
+      padding: 44px 0 36px;
+      background:
+        radial-gradient(640px 360px at 88% 12%, rgba(234, 88, 12, 0.12), transparent 65%),
+        radial-gradient(560px 340px at 10% 85%, rgba(29, 78, 216, 0.1), transparent 65%),
+        linear-gradient(180deg, #fffbf5 0%, #fef5e7 100%);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--saffron-dark);
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.15rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      color: var(--text-main);
+      margin-bottom: 16px;
+    }
+
+    .hero h1 .accent-saffron {
+      color: var(--saffron);
+    }
+
+    .hero h1 .accent-cobalt {
+      color: var(--cobalt);
+    }
+
+    .hero-lead {
+      font-size: 16.5px;
+      color: var(--text-body);
+      max-width: 580px;
+      margin-bottom: 24px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--saffron);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(234, 88, 12, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--saffron-dark);
+    }
+
+    .btn-cobalt {
+      background: var(--cobalt);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(29, 78, 216, 0.22);
+    }
+
+    .btn-cobalt:hover {
+      background: var(--cobalt-dark);
+    }
+
+    .btn-emerald {
+      background: var(--emerald);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(5, 150, 105, 0.22);
+    }
+
+    .btn-emerald:hover {
+      background: var(--emerald-dark);
+    }
+
+    .btn-outline {
+      background: var(--bg-surface);
+      color: var(--text-main);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-outline:hover {
+      background: var(--bg-warm);
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .highlight-stat {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .highlight-stat strong {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.2;
+    }
+
+    .highlight-stat span {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Quick-Launch Portal Panel (Replaces the removed Syllabus Coverage Matrix) */
+    .quick-launch-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .ql-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .ql-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .ql-date {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--cobalt);
+      background: var(--cobalt-soft);
+      padding: 5px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .ql-links {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .ql-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-page);
+      cursor: pointer;
+      text-align: left;
+      width: 100%;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    .ql-item:hover {
+      transform: translateX(3px);
+      background: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ql-item-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .ql-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .ql-icon.orange { background: var(--saffron-soft); color: var(--saffron); }
+    .ql-icon.blue { background: var(--cobalt-soft); color: var(--cobalt); }
+    .ql-icon.green { background: var(--emerald-soft); color: var(--emerald); }
+    .ql-icon.rose { background: var(--crimson-soft); color: var(--crimson); }
+
+    .ql-item strong {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .ql-item small {
+      display: block;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .ql-arrow {
+      font-weight: 800;
+      color: var(--text-muted);
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    /* ==================== LIVE COUNTDOWN STRIP ==================== */
+    .countdown-section {
+      padding: 28px 0;
+      background: var(--bg-ink);
+      color: var(--text-on-dark);
+    }
+
+    .countdown-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .countdown-left {
+      flex: 1 1 360px;
+    }
+
+    .countdown-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .cd-tab {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text-on-dark-muted);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .cd-tab.active {
+      background: var(--saffron);
+      color: #ffffff;
+      border-color: var(--saffron);
+    }
+
+    .cd-exam-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .cd-exam-meta {
+      font-size: 13.5px;
+      color: var(--text-on-dark-muted);
+    }
+
+    .countdown-clock {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(66px, 1fr));
+      gap: 10px;
+    }
+
+    .cd-box {
+      background: var(--bg-ink-soft);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      padding: 12px 10px;
+      text-align: center;
+    }
+
+    .cd-num {
+      font-family: var(--font-mono);
+      font-size: 24px;
+      font-weight: 800;
+      color: #fbbf24;
+      line-height: 1.1;
+    }
+
+    .cd-lbl {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--text-on-dark-muted);
+      margin-top: 4px;
+      text-transform: uppercase;
+    }
+
+    /* ==================== SHARED SECTIONS ==================== */
+    .section {
+      padding: 52px 0;
+    }
+
+    .section.warm {
+      background: var(--bg-warm);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--saffron);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text-main);
+      line-height: 1.2;
+    }
+
+    .section-desc {
+      font-size: 15px;
+      color: var(--text-body);
+      max-width: 620px;
+      margin-top: 6px;
+    }
+
+    /* ==================== FILTER BAR ==================== */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .filter-pill {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text-body);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+
+    .filter-pill:hover {
+      background: var(--bg-warm);
+      color: var(--text-main);
+    }
+
+    .filter-pill.active {
+      background: var(--cobalt);
+      border-color: var(--cobalt);
+      color: #ffffff;
+    }
+
+    /* ==================== BATCHES GRID ==================== */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .batch-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .batch-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--card-accent, var(--saffron));
+    }
+
+    .batch-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .batch-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .tag-orange { background: var(--saffron-soft); color: var(--saffron-dark); }
+    .tag-blue { background: var(--cobalt-soft); color: var(--cobalt-dark); }
+    .tag-green { background: var(--emerald-soft); color: var(--emerald-dark); }
+    .tag-rose { background: var(--crimson-soft); color: var(--crimson); }
+    .tag-teal { background: var(--teal-soft); color: var(--teal); }
+    .tag-amber { background: var(--amber-soft); color: #92400e; }
+
+    .batch-card h3 {
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.3;
+    }
+
+    .batch-stage {
+      font-size: 13.5px;
+      color: var(--text-body);
+    }
+
+    .subject-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-body);
+      background: var(--bg-page);
+      border: 1px solid var(--border-soft);
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+
+    .batch-meta {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border-soft);
+    }
+
+    .batch-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .batch-actions .btn {
+      flex: 1;
+      padding: 10px 12px;
+      font-size: 13px;
+    }
+
+    /* ==================== FREE EXAMS & CBT ENGINE ==================== */
+    .exams-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .exam-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .exam-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .exam-card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .exam-card h3 {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .exam-specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .cbt-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .cbt-topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-soft);
+      margin-bottom: 16px;
+    }
+
+    .cbt-timer {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--crimson);
+      background: var(--crimson-soft);
+      padding: 6px 12px;
+      border-radius: 10px;
+    }
+
+    .cbt-palette {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .q-dot {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-body);
+      cursor: pointer;
+    }
+
+    .q-dot.current { border-color: var(--cobalt); background: var(--cobalt-soft); color: var(--cobalt-dark); }
+    .q-dot.correct { background: var(--emerald); border-color: var(--emerald); color: #ffffff; }
+    .q-dot.wrong { background: var(--crimson); border-color: var(--crimson); color: #ffffff; }
+
+    .cbt-question {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .cbt-options {
+      display: grid;
+      gap: 9px;
+      margin-bottom: 16px;
+    }
+
+    .cbt-opt {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      width: 100%;
+      text-align: left;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .cbt-opt:hover:not(:disabled) {
+      background: var(--cobalt-soft);
+      border-color: var(--cobalt);
+    }
+
+    .cbt-opt.is-correct {
+      background: var(--emerald-soft);
+      border-color: var(--emerald);
+      color: var(--emerald-dark);
+    }
+
+    .cbt-opt.is-wrong {
+      background: var(--crimson-soft);
+      border-color: var(--crimson);
+      color: var(--crimson);
+    }
+
+    .cbt-explain {
+      background: var(--cobalt-soft);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: var(--text-main);
+      margin-bottom: 14px;
+      display: none;
+    }
+
+    .cbt-explain.show { display: block; }
+
+    .cbt-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .score-badge {
+      font-family: var(--font-mono);
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    /* ==================== STUDY MATERIALS LIBRARY ==================== */
+    .materials-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .search-input {
+      flex: 1 1 260px;
+      max-width: 380px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      font-size: 14px;
+      color: var(--text-main);
+    }
+
+    .search-input:focus {
+      outline: 2px solid rgba(29, 78, 216, 0.25);
+      border-color: var(--cobalt);
+    }
+
+    .materials-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .material-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .material-card h3 {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .material-card p {
+      font-size: 13.5px;
+      color: var(--text-body);
+    }
+
+    /* Accordion One-Liners (Populated — fixes empty accordion bug!) */
+    .accordion-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .accordion-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-main);
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .accordion-trigger:hover {
+      background: var(--bg-page);
+    }
+
+    .accordion-body {
+      display: none;
+      padding: 0 18px 16px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .accordion-item.open .accordion-body {
+      display: block;
+    }
+
+    .oneliner-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      padding-top: 12px;
+    }
+
+    .oneliner-list li {
+      font-size: 14px;
+      color: var(--text-body);
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .oneliner-list li::before {
+      content: "•";
+      color: var(--saffron);
+      font-weight: 900;
+      position: absolute;
+      left: 2px;
+    }
+
+    /* ==================== AUTOMATED DAILY CA + TOOLS HUB ==================== */
+    .ca-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .ca-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .ca-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ca-card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .ca-card h3 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .ca-card p {
+      font-size: 14px;
+      color: var(--text-body);
+    }
+
+    .ca-exam-point {
+      margin-top: 10px;
+      padding: 10px 12px;
+      background: var(--saffron-soft);
+      border-radius: 10px;
+      font-size: 13px;
+      color: #7c2d12;
+      display: none;
+    }
+
+    .ca-exam-point.show { display: block; }
+
+    .history-panel {
+      background: var(--bg-ink);
+      color: var(--text-on-dark);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .history-entry {
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .history-entry:last-of-type { border-bottom: none; }
+
+    .history-year {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 800;
+      color: #fbbf24;
+      margin-bottom: 3px;
+    }
+
+    .history-entry h4 {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .history-entry p {
+      font-size: 13px;
+      color: var(--text-on-dark-muted);
+    }
+
+    /* Study Tools Grid */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .tool-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tool-card h3 {
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 5px;
+    }
+
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-size: 14px;
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 92px;
+    }
+
+    .calc-result {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      background: var(--cobalt-soft);
+      padding: 14px;
+      border-radius: 14px;
+      text-align: center;
+    }
+
+    .calc-result strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 20px;
+      color: var(--cobalt-dark);
+    }
+
+    .calc-result span {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-body);
+    }
+
+    .pomo-display {
+      font-family: var(--font-mono);
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--saffron);
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    /* ==================== DOUBT DESK & CAMPUS MAP ==================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .panel-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 250px;
+      border: 0;
+      border-radius: 14px;
+      background: var(--bg-warm);
+    }
+
+    /* ==================== FOOTER ==================== */
+    .site-footer {
+      background: var(--bg-ink);
+      color: var(--text-on-dark);
+      padding: 46px 0 24px;
+      margin-top: 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+      gap: 26px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-col h4 {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #fbbf24;
+      margin-bottom: 12px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--text-on-dark-muted);
+    }
+
+    .footer-links button {
+      background: none;
+      border: none;
+      color: inherit;
+      font-size: inherit;
+      cursor: pointer;
+      padding: 0;
+      text-align: left;
+    }
+
+    .footer-links button:hover, .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 18px;
+      font-size: 13px;
+      color: var(--text-on-dark-muted);
+    }
+
+    /* ==================== MODAL (PDF PREVIEW & SYLLABUS) ==================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 29, 58, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 2000;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--bg-surface);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 720px;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    /* ==================== RESPONSIVE BREAKPOINTS ==================== */
+    @media (max-width: 1060px) {
+      .desktop-nav, .nav-actions .btn-wa-nav {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero-grid, .exams-layout, .ca-grid, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .nav-btn:focus {
+      outline: none;
+    }
+
+    .nav-btn:focus-visible {
+      outline: 2px solid var(--cobalt);
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 680px) {
+      :root { --nav-height: 62px; }
+      .container { padding: 0 14px; }
+      .nav-inner { gap: 8px; }
+      .brand { gap: 8px; }
+      .brand-mark { width: 34px; height: 34px; font-size: 14px; border-radius: 10px; }
+      .brand-name { font-size: 15px; }
+      .brand-sub { font-size: 10px; }
+      .nav-actions { gap: 6px; }
+      .lang-btn { padding: 4px 7px; font-size: 11px; }
+      .mobile-menu-btn { width: 38px; height: 38px; }
+      .cards-grid, .materials-grid, .tools-grid, .form-grid-2, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .countdown-clock {
+        grid-template-columns: repeat(4, 1fr);
+        width: 100%;
+      }
+      .cd-num { font-size: 20px; }
+      .mobile-nav-list {
+        grid-template-columns: 1fr;
+      }
+      .hero { padding: 28px 0 28px; }
+      .section { padding: 38px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-ribbon"></div>
+
+  <!-- ==================== CLEAN STICKY NAVBAR ==================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" data-page-jump="home">
+        <div class="brand-mark">NA</div>
+        <div class="brand-text">
+          <span class="brand-name">Next <span>Aspirations</span></span>
+          <span class="brand-sub" data-i18n="brandSub">Ashoknagar • Govt. Exam Hub</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <button class="nav-btn active" data-page="home" data-i18n="navHome">Home</button>
+        <button class="nav-btn" data-page="batches" data-i18n="navBatches">Batches</button>
+        <button class="nav-btn" data-page="exams" data-i18n="navExams">Free Exams</button>
+        <button class="nav-btn" data-page="materials" data-i18n="navMaterials">Materials</button>
+        <button class="nav-btn" data-page="tools" data-i18n="navTools">Daily CA &amp; Tools</button>
+        <button class="nav-btn" data-page="contact" data-i18n="navContact">Doubt Desk</button>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="bn">বাংলা</button>
+        </div>
+        <a class="btn-wa-nav" href="https://wa.me/919733634497" target="_blank" rel="noopener">
+          <span>💬</span>
+          <span>97336 34497</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="mobile-nav-list">
+        <button class="nav-btn active" data-page="home" data-i18n="navHome">Home</button>
+        <button class="nav-btn" data-page="batches" data-i18n="navBatches">Batches</button>
+        <button class="nav-btn" data-page="exams" data-i18n="navExams">Free Exams</button>
+        <button class="nav-btn" data-page="materials" data-i18n="navMaterials">Materials</button>
+        <button class="nav-btn" data-page="tools" data-i18n="navTools">Daily CA &amp; Tools</button>
+        <button class="nav-btn" data-page="contact" data-i18n="navContact">Doubt Desk</button>
+      </div>
+      <div class="mobile-drawer-footer">
+        <a class="btn btn-emerald" style="width:100%;" href="https://wa.me/919733634497" target="_blank" rel="noopener">
+          💬 WhatsApp Helpline: +91 97336 34497
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== PAGE 1: HOME ==================== -->
+    <div class="page-view active" id="page-home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="hero-eyebrow" data-i18n="heroEyebrow">2026–27 Admissions Open • Ashoknagar, North 24 Parganas</p>
+            <h1 data-i18n="heroTitle">
+              Structured Mastery for <span class="accent-saffron">WBCS, PSC, Police</span> &amp; <span class="accent-cobalt">Central Govt.</span> Exams
+            </h1>
+            <p class="hero-lead" data-i18n="heroLead">
+              Concept-first classroom coaching in Ashoknagar paired with bilingual English &amp; Bengali study modules, automated CBT mock tests, daily current affairs, and personal mentorship for serious aspirants.
+            </p>
+            <div class="hero-cta-row">
+              <button class="btn btn-primary" data-page-jump="batches" data-i18n="ctaBatches">Explore 2026–27 Batches →</button>
+              <button class="btn btn-cobalt" data-page-jump="exams" data-i18n="ctaQuiz">Take Free CBT Exam</button>
+              <button class="btn btn-outline" data-page-jump="materials" data-i18n="ctaMaterials">Free Study PDFs</button>
+            </div>
+            <div class="hero-highlights">
+              <div class="highlight-stat">
+                <strong>120+</strong>
+                <span data-i18n="statMocks">Full CBT Mock Tests</span>
+              </div>
+              <div class="highlight-stat">
+                <strong>365</strong>
+                <span data-i18n="statCa">Daily CA Capsules</span>
+              </div>
+              <div class="highlight-stat">
+                <strong>EN + বাংলা</strong>
+                <span data-i18n="statBilingual">Bilingual Notes</span>
+              </div>
+              <div class="highlight-stat">
+                <strong>1:1</strong>
+                <span data-i18n="statDoubt">Direct Doubt Desk</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Clean Aspirant Quick-Launch Card (Replaces Syllabus Coverage Bars) -->
+          <aside class="quick-launch-card" aria-label="Aspirant Quick Portal">
+            <div class="ql-header">
+              <span class="ql-title" data-i18n="qlTitle">Aspirant Study Hub</span>
+              <span class="ql-date" id="heroTodayBadge">Loading date...</span>
+            </div>
+            <div class="ql-links">
+              <button class="ql-item" data-page-jump="exams">
+                <div class="ql-item-left">
+                  <div class="ql-icon orange">📝</div>
+                  <div>
+                    <strong data-i18n="qlExamTitle">Free Exams &amp; CBT Practice</strong>
+                    <small data-i18n="qlExamSub">WBPSC Clerkship CBT 1 &amp; 2 + Live Simulator</small>
+                  </div>
+                </div>
+                <span class="ql-arrow">→</span>
+              </button>
+              <button class="ql-item" data-page-jump="materials">
+                <div class="ql-item-left">
+                  <div class="ql-icon blue">📚</div>
+                  <div>
+                    <strong data-i18n="qlMatTitle">Organized Study Materials</strong>
+                    <small data-i18n="qlMatSub">Ancient History 150 One-Liners PDF &amp; Notes</small>
+                  </div>
+                </div>
+                <span class="ql-arrow">→</span>
+              </button>
+              <button class="ql-item" data-page-jump="tools">
+                <div class="ql-item-left">
+                  <div class="ql-icon green">⚡</div>
+                  <div>
+                    <strong data-i18n="qlToolsTitle">Daily Current Affairs &amp; Tools</strong>
+                    <small data-i18n="qlToolsSub">Auto-dated CA, Marks Calculator &amp; Focus Timer</small>
+                  </div>
+                </div>
+                <span class="ql-arrow">→</span>
+              </button>
+              <button class="ql-item" data-page-jump="contact">
+                <div class="ql-item-left">
+                  <div class="ql-icon rose">📍</div>
+                  <div>
+                    <strong data-i18n="qlCampusTitle">Book a Free Demo Class</strong>
+                    <small data-i18n="qlCampusSub">Ashoknagar Road Station • WhatsApp Desk</small>
+                  </div>
+                </div>
+                <span class="ql-arrow">→</span>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Automated Live Target Exam Countdown -->
+      <section class="countdown-section" aria-label="Target Exam Countdown">
+        <div class="container countdown-wrap">
+          <div class="countdown-left">
+            <div class="countdown-tabs" id="countdownTabs"></div>
+            <h2 class="cd-exam-title" id="cdExamTitle">Loading exam...</h2>
+            <p class="cd-exam-meta" id="cdExamMeta"></p>
+          </div>
+          <div class="countdown-clock" aria-live="polite">
+            <div class="cd-box"><div class="cd-num" id="cdDays">00</div><div class="cd-lbl">Days</div></div>
+            <div class="cd-box"><div class="cd-num" id="cdHours">00</div><div class="cd-lbl">Hours</div></div>
+            <div class="cd-box"><div class="cd-num" id="cdMins">00</div><div class="cd-lbl">Mins</div></div>
+            <div class="cd-box"><div class="cd-num" id="cdSecs">00</div><div class="cd-lbl">Secs</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Home Preview of Featured Batches -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker" data-i18n="homeBatchesKicker">Classroom &amp; Guided Batches</div>
+              <h2 class="section-title" data-i18n="homeBatchesTitle">Target Exam Batches (2026–27)</h2>
+            </div>
+            <button class="btn btn-outline" data-page-jump="batches">View All 6 Batches →</button>
+          </div>
+          <div class="cards-grid" id="homeBatchPreview"></div>
+        </div>
+      </section>
+
+      <!-- Home Quick Snapshot of Today's CA & Tools -->
+      <section class="section warm">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker" data-i18n="homeToolsKicker">Automated Daily Prep</div>
+              <h2 class="section-title" data-i18n="homeToolsTitle">Today’s Knowledge Capsule &amp; Practice</h2>
+              <p class="section-desc" id="homeAutoDateLine"></p>
+            </div>
+            <button class="btn btn-primary" data-page-jump="tools">Open Full Daily CA &amp; Tools →</button>
+          </div>
+          <div class="ca-grid">
+            <div class="ca-list" id="homeCaPreview"></div>
+            <div class="history-panel" id="homeHistoryPreview"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 2: BATCHES ==================== -->
+    <div class="page-view" id="page-batches">
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">2026–27 Admissions • Ashoknagar</div>
+              <h2 class="section-title">All Target Exam Batches</h2>
+              <p class="section-desc">Filter by exam category, inspect syllabus coverage, and enquire directly on WhatsApp with pre-filled batch details.</p>
+            </div>
+            <div class="filter-row" id="batchFilters"></div>
+          </div>
+          <div class="cards-grid" id="allBatchesGrid"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 3: FREE EXAMS & AUTOMATED CBT ==================== -->
+    <div class="page-view" id="page-exams">
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Free Mock Tests &amp; Live CBT Engine</div>
+              <h2 class="section-title">Free Exams — Clerkship, WBCS, WBP &amp; SSC</h2>
+              <p class="section-desc">Take external full-length Clerkship CBT links or practice right here with automated <strong>+1.00 / −0.25</strong> negative marking and instant explanations.</p>
+            </div>
+            <div class="filter-row" id="examCategoryFilters"></div>
+          </div>
+
+          <div class="exams-layout">
+            <div>
+              <h3 style="font-size:15px; font-weight:800; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:12px;">Published Free Test Series</h3>
+              <div class="exam-list" id="freeExamList"></div>
+            </div>
+
+            <div class="cbt-panel" id="cbtArena">
+              <div class="cbt-topbar">
+                <div>
+                  <span class="tag tag-orange">+1.00 / −0.25 Negative Marking</span>
+                  <h3 style="font-size:18px; font-weight:800; margin-top:6px;" id="cbtQuizTitle">Daily 5-Question CBT Arena</h3>
+                </div>
+                <div class="cbt-timer" id="cbtTimer">05:00</div>
+              </div>
+              <div class="cbt-palette" id="cbtPalette"></div>
+              <div class="cbt-question" id="cbtQuestionText"></div>
+              <div class="cbt-options" id="cbtOptions"></div>
+              <div class="cbt-explain" id="cbtExplain"></div>
+              <div class="cbt-footer">
+                <div class="score-badge" id="cbtScoreDisplay">Score: 0.00 / 5.00</div>
+                <div style="display:flex; gap:8px;">
+                  <button class="btn btn-outline" style="padding:9px 14px; font-size:13px;" id="cbtRestartBtn">Restart</button>
+                  <button class="btn btn-cobalt" style="padding:9px 14px; font-size:13px;" id="cbtNextBtn">Next Question →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 4: ORGANIZED STUDY MATERIALS ==================== -->
+    <div class="page-view" id="page-materials">
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Organized Study Library</div>
+              <h2 class="section-title">PDF Notes &amp; Subject One-Liners</h2>
+              <p class="section-desc">No more buried empty folders — search by topic, preview Google Drive PDFs directly, and revise exam-ready one-liners below.</p>
+            </div>
+          </div>
+
+          <div class="materials-toolbar">
+            <div class="filter-row" id="materialFilters"></div>
+            <input type="search" id="materialSearch" class="search-input" placeholder="Search PDFs or topics (e.g. Indus Valley, Polity)..." />
+          </div>
+
+          <div class="materials-grid" id="materialsGrid"></div>
+
+          <div style="margin-top:36px;">
+            <div class="section-kicker">Interactive Quick Revision</div>
+            <h3 style="font-size:22px; font-weight:800; margin-bottom:14px;">High-Yield One-Liner Capsules</h3>
+            <div class="accordion-list" id="onelinerAccordions"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 5: DAILY CA & AUTOMATED TOOLS ==================== -->
+    <div class="page-view" id="page-tools">
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Auto-Dated Daily Desk</div>
+              <h2 class="section-title">Daily Current Affairs &amp; Today in History</h2>
+              <p class="section-desc" id="toolsAutoDateLine"></p>
+            </div>
+            <div class="filter-row" id="caFilters"></div>
+          </div>
+
+          <div class="ca-grid">
+            <div class="ca-list" id="allCaList"></div>
+            <div class="history-panel" id="allHistoryPanel"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section warm">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Automated Aspirant Utilities</div>
+              <h2 class="section-title">Built-In Study &amp; Exam Tools</h2>
+              <p class="section-desc">Everything an aspirant needs daily — negative-marking score calculator and distraction-free study timer.</p>
+            </div>
+          </div>
+
+          <div class="tools-grid">
+            <!-- Automated Marks & Negative Marking Calculator -->
+            <div class="tool-card">
+              <div>
+                <span class="tag tag-blue">Auto Score Calculator</span>
+                <h3 style="margin-top:8px;">Exam Marks &amp; Negative Marking Calculator</h3>
+              </div>
+              <div class="field">
+                <label for="calcPreset">Exam Preset</label>
+                <select id="calcPreset">
+                  <option value="1,0.25">WBPSC Clerkship / WBCS Prelims (+1.00 / −0.25)</option>
+                  <option value="1,0.25">WBP &amp; KP Constable / SI (+1.00 / −0.25)</option>
+                  <option value="2,0.5">SSC CGL / CHSL Tier-I (+2.00 / −0.50)</option>
+                  <option value="1,0.3333">Railway RRB NTPC / Group-D (+1.00 / −0.33)</option>
+                </select>
+              </div>
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="calcCorrect">Correct Answers</label>
+                  <input type="number" id="calcCorrect" min="0" value="68" />
+                </div>
+                <div class="field">
+                  <label for="calcWrong">Wrong Answers</label>
+                  <input type="number" id="calcWrong" min="0" value="12" />
+                </div>
+              </div>
+              <div class="calc-result">
+                <div><strong id="calcNet">65.00</strong><span>Net Score</span></div>
+                <div><strong id="calcAccuracy">85%</strong><span>Accuracy</span></div>
+                <div><strong id="calcPenalty">−3.00</strong><span>Penalty</span></div>
+              </div>
+            </div>
+
+            <!-- Automated Focus / Pomodoro Study Timer -->
+            <div class="tool-card">
+              <div>
+                <span class="tag tag-orange">Deep Focus Mode</span>
+                <h3 style="margin-top:8px;">Aspirant Study Focus Timer</h3>
+              </div>
+              <div class="filter-row">
+                <button class="filter-pill active" data-pomo="25">25m Sprint</button>
+                <button class="filter-pill" data-pomo="50">50m Deep Study</button>
+                <button class="filter-pill" data-pomo="5">5m Break</button>
+              </div>
+              <div class="pomo-display" id="pomoDisplay">25:00</div>
+              <div style="display:flex; gap:10px; justify-content:center;">
+                <button class="btn btn-primary" id="pomoStartBtn">Start Timer</button>
+                <button class="btn btn-outline" id="pomoResetBtn">Reset</button>
+              </div>
+              <p style="text-align:center; font-size:13px; color:var(--text-muted);" id="pomoStatus">Completed sessions today: 0</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== PAGE 6: DOUBT DESK & CAMPUS ==================== -->
+    <div class="page-view" id="page-contact">
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Direct Academic Desk</div>
+              <h2 class="section-title">Ask a Doubt or Visit Ashoknagar Campus</h2>
+              <p class="section-desc">Fill in your details below — we automatically format your message and open WhatsApp directly to our faculty desk (8:00 AM – 9:00 PM).</p>
+            </div>
+          </div>
+
+          <div class="contact-grid">
+            <form class="panel-card" id="whatsappForm">
+              <h3 style="font-size:18px; font-weight:800;">Instant WhatsApp Enquiry &amp; Demo Booking</h3>
+              <div class="field">
+                <label for="inqName">Your Full Name</label>
+                <input type="text" id="inqName" required placeholder="e.g. Subham Das" />
+              </div>
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="inqExam">Target Examination</label>
+                  <select id="inqExam">
+                    <option>WBPSC Clerkship (Part-I &amp; Part-II)</option>
+                    <option>WBCS Executive &amp; Allied Services</option>
+                    <option>WBP &amp; KP Constable / Sub-Inspector</option>
+                    <option>Railway NTPC / Group-D / ALP</option>
+                    <option>SSC CGL / CHSL / MTS</option>
+                    <option>Panchayat &amp; IDO</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="inqBatch">Preferred Batch Slot</label>
+                  <select id="inqBatch">
+                    <option>Morning Batch</option>
+                    <option>Day Batch</option>
+                    <option>Weekend Batch</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="inqMsg">Your Question / Doubt</label>
+                <textarea id="inqMsg" required placeholder="Ask about batch timings, demo class, fees, or a subject doubt..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-emerald" style="width:100%;">
+                💬 Send via WhatsApp (+91 97336 34497) →
+              </button>
+            </form>
+
+            <div class="panel-card">
+              <h3 style="font-size:18px; font-weight:800;">Offline Coaching Center</h3>
+              <p style="font-size:14.5px; color:var(--text-body);">
+                <strong>NEXT ASPIRATIONS</strong><br />
+                Ashoknagar, North 24 Parganas, West Bengal, PIN – 743222<br />
+                <span style="color:var(--text-muted);">Sealdah–Bangaon Railway Line (Ashoknagar Road Station area) • Morning, Day &amp; Weekend Batches</span>
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                <a class="btn btn-cobalt" href="https://www.google.com/maps/search/?api=1&query=Ashoknagar,+North+24+Parganas,+West+Bengal+743222" target="_blank" rel="noopener">Open Google Maps ↗</a>
+                <a class="btn btn-outline" href="https://wa.me/919733634497?text=Hello%20Next%20Aspirations!%20Please%20share%20your%20live%20campus%20location%20pin%20in%20Ashoknagar." target="_blank" rel="noopener">Get Location Pin on WhatsApp</a>
+              </div>
+              <iframe
+                class="map-frame"
+                title="Next Aspirations Ashoknagar Map"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Ashoknagar,+North+24+Parganas,+West+Bengal+743222&t=&z=14&ie=UTF8&iwloc=&output=embed">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ==================== CONSISTENT FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="font-size:19px; font-weight:800; color:#ffffff; margin-bottom:10px;">
+            Next <span style="color:#fb923c;">Aspirations</span>
+          </div>
+          <p style="font-size:13.5px; color:var(--text-on-dark-muted); max-width:300px;">
+            Dedicated offline &amp; digital exam coaching center in Ashoknagar for WBCS, WBPSC, WBP/KP Police, SSC, and Railways aspirants.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Portal Pages</h4>
+          <ul class="footer-links">
+            <li><button data-page-jump="home">Home Overview</button></li>
+            <li><button data-page-jump="batches">2026–27 Batches</button></li>
+            <li><button data-page-jump="exams">Free Exams &amp; CBT</button></li>
+            <li><button data-page-jump="materials">Study Materials</button></li>
+            <li><button data-page-jump="tools">Daily CA &amp; Tools</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Target Exams</h4>
+          <ul class="footer-links">
+            <li><button data-page-jump="batches">WBCS Executive</button></li>
+            <li><button data-page-jump="exams">WBPSC Clerkship</button></li>
+            <li><button data-page-jump="batches">WBP &amp; KP Police</button></li>
+            <li><button data-page-jump="batches">SSC CGL / CHSL / MTS</button></li>
+            <li><button data-page-jump="batches">Railway NTPC / Group-D</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ashoknagar Center</h4>
+          <ul class="footer-links">
+            <li>Ashoknagar, North 24 Parganas, WB – 743222</li>
+            <li><a href="https://wa.me/919733634497" target="_blank" rel="noopener">Phone / WhatsApp: +91 97336 34497</a></li>
+            <li><a href="https://www.youtube.com/@nextaspirations" target="_blank" rel="noopener">YouTube: @nextaspirations</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footerYear">2026</span> NEXT ASPIRATIONS • Ashoknagar, North 24 Parganas. All Rights Reserved.</span>
+        <span>Jai Hind • Dedicated to Public Service Aspirants</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL FOR SYLLABUS & PDF PREVIEW ==================== -->
+  <div class="modal-backdrop" id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle" style="font-size:18px; font-weight:800;">Details</h3>
+        <button class="modal-close" id="modalCloseBtn" aria-label="Close">×</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       AUTOMATION CONFIG — EDIT ONLY THIS SECTION TO UPDATE EXAMS, PDFS & BATCHES!
+       ========================================================================= -->
+  <script>
+    const SITE_CONFIG = {
+      whatsappNumber: "919733634497",
+
+      /* 1. UPCOMING TARGET EXAMS (Live Countdown auto-updates from these dates) */
+      countdowns: [
+        { id: "clerkship", label: "WBPSC Clerkship", title: "WBPSC Clerkship (Part-I & Part-II Final Sprint)", targetDate: "2026-12-26T10:00:00+05:30", note: "Target Date: 26 Dec 2026 • Objective GS, Math, English & Descriptive" },
+        { id: "wbp", label: "WBP & KP Police", title: "WBP & Kolkata Police Constable / SI", targetDate: "2027-02-14T10:00:00+05:30", note: "Target Window: Feb 2027 • Written + PMT/PET Prep" },
+        { id: "wbcs", label: "WBCS Prelims 2027", title: "WBCS Executive Prelims 2027", targetDate: "2027-06-20T10:00:00+05:30", note: "Target Window: Jun 2027 • Full GS + Current Affairs + Mock Series" },
+        { id: "ssc", label: "SSC CGL / RRB NTPC", title: "SSC CGL & Railway NTPC CBT-1", targetDate: "2027-05-10T09:00:00+05:30", note: "Target Window: May 2027 • Speed Quant, Reasoning, GA & English" }
+      ],
+
+      /* 2. BATCHES (Auto-generates filters, counts & WhatsApp inquiry links) */
+      batches: [
+        {
+          id: "wbcs",
+          category: "WBPSC & State",
+          accent: "#ea580c",
+          tagClass: "tag-orange",
+          title: "WBCS Executive & Allied Services",
+          stage: "Prelims + Mains + Personality Test",
+          subjects: ["Indian History", "Polity & Economy", "WB Geography", "Descriptive EN/BN"],
+          duration: "12 Months • Bilingual (EN + বাংলা)",
+          syllabus: "Complete Prelims 200-mark mastery, Mains Paper I–VI writing workshops, weekly OMR/CBT tests, and 1:1 interview prep."
+        },
+        {
+          id: "clerkship",
+          category: "WBPSC & State",
+          accent: "#1d4ed8",
+          tagClass: "tag-blue",
+          title: "WBPSC Clerkship (Part-I & Part-II)",
+          stage: "Objective GS/Math/Eng + Descriptive Drafting",
+          subjects: ["Arithmetic", "English Grammar", "General Studies", "Report & Precis"],
+          duration: "6 Months • Bilingual (EN + বাংলা)",
+          syllabus: "High-speed Arithmetic & GS drills for Part-I plus weekly Bengali & English Report, Precis, and Translation evaluation for Part-II."
+        },
+        {
+          id: "police",
+          category: "Police (WBP & KP)",
+          accent: "#e11d48",
+          tagClass: "tag-rose",
+          title: "WBP & KP Constable / Sub-Inspector",
+          stage: "Written Exam + PMT/PET & Interview Guidance",
+          subjects: ["GK & CA", "Reasoning", "Elementary Math", "English"],
+          duration: "6 Months • Morning & Day Batches",
+          syllabus: "Topic-wise foundation sheets, 40+ full WBP/KP mock papers, previous-year trend analysis, and physical/interview mentoring."
+        },
+        {
+          id: "railway",
+          category: "Central (SSC & Railways)",
+          accent: "#0d9488",
+          tagClass: "tag-teal",
+          title: "Railway NTPC, Group-D & ALP",
+          stage: "CBT-1, CBT-2 & Skill / Psycho Prep",
+          subjects: ["General Science", "Quant Speed", "Reasoning", "Static GK"],
+          duration: "8 Months • CBT Lab Practice",
+          syllabus: "NCERT-based Physics/Chemistry/Biology notes, Railway PYQ marathons, and timed 90-minute CBT simulations."
+        },
+        {
+          id: "ssc",
+          category: "Central (SSC & Railways)",
+          accent: "#059669",
+          tagClass: "tag-green",
+          title: "SSC CGL, CHSL & MTS",
+          stage: "Tier-I & Tier-II Complete Foundation",
+          subjects: ["Adv. & Arith. Math", "English Vocab", "Reasoning", "Computer & GA"],
+          duration: "10 Months • Bilingual (EN + বাংলা)",
+          syllabus: "Short-trick calculation drills, full Advance Math (Geometry, Algebra, Trig), comprehension practice, and Tier-II computer module."
+        },
+        {
+          id: "panchayat",
+          category: "WBPSC & State",
+          accent: "#d97706",
+          tagClass: "tag-amber",
+          title: "Panchayat & Industrial Dev. Officer (IDO)",
+          stage: "State Recruitment Focused Batch",
+          subjects: ["WB Schemes", "General Knowledge", "Bengali & English", "Arithmetic"],
+          duration: "5 Months • Weekend & Regular",
+          syllabus: "Targeted preparation covering Panchayati Raj governance, West Bengal welfare schemes, arithmetic, and bilingual language papers."
+        }
+      ],
+
+      /* 3. FREE EXAMS (Update CBT 2 URL here anytime — fixes duplicate link bug!) */
+      freeExams: [
+        {
+          id: "clerkship-cbt-1",
+          category: "Clerkship",
+          title: "WBPSC Clerkship — Free CBT Mock 1",
+          meta: "100 Questions • 90 Mins • +1.00 / −0.25",
+          status: "Live External Test",
+          badgeClass: "tag-green",
+          url: "https://share.gemini.google/cyRU8qXpWptk",
+          actionLabel: "Launch CBT 1 ↗"
+        },
+        {
+          id: "clerkship-cbt-2",
+          category: "Clerkship",
+          title: "WBPSC Clerkship 2026 — 30 Marks GS & English Mock Test (CBT 2)",
+          meta: "30 Marks • Bilingual GS & English • Full Interactive Test",
+          status: "Live Full Test",
+          badgeClass: "tag-orange",
+          url: "./Copy%20of%20WBPSC%20Clerkship%202026%20GS%20%26%20English%20Mock%20Test.html",
+          actionLabel: "Launch CBT 2 ↗"
+        },
+        {
+          id: "clerkship-quick-cbt",
+          category: "Clerkship",
+          title: "WBPSC Clerkship — Quick 5-Q Sprint (Built-In)",
+          meta: "Built-In Interactive Sprint • +1.00 / −0.25",
+          status: "Built-In CBT Ready",
+          badgeClass: "tag-teal",
+          url: "",
+          quizSet: "clerkship2",
+          actionLabel: "Start Sprint Here →"
+        },
+        {
+          id: "wbcs-history-cbt",
+          category: "WBCS",
+          title: "WBCS Prelims — Indian History & Polity Mini-CBT",
+          meta: "5 High-Yield Questions • Instant Analysis",
+          status: "Built-In CBT Ready",
+          badgeClass: "tag-blue",
+          url: "",
+          quizSet: "daily",
+          actionLabel: "Start Mini-CBT →"
+        },
+        {
+          id: "wbp-gk-cbt",
+          category: "Police",
+          title: "WBP & KP Constable — Rapid GK & Science Test",
+          meta: "5 Rapid Questions • +1.00 / −0.25",
+          status: "Built-In CBT Ready",
+          badgeClass: "tag-rose",
+          url: "",
+          quizSet: "wbp",
+          actionLabel: "Start WBP Test →"
+        }
+      ],
+
+      /* 4. STUDY MATERIALS (Add new Google Drive PDFs here — auto-searchable & previewable!) */
+      materials: [
+        {
+          id: "ivc-pdf",
+          subject: "History",
+          subtopic: "Ancient History",
+          title: "WBCS Indus Valley Civilisation — 150 One Liners (PDF)",
+          desc: "Exam-focused 150 rapid one-liners covering Harappa, Mohenjodaro, Lothal, Kalibangan, Dholavira, trade, seals, and town planning.",
+          driveId: "17JejIkOyJRIKDrMkgn2pOe07KsQmS9O1",
+          url: "https://drive.google.com/open?id=17JejIkOyJRIKDrMkgn2pOe07KsQmS9O1"
+        },
+        {
+          id: "polity-articles",
+          subject: "Polity",
+          subtopic: "Indian Constitution",
+          title: "Top 50 Constitutional Articles & Amendments (Quick Sheet)",
+          desc: "Must-revise Articles (12–51A, 72, 110, 123, 280, 324, 352–368) with WBCS & WBPSC PYQ tags — available in our Quick One-Liners below.",
+          driveId: "",
+          url: "#oneliners"
+        },
+        {
+          id: "wb-geo-rivers",
+          subject: "West Bengal GK",
+          subtopic: "WB Geography",
+          title: "West Bengal Rivers, Districts & National Parks Revision Capsule",
+          desc: "Complete list of North & South Bengal rivers, Sundarbans facts, North 24 Parganas highlights, and biosphere reserves.",
+          driveId: "",
+          url: "#oneliners"
+        },
+        {
+          id: "clerkship-drafting",
+          subject: "English & Bengali",
+          subtopic: "Clerkship Part-II",
+          title: "WBPSC Clerkship Part-II Report, Precis & Translation Format",
+          desc: "Scoring structure and model headings for English & Bengali newspaper reports and precis writing.",
+          driveId: "",
+          url: "#oneliners"
+        }
+      ],
+
+      /* 5. POPULATED ONE-LINER ACCORDIONS (Fixes the empty Indus Valley accordion!) */
+      oneliners: [
+        {
+          title: "Indus Valley Civilisation — High-Yield One-Liners (Ancient History)",
+          tag: "History",
+          items: [
+            "Harappa (on the Ravi river) was excavated by Daya Ram Sahni in 1921; Mohenjodaro (on the Indus) by R.D. Banerji in 1922.",
+            "Lothal (Gujarat, Bhogava river) is famous for the world's earliest known tidal dockyard and bead-making factory.",
+            "Kalibangan (Rajasthan, Ghaggar river) yielded evidence of the earliest ploughed agricultural field and fire altars.",
+            "Dholavira (Rann of Kutch, UNESCO World Heritage Site 2021) is renowned for its unique 3-tier city plan and advanced water-harvesting reservoirs.",
+            "The Great Bath and the bronze 'Dancing Girl' statue were discovered at Mohenjodaro; Pashupati Mahadeva seal also comes from Mohenjodaro.",
+            "Chanhudaro is the only major Harappan city excavated without a citadel.",
+            "Harappans were the first in the world to produce cotton (called 'Sindon' by the Greeks); iron was NOT known to the Indus people."
+          ]
+        },
+        {
+          title: "Indian Polity — Must-Know Articles for WBCS & Clerkship",
+          tag: "Polity",
+          items: [
+            "Article 17 abolishes Untouchability; Article 21A guarantees Right to Free & Compulsory Education (86th Amendment, 2002).",
+            "Article 32 (Right to Constitutional Remedies) was called the 'Heart and Soul of the Constitution' by Dr. B.R. Ambedkar.",
+            "Article 40 directs the State to organize Village Panchayats (DPSP); 73rd Amendment (1992) gave constitutional status to Panchayati Raj.",
+            "Article 110 defines a Money Bill (certified solely by the Speaker of the Lok Sabha); Article 280 constitutes the Finance Commission.",
+            "42nd Amendment (1976, 'Mini Constitution') added Socialist, Secular, and Integrity to the Preamble and Fundamental Duties (Part IVA, Art 51A)."
+          ]
+        },
+        {
+          title: "West Bengal Special GK — Quick Exam Facts",
+          tag: "West Bengal GK",
+          items: [
+            "Highest peak of West Bengal: Sandakphu (3,636 m) in the Singalila Range, Darjeeling district.",
+            "Sundarbans National Park is a UNESCO World Heritage Site and the largest mangrove forest in the world.",
+            "North 24 Parganas is the most populous district of West Bengal; South 24 Parganas is the largest by area.",
+            "Damodar river was historically known as the 'Sorrow of Bengal'; Farakka Barrage was built across the Ganga in Murshidabad."
+          ]
+        }
+      ],
+
+      /* 6. CURRENT AFFAIRS & HISTORY POOL (Auto-stamped with today's date!) */
+      currentAffairs: [
+        { category: "National & Polity", title: "Parliament Winter Session: Digital Public Infrastructure & E-Governance Push", summary: "Focus on unified citizen digital portals, cyber-resilience standards, and paperless service delivery across states.", examPoint: "Exam Point: Link with Digital India, MeitY initiatives, and Article 21 privacy jurisprudence for WBCS Mains." },
+        { category: "West Bengal Special", title: "West Bengal MSME & Textile Cluster Expansion in North 24 Parganas", summary: "State industrial facilitation aims to boost handloom, apparel, and agri-processing MSMEs with credit-linked incentives.", examPoint: "Exam Point: Remember West Bengal ranks among India's top states in total MSME units and women-led enterprises." },
+        { category: "Economy & Science", title: "RBI Monetary Policy Stance & Liquidity Management", summary: "MPC maintains inflation-anchoring focus while supporting domestic GDP growth and UPI global corridors.", examPoint: "Exam Point: RBI Monetary Policy Committee has 6 members (3 RBI + 3 Govt), chaired by the RBI Governor (RBI Act 1934, Sec 45ZB)." },
+        { category: "Economy & Science", title: "ISRO NavIC & Earth Observation Satellite Advancements", summary: "Strengthening indigenous regional positioning (NavIC) for agriculture, disaster warning, and maritime navigation.", examPoint: "Exam Point: NavIC (IRNSS) covers India and 1,500 km beyond its borders using a 7-satellite constellation." }
+      ],
+
+      historyEvents: [
+        { year: "13 Dec 1946", title: "Objectives Resolution Moved in Constituent Assembly", desc: "Jawaharlal Nehru moved the historic Objectives Resolution, which later became the foundation of the Indian Preamble." },
+        { year: "1929 (Dec)", title: "Lahore Congress & Purna Swaraj Resolution", desc: "Under Jawaharlal Nehru's presidency, INC declared Complete Independence (Purna Swaraj) as its ultimate goal." },
+        { year: "13 Dec 2001", title: "Indian Parliament Attack — Honouring Our Martyrs", desc: "Security personnel foiled the terror attack on Parliament House, remembered nationwide for supreme valour." }
+      ],
+
+      /* 7. CBT QUESTION BANKS */
+      quizzes: {
+        daily: {
+          title: "Daily 5-Question CBT Arena (WBCS / PSC)",
+          questions: [
+            { q: "Who moved the historic 'Objectives Resolution' in the Constituent Assembly on 13 December 1946?", opts: ["Dr. B.R. Ambedkar", "Jawaharlal Nehru", "Dr. Rajendra Prasad", "Sardar Vallabhbhai Patel"], ans: 1, exp: "Jawaharlal Nehru moved the Objectives Resolution on 13 Dec 1946; it was unanimously adopted on 22 Jan 1947." },
+            { q: "Which Indus Valley site is famous for its ancient tidal dockyard?", opts: ["Kalibangan", "Harappa", "Lothal", "Banawali"], ans: 2, exp: "Lothal, located on the Bhogava river in Gujarat, had a brick-lined tidal dockyard for maritime trade." },
+            { q: "Which Article of the Indian Constitution provides for the Finance Commission?", opts: ["Article 260", "Article 280", "Article 315", "Article 324"], ans: 1, exp: "Article 280 empowers the President of India to constitute a Finance Commission every five years." },
+            { q: "What is the highest peak of West Bengal?", opts: ["Tiger Hill", "Phalut", "Sandakphu", "Tonglu"], ans: 2, exp: "Sandakphu (3,636 m) in the Singalila Ridge of Darjeeling is the highest peak in West Bengal." },
+            { q: "How many members are there in the RBI's Monetary Policy Committee (MPC)?", opts: ["4 members", "5 members", "6 members", "8 members"], ans: 2, exp: "The MPC has 6 members — 3 from the RBI (including the Governor as ex-officio Chairperson) and 3 nominated by the Government of India." }
+          ]
+        },
+        clerkship2: {
+          title: "WBPSC Clerkship — Built-In CBT 2 Sprint",
+          questions: [
+            { q: "If a train 150 m long passes a pole in 15 seconds, what is its speed in km/hr?", opts: ["30 km/hr", "36 km/hr", "40 km/hr", "45 km/hr"], ans: 1, exp: "Speed = 150 / 15 = 10 m/s. Converting to km/hr: 10 × (18/5) = 36 km/hr." },
+            { q: "Choose the correct passive voice: 'The teacher praised the student.'", opts: ["The student is praised by the teacher.", "The student was praised by the teacher.", "The student has been praised by the teacher.", "The student had praised the teacher."], ans: 1, exp: "Simple Past Active ('praised') changes to 'was/were + V3' ('was praised') in Passive Voice." },
+            { q: "Who founded the 'Atmiya Sabha' in Calcutta in 1815?", opts: ["Ishwar Chandra Vidyasagar", "Raja Ram Mohan Roy", "Swami Vivekananda", "Debendranath Tagore"], ans: 1, exp: "Raja Ram Mohan Roy founded the Atmiya Sabha in 1815 to promote monotheism and social reform." },
+            { q: "Which vitamin is essential for blood clotting?", opts: ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"], ans: 3, exp: "Vitamin K helps synthesize prothrombin and clotting factors essential for blood coagulation." },
+            { q: "The Sundarbans in West Bengal was declared a UNESCO World Heritage Site in which year?", opts: ["1984", "1987", "1992", "1997"], ans: 1, exp: "Sundarbans National Park was inscribed as a UNESCO World Heritage Site in 1987." }
+          ]
+        },
+        wbp: {
+          title: "WBP & KP Constable — Rapid GK & Science CBT",
+          questions: [
+            { q: "Which gas is primarily responsible for the greenhouse effect on Earth?", opts: ["Nitrogen", "Carbon Dioxide", "Argon", "Hydrogen"], ans: 1, exp: "Carbon Dioxide (CO₂) and water vapour trap outgoing infrared radiation, warming Earth's atmosphere." },
+            { q: "In which year was the Battle of Plassey fought?", opts: ["1757", "1761", "1764", "1857"], ans: 0, exp: "The Battle of Plassey was fought on 23 June 1757 between Robert Clive (EIC) and Nawab Siraj-ud-Daulah." },
+            { q: "Which organ purifies blood by filtering urea in the human body?", opts: ["Heart", "Lungs", "Kidney", "Pancreas"], ans: 2, exp: "Nephrons inside the kidneys filter metabolic wastes like urea from blood to form urine." },
+            { q: "Who is known as the 'Iron Man of India'?", opts: ["Subhas Chandra Bose", "Sardar Vallabhbhai Patel", "Bhagat Singh", "Lala Lajpat Rai"], ans: 1, exp: "Sardar Vallabhbhai Patel earned the title for unifying over 560 princely states into independent India." },
+            { q: "What is the SI unit of electric current?", opts: ["Volt", "Ohm", "Ampere", "Watt"], ans: 2, exp: "Ampere (A) is the SI base unit of electric current." }
+          ]
+        }
+      }
+    };
+
+    /* ==================== BILINGUAL DICTIONARY (EN / বাংলা) ==================== */
+    const I18N = {
+      en: {
+        brandSub: "Ashoknagar • Govt. Exam Hub",
+        navHome: "Home",
+        navBatches: "Batches",
+        navExams: "Free Exams",
+        navMaterials: "Materials",
+        navTools: "Daily CA & Tools",
+        navContact: "Doubt Desk",
+        heroEyebrow: "2026–27 Admissions Open • Ashoknagar, North 24 Parganas",
+        heroTitle: 'Structured Mastery for <span class="accent-saffron">WBCS, PSC, Police</span> &amp; <span class="accent-cobalt">Central Govt.</span> Exams',
+        heroLead: "Concept-first classroom coaching in Ashoknagar paired with bilingual English & Bengali study modules, automated CBT mock tests, daily current affairs, and personal mentorship for serious aspirants.",
+        ctaBatches: "Explore 2026–27 Batches →",
+        ctaQuiz: "Take Free CBT Exam",
+        ctaMaterials: "Free Study PDFs",
+        statMocks: "Full CBT Mock Tests",
+        statCa: "Daily CA Capsules",
+        statBilingual: "Bilingual Notes",
+        statDoubt: "Direct Doubt Desk",
+        qlTitle: "Aspirant Study Hub",
+        qlExamTitle: "Free Exams & CBT Practice",
+        qlExamSub: "WBPSC Clerkship CBT 1 & 2 + Live Simulator",
+        qlMatTitle: "Organized Study Materials",
+        qlMatSub: "Ancient History 150 One-Liners PDF & Notes",
+        qlToolsTitle: "Daily Current Affairs & Tools",
+        qlToolsSub: "Auto-dated CA, Marks Calculator & Focus Timer",
+        qlCampusTitle: "Book a Free Demo Class",
+        qlCampusSub: "Ashoknagar Road Station • WhatsApp Desk",
+        homeBatchesKicker: "Classroom & Guided Batches",
+        homeBatchesTitle: "Target Exam Batches (2026–27)",
+        homeToolsKicker: "Automated Daily Prep",
+        homeToolsTitle: "Today’s Knowledge Capsule & Practice"
+      },
+      bn: {
+        brandSub: "অশোকনগর • সরকারি চাকরির প্রস্তুতি",
+        navHome: "হোম",
+        navBatches: "ব্যাচসমূহ",
+        navExams: "ফ্রি পরীক্ষা",
+        navMaterials: "স্টাডি মেটেরিয়াল",
+        navTools: "ডেইলি CA ও টুলস",
+        navContact: "যোগাযোগ",
+        heroEyebrow: "২০২৬–২৭ ভর্তি চলছে • অশোকনগর, উত্তর ২৪ পরগনা",
+        heroTitle: '<span class="accent-saffron">WBCS, PSC, পুলিশ</span> ও <span class="accent-cobalt">কেন্দ্রীয় সরকারি</span> পরীক্ষার সুসংগঠিত প্রস্তুতি',
+        heroLead: "অশোকনগরে কনসেপ্ট-ভিত্তিক ক্লাসরুম কোচিং, বাংলা ও ইংরেজি বাইলিঙ্গুয়াল নোটস, অটোমেটেড CBT মক টেস্ট, ডেইলি কারেন্ট অ্যাফেয়ার্স এবং ১:১ মেন্টরশিপ।",
+        ctaBatches: "২০২৬–২৭ ব্যাচ দেখুন →",
+        ctaQuiz: "ফ্রি CBT মক টেস্ট দিন",
+        ctaMaterials: "ফ্রি PDF নোটস",
+        statMocks: "পূর্ণাঙ্গ CBT মক টেস্ট",
+        statCa: "ডেইলি কারেন্ট অ্যাফেয়ার্স",
+        statBilingual: "বাইলিঙ্গুয়াল নোটস",
+        statDoubt: "সরাসরি ডাউট ডেস্ক",
+        qlTitle: "পরীক্ষার্থী স্টাডি হাব",
+        qlExamTitle: "ফ্রি পরীক্ষা ও CBT প্র্যাকটিস",
+        qlExamSub: "WBPSC Clerkship CBT 1 ও 2 + লাইভ সিমুলেটর",
+        qlMatTitle: "সাজানো স্টাডি মেটেরিয়াল",
+        qlMatSub: "প্রাচীন ইতিহাস ১৫০ ওয়ান-লাইনার PDF ও নোটস",
+        qlToolsTitle: "ডেইলি CA ও স্মার্ট টুলস",
+        qlToolsSub: "অটো-ডেট CA, মার্কস ক্যালকুলেটর ও ফোকাস টাইমার",
+        qlCampusTitle: "ফ্রি ডেমো ক্লাস বুক করুন",
+        qlCampusSub: "অশোকনগর রোড স্টেশন • হোয়াটসঅ্যাপ ডেস্ক",
+        homeBatchesKicker: "অফলাইন ও গাইডেড ব্যাচ",
+        homeBatchesTitle: "টার্গেট এক্সাম ব্যাচ (২০২৬–২৭)",
+        homeToolsKicker: "অটোমেটেড ডেইলি প্রস্তুতি",
+        homeToolsTitle: "আজকের কারেন্ট অ্যাফেয়ার্স ও ইতিহাস"
+      }
+    };
+
+    /* ==================== STATE ==================== */
+    let currentLang = "en";
+    let activePage = "home";
+    let activeCountdownIdx = 0;
+    let activeBatchFilter = "All";
+    let activeExamFilter = "All";
+    let activeMaterialFilter = "All";
+    let activeCaFilter = "All";
+
+    /* CBT State */
+    let currentQuizKey = "daily";
+    let qIndex = 0;
+    let answers = {};
+    let cbtSeconds = 300;
+    let cbtInterval = null;
+
+    /* Pomodoro State */
+    let pomoTotal = 25 * 60;
+    let pomoRemaining = 25 * 60;
+    let pomoTimer = null;
+    let pomoSessions = Number(localStorage.getItem("na_pomo_sessions") || 0);
+
+    /* ==================== AUTO DATE FORMATTING ==================== */
+    function getFormattedDate(lang) {
+      const now = new Date();
+      try {
+        return now.toLocaleDateString(lang === "bn" ? "bn-IN" : "en-IN", {
+          day: "numeric", month: "long", year: "numeric"
+        });
+      } catch (e) {
+        return now.toDateString();
+      }
+    }
+
+    function refreshDates() {
+      const dateStr = getFormattedDate(currentLang);
+      document.getElementById("heroTodayBadge").textContent = dateStr;
+      document.getElementById("homeAutoDateLine").textContent =
+        currentLang === "bn" ? `দৈনিক ক্যাপসুল • ${dateStr}` : `Daily Knowledge Capsule • Auto-updated for ${dateStr}`;
+      document.getElementById("toolsAutoDateLine").textContent =
+        currentLang === "bn" ? `আজকের তারিখ: ${dateStr}` : `Auto-dated for ${dateStr} • Click any update to reveal the exam-point analysis.`;
+      document.getElementById("footerYear").textContent = new Date().getFullYear();
+    }
+
+    /* ==================== NAVIGATION & MOBILE DRAWER ==================== */
+    function switchPage(pageId) {
+      activePage = pageId;
+      document.querySelectorAll(".page-view").forEach(v => v.classList.toggle("active", v.id === `page-${pageId}`));
+      document.querySelectorAll(".nav-btn[data-page]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.page === pageId);
+      });
+      const drawer = document.getElementById("mobileDrawer");
+      drawer.classList.remove("open");
+      document.getElementById("mobileMenuBtn").setAttribute("aria-expanded", "false");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.querySelectorAll("[data-page]").forEach(btn => {
+      btn.addEventListener("click", () => switchPage(btn.dataset.page));
+    });
+
+    document.querySelectorAll("[data-page-jump]").forEach(el => {
+      el.addEventListener("click", (e) => {
+        e.preventDefault();
+        switchPage(el.dataset.pageJump);
+      });
+    });
+
+    document.getElementById("mobileMenuBtn").addEventListener("click", () => {
+      const drawer = document.getElementById("mobileDrawer");
+      const isOpen = drawer.classList.toggle("open");
+      document.getElementById("mobileMenuBtn").setAttribute("aria-expanded", String(isOpen));
+    });
+
+    /* ==================== LANGUAGE TOGGLE ==================== */
+    function applyLanguage(lang) {
+      currentLang = lang;
+      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+      const dict = I18N[lang];
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.dataset.i18n;
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+      refreshDates();
+    }
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
+    });
+
+    /* ==================== LIVE AUTOMATED COUNTDOWN ==================== */
+    function renderCountdownTabs() {
+      const tabsEl = document.getElementById("countdownTabs");
+      tabsEl.innerHTML = SITE_CONFIG.countdowns.map((c, idx) => `
+        <button class="cd-tab ${idx === activeCountdownIdx ? "active" : ""}" data-cd-idx="${idx}">${c.label}</button>
+      `).join("");
+      tabsEl.querySelectorAll(".cd-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeCountdownIdx = Number(btn.dataset.cdIdx);
+          renderCountdownTabs();
+          tickCountdown();
+        });
+      });
+    }
+
+    function tickCountdown() {
+      const item = SITE_CONFIG.countdowns[activeCountdownIdx];
+      document.getElementById("cdExamTitle").textContent = item.title;
+      document.getElementById("cdExamMeta").textContent = item.note;
+      const diff = Math.max(0, new Date(item.targetDate).getTime() - Date.now());
+      const days = Math.floor(diff / 86400000);
+      const hours = Math.floor((diff % 86400000) / 3600000);
+      const mins = Math.floor((diff % 3600000) / 60000);
+      const secs = Math.floor((diff % 60000) / 1000);
+      document.getElementById("cdDays").textContent = String(days).padStart(2, "0");
+      document.getElementById("cdHours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cdMins").textContent = String(mins).padStart(2, "0");
+      document.getElementById("cdSecs").textContent = String(secs).padStart(2, "0");
+    }
+
+    /* ==================== BATCHES RENDERER ==================== */
+    function batchCardHTML(b) {
+      const waText = encodeURIComponent(`Hello Next Aspirations! I want to enquire about the ${b.title} batch in Ashoknagar.`);
+      return `
+        <article class="batch-card" style="--card-accent:${b.accent}">
+          <div class="batch-top">
+            <span class="tag ${b.tagClass}">${b.category}</span>
+            <span class="tag tag-amber">EN + বাংলা</span>
+          </div>
+          <h3>${b.title}</h3>
+          <p class="batch-stage">${b.stage}</p>
+          <div class="subject-chips">
+            ${b.subjects.map(s => `<span class="chip">${s}</span>`).join("")}
+          </div>
+          <div class="batch-meta">⏱ ${b.duration}</div>
+          <div class="batch-actions">
+            <button class="btn btn-outline" onclick="openBatchModal('${b.id}')">Syllabus Details</button>
+            <a class="btn btn-emerald" href="https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${waText}" target="_blank" rel="noopener">Enquire →</a>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderBatches() {
+      document.getElementById("homeBatchPreview").innerHTML = SITE_CONFIG.batches.slice(0, 3).map(batchCardHTML).join("");
+
+      const categories = ["All", ...new Set(SITE_CONFIG.batches.map(b => b.category))];
+      const filtersEl = document.getElementById("batchFilters");
+      filtersEl.innerHTML = categories.map(cat => {
+        const count = cat === "All" ? SITE_CONFIG.batches.length : SITE_CONFIG.batches.filter(b => b.category === cat).length;
+        return `<button class="filter-pill ${cat === activeBatchFilter ? "active" : ""}" data-bcat="${cat}">${cat} (${count})</button>`;
+      }).join("");
+
+      filtersEl.querySelectorAll("[data-bcat]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeBatchFilter = btn.dataset.bcat;
+          renderBatches();
+        });
+      });
+
+      const list = activeBatchFilter === "All"
+        ? SITE_CONFIG.batches
+        : SITE_CONFIG.batches.filter(b => b.category === activeBatchFilter);
+      document.getElementById("allBatchesGrid").innerHTML = list.map(batchCardHTML).join("");
+    }
+
+    window.openBatchModal = function(id) {
+      const b = SITE_CONFIG.batches.find(x => x.id === id);
+      if (!b) return;
+      const waText = encodeURIComponent(`Hello Next Aspirations! Please share full syllabus & fee details for ${b.title}.`);
+      openModal(b.title, `
+        <p style="margin-bottom:12px; color:var(--text-body);"><strong>Stages:</strong> ${b.stage}</p>
+        <p style="margin-bottom:12px; color:var(--text-body);"><strong>Duration:</strong> ${b.duration}</p>
+        <p style="margin-bottom:16px; color:var(--text-main); background:var(--bg-warm); padding:14px; border-radius:12px;">${b.syllabus}</p>
+        <div class="subject-chips" style="margin-bottom:18px;">
+          ${b.subjects.map(s => `<span class="chip">${s}</span>`).join("")}
+        </div>
+        <a class="btn btn-emerald" style="width:100%;" href="https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${waText}" target="_blank" rel="noopener">
+          💬 Book Free Demo Class on WhatsApp →
+        </a>
+      `);
+    };
+
+    /* ==================== FREE EXAMS & BUILT-IN CBT ENGINE ==================== */
+    function renderFreeExams() {
+      const cats = ["All", ...new Set(SITE_CONFIG.freeExams.map(e => e.category))];
+      const fEl = document.getElementById("examCategoryFilters");
+      fEl.innerHTML = cats.map(cat => `<button class="filter-pill ${cat === activeExamFilter ? "active" : ""}" data-ecat="${cat}">${cat}</button>`).join("");
+      fEl.querySelectorAll("[data-ecat]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeExamFilter = btn.dataset.ecat;
+          renderFreeExams();
+        });
+      });
+
+      const filtered = activeExamFilter === "All"
+        ? SITE_CONFIG.freeExams
+        : SITE_CONFIG.freeExams.filter(e => e.category === activeExamFilter);
+
+      document.getElementById("freeExamList").innerHTML = filtered.map(ex => `
+        <article class="exam-card">
+          <div class="exam-card-head">
+            <div>
+              <span class="tag ${ex.badgeClass}">${ex.status}</span>
+              <h3 style="margin-top:6px;">${ex.title}</h3>
+            </div>
+            <span class="tag tag-amber">${ex.category}</span>
+          </div>
+          <div class="exam-specs"><span>📋 ${ex.meta}</span></div>
+          <div>
+            ${ex.url
+              ? `<a class="btn btn-primary" style="padding:9px 16px; font-size:13.5px;" href="${ex.url}" target="_blank" rel="noopener">${ex.actionLabel}</a>`
+              : `<button class="btn btn-cobalt" style="padding:9px 16px; font-size:13.5px;" onclick="loadQuiz('${ex.quizSet}')">${ex.actionLabel}</button>`
+            }
+          </div>
+        </article>
+      `).join("");
+    }
+
+    window.loadQuiz = function(key) {
+      currentQuizKey = key;
+      qIndex = 0;
+      answers = {};
+      cbtSeconds = 300;
+      clearInterval(cbtInterval);
+      cbtInterval = setInterval(() => {
+        if (cbtSeconds > 0) {
+          cbtSeconds--;
+          updateCbtTimer();
+        }
+      }, 1000);
+      updateCbtTimer();
+      renderCbt();
+      document.getElementById("cbtArena").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    };
+
+    function updateCbtTimer() {
+      const m = Math.floor(cbtSeconds / 60);
+      const s = cbtSeconds % 60;
+      document.getElementById("cbtTimer").textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function renderCbt() {
+      const quiz = SITE_CONFIG.quizzes[currentQuizKey];
+      document.getElementById("cbtQuizTitle").textContent = quiz.title;
+      const item = quiz.questions[qIndex];
+      const chosen = answers[qIndex];
+
+      document.getElementById("cbtPalette").innerHTML = quiz.questions.map((q, i) => {
+        let cls = "q-dot";
+        if (i === qIndex) cls += " current";
+        else if (answers[i] !== undefined) cls += answers[i] === q.ans ? " correct" : " wrong";
+        return `<button class="${cls}" onclick="jumpQuestion(${i})">${i + 1}</button>`;
+      }).join("");
+
+      document.getElementById("cbtQuestionText").textContent = `Q${qIndex + 1}. ${item.q}`;
+      const letters = ["A", "B", "C", "D"];
+      document.getElementById("cbtOptions").innerHTML = item.opts.map((opt, idx) => {
+        let cls = "cbt-opt";
+        if (chosen !== undefined) {
+          if (idx === item.ans) cls += " is-correct";
+          else if (idx === chosen) cls += " is-wrong";
+        }
+        return `<button class="${cls}" ${chosen !== undefined ? "disabled" : ""} onclick="selectOption(${idx})">
+          <strong>${letters[idx]}.</strong> <span>${opt}</span>
+        </button>`;
+      }).join("");
+
+      const expEl = document.getElementById("cbtExplain");
+      if (chosen !== undefined) {
+        expEl.innerHTML = `<strong>${chosen === item.ans ? "✅ Correct (+1.00)" : "❌ Incorrect (−0.25)"}:</strong> ${item.exp}`;
+        expEl.classList.add("show");
+      } else {
+        expEl.classList.remove("show");
+      }
+
+      let score = 0;
+      quiz.questions.forEach((q, i) => {
+        if (answers[i] !== undefined) score += answers[i] === q.ans ? 1 : -0.25;
+      });
+      document.getElementById("cbtScoreDisplay").textContent = `Score: ${score.toFixed(2)} / ${quiz.questions.length.toFixed(2)}`;
+      document.getElementById("cbtNextBtn").textContent = qIndex < quiz.questions.length - 1 ? "Next Question →" : "Restart Quiz ↻";
+    }
+
+    window.jumpQuestion = function(i) { qIndex = i; renderCbt(); };
+    window.selectOption = function(idx) { answers[qIndex] = idx; renderCbt(); };
+
+    document.getElementById("cbtRestartBtn").addEventListener("click", () => loadQuiz(currentQuizKey));
+    document.getElementById("cbtNextBtn").addEventListener("click", () => {
+      const len = SITE_CONFIG.quizzes[currentQuizKey].questions.length;
+      if (qIndex < len - 1) { qIndex++; renderCbt(); }
+      else { loadQuiz(currentQuizKey); }
+    });
+
+    /* ==================== STUDY MATERIALS & POPULATED ONE-LINERS ==================== */
+    function renderMaterials() {
+      const subjects = ["All", ...new Set(SITE_CONFIG.materials.map(m => m.subject))];
+      const fEl = document.getElementById("materialFilters");
+      fEl.innerHTML = subjects.map(sub => `<button class="filter-pill ${sub === activeMaterialFilter ? "active" : ""}" data-mcat="${sub}">${sub}</button>`).join("");
+      fEl.querySelectorAll("[data-mcat]").forEach(btn => {
+        btn.addEventListener("click", () => { activeMaterialFilter = btn.dataset.mcat; renderMaterials(); });
+      });
+
+      const q = document.getElementById("materialSearch").value.trim().toLowerCase();
+      const filtered = SITE_CONFIG.materials.filter(m => {
+        const matchSub = activeMaterialFilter === "All" || m.subject === activeMaterialFilter;
+        const matchText = !q || m.title.toLowerCase().includes(q) || m.desc.toLowerCase().includes(q) || m.subtopic.toLowerCase().includes(q);
+        return matchSub && matchText;
+      });
+
+      document.getElementById("materialsGrid").innerHTML = filtered.length
+        ? filtered.map(m => `
+            <article class="material-card">
+              <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+                <span class="tag tag-blue">${m.subject}</span>
+                <span class="tag tag-teal">${m.subtopic}</span>
+              </div>
+              <h3>${m.title}</h3>
+              <p>${m.desc}</p>
+              <div style="display:flex; gap:8px; margin-top:auto; padding-top:8px; flex-wrap:wrap;">
+                ${m.driveId
+                  ? `<button class="btn btn-cobalt" style="padding:9px 14px; font-size:13px;" onclick="previewPdf('${m.driveId}', '${m.title.replace(/'/g, "\\'")}')">Preview PDF</button>
+                     <a class="btn btn-outline" style="padding:9px 14px; font-size:13px;" href="${m.url}" target="_blank" rel="noopener">Open in Drive ↗</a>`
+                  : `<a class="btn btn-primary" style="padding:9px 14px; font-size:13px;" href="#onelinerAccordions">Read One-Liners ↓</a>`
+                }
+              </div>
+            </article>
+          `).join("")
+        : `<p style="color:var(--text-muted);">No matching study materials found. Try another keyword.</p>`;
+    }
+
+    document.getElementById("materialSearch").addEventListener("input", renderMaterials);
+
+    window.previewPdf = function(driveId, title) {
+      openModal(title, `
+        <iframe src="https://drive.google.com/file/d/${driveId}/preview" style="width:100%; height:460px; border:1px solid var(--border-soft); border-radius:12px;" allow="autoplay"></iframe>
+        <div style="margin-top:12px; text-align:right;">
+          <a class="btn btn-cobalt" href="https://drive.google.com/open?id=${driveId}" target="_blank" rel="noopener">Download / Open Full PDF ↗</a>
+        </div>
+      `);
+    };
+
+    function renderOneLiners() {
+      document.getElementById("onelinerAccordions").innerHTML = SITE_CONFIG.oneliners.map((acc, idx) => `
+        <div class="accordion-item ${idx === 0 ? "open" : ""}">
+          <button class="accordion-trigger" onclick="this.parentElement.classList.toggle('open')">
+            <span><span class="tag tag-orange" style="margin-right:8px;">${acc.tag}</span>${acc.title}</span>
+            <span>▾</span>
+          </button>
+          <div class="accordion-body">
+            <ul class="oneliner-list">
+              ${acc.items.map(line => `<li>${line}</li>`).join("")}
+            </ul>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    /* ==================== CURRENT AFFAIRS & HISTORY ==================== */
+    function caCardHTML(item, idx, prefix) {
+      const todayLabel = getFormattedDate("en");
+      return `
+        <article class="ca-card">
+          <div class="ca-card-meta">
+            <span class="tag tag-teal">${item.category}</span>
+            <span style="font-size:12px; font-weight:700; color:var(--text-muted);">${todayLabel}</span>
+          </div>
+          <h3>${item.title}</h3>
+          <p>${item.summary}</p>
+          <button class="btn btn-outline" style="margin-top:10px; padding:6px 12px; font-size:12.5px;" onclick="document.getElementById('${prefix}-ep-${idx}').classList.toggle('show')">
+            View Exam-Point Analysis ▾
+          </button>
+          <div class="ca-exam-point" id="${prefix}-ep-${idx}">${item.examPoint}</div>
+        </article>
+      `;
+    }
+
+    function historyHTML() {
+      const todayShort = new Date().toLocaleDateString("en-IN", { day: "2-digit", month: "short" }).toUpperCase();
+      return `
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+          <h3 style="font-size:17px; font-weight:800; color:#ffffff;">On This Day in History</h3>
+          <span class="tag tag-amber">${todayShort} • GS</span>
+        </div>
+        ${SITE_CONFIG.historyEvents.map(h => `
+          <div class="history-entry">
+            <div class="history-year">${h.year}</div>
+            <h4>${h.title}</h4>
+            <p>${h.desc}</p>
+          </div>
+        `).join("")}
+        <button class="btn btn-primary" style="width:100%; margin-top:14px;" onclick="switchPage('exams')">Test History MCQ →</button>
+      `;
+    }
+
+    function renderCA() {
+      document.getElementById("homeCaPreview").innerHTML = SITE_CONFIG.currentAffairs.slice(0, 2).map((c, i) => caCardHTML(c, i, "home")).join("");
+      document.getElementById("homeHistoryPreview").innerHTML = historyHTML();
+
+      const cats = ["All", ...new Set(SITE_CONFIG.currentAffairs.map(c => c.category))];
+      const fEl = document.getElementById("caFilters");
+      fEl.innerHTML = cats.map(cat => `<button class="filter-pill ${cat === activeCaFilter ? "active" : ""}" data-cacat="${cat}">${cat}</button>`).join("");
+      fEl.querySelectorAll("[data-cacat]").forEach(btn => {
+        btn.addEventListener("click", () => { activeCaFilter = btn.dataset.cacat; renderCA(); });
+      });
+
+      const list = activeCaFilter === "All"
+        ? SITE_CONFIG.currentAffairs
+        : SITE_CONFIG.currentAffairs.filter(c => c.category === activeCaFilter);
+      document.getElementById("allCaList").innerHTML = list.map((c, i) => caCardHTML(c, i, "all")).join("");
+      document.getElementById("allHistoryPanel").innerHTML = historyHTML();
+    }
+
+    /* ==================== MARKS CALCULATOR & POMODORO ==================== */
+    function updateCalculator() {
+      const [pos, neg] = document.getElementById("calcPreset").value.split(",").map(Number);
+      const correct = Math.max(0, Number(document.getElementById("calcCorrect").value) || 0);
+      const wrong = Math.max(0, Number(document.getElementById("calcWrong").value) || 0);
+      const penalty = wrong * neg;
+      const net = (correct * pos) - penalty;
+      const total = correct + wrong;
+      const acc = total > 0 ? Math.round((correct / total) * 100) : 0;
+      document.getElementById("calcNet").textContent = net.toFixed(2);
+      document.getElementById("calcAccuracy").textContent = `${acc}%`;
+      document.getElementById("calcPenalty").textContent = `−${penalty.toFixed(2)}`;
+    }
+
+    ["calcPreset", "calcCorrect", "calcWrong"].forEach(id => {
+      document.getElementById(id).addEventListener("input", updateCalculator);
+    });
+
+    function renderPomo() {
+      const m = Math.floor(pomoRemaining / 60);
+      const s = pomoRemaining % 60;
+      document.getElementById("pomoDisplay").textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+      document.getElementById("pomoStatus").textContent = `Completed focus sessions: ${pomoSessions}`;
+    }
+
+    document.querySelectorAll("[data-pomo]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-pomo]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        clearInterval(pomoTimer);
+        pomoTimer = null;
+        document.getElementById("pomoStartBtn").textContent = "Start Timer";
+        pomoTotal = Number(btn.dataset.pomo) * 60;
+        pomoRemaining = pomoTotal;
+        renderPomo();
+      });
+    });
+
+    document.getElementById("pomoStartBtn").addEventListener("click", () => {
+      const btn = document.getElementById("pomoStartBtn");
+      if (pomoTimer) {
+        clearInterval(pomoTimer);
+        pomoTimer = null;
+        btn.textContent = "Resume";
+      } else {
+        btn.textContent = "Pause";
+        pomoTimer = setInterval(() => {
+          if (pomoRemaining > 0) {
+            pomoRemaining--;
+            renderPomo();
+          } else {
+            clearInterval(pomoTimer);
+            pomoTimer = null;
+            pomoSessions++;
+            localStorage.setItem("na_pomo_sessions", String(pomoSessions));
+            btn.textContent = "Start Timer";
+            pomoRemaining = pomoTotal;
+            renderPomo();
+          }
+        }, 1000);
+      }
+    });
+
+    document.getElementById("pomoResetBtn").addEventListener("click", () => {
+      clearInterval(pomoTimer);
+      pomoTimer = null;
+      pomoRemaining = pomoTotal;
+      document.getElementById("pomoStartBtn").textContent = "Start Timer";
+      renderPomo();
+    });
+
+    /* ==================== WHATSAPP FORM AUTOMATION ==================== */
+    document.getElementById("whatsappForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("inqName").value.trim();
+      const exam = document.getElementById("inqExam").value;
+      const slot = document.getElementById("inqBatch").value;
+      const msg = document.getElementById("inqMsg").value.trim();
+      const formatted = `Hello Next Aspirations!\nName: ${name}\nTarget Exam: ${exam}\nPreferred Slot: ${slot}\nQuery: ${msg}`;
+      window.open(`https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(formatted)}`, "_blank", "noopener");
+    });
+
+    /* ==================== MODAL HELPERS ==================== */
+    function openModal(title, html) {
+      document.getElementById("modalTitle").textContent = title;
+      document.getElementById("modalBody").innerHTML = html;
+      document.getElementById("appModal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("appModal").classList.remove("open");
+    }
+
+    document.getElementById("modalCloseBtn").addEventListener("click", closeModal);
+    document.getElementById("appModal").addEventListener("click", (e) => {
+      if (e.target.id === "appModal") closeModal();
+    });
+
+    /* ==================== INIT ==================== */
+    refreshDates();
+    renderCountdownTabs();
+    tickCountdown();
+    setInterval(tickCountdown, 1000);
+    renderBatches();
+    renderFreeExams();
+    loadQuiz("daily");
+    renderMaterials();
+    renderOneLiners();
+    renderCA();
+    updateCalculator();
+    renderPomo();
+  </script>
+</body>
+</html>
