@@ -1,0 +1,341 @@
+{
+  "updatedAtISO": "2026-12-30T23:57:00+05:30",
+  "displayDate": "30 December 2026",
+  "displayTime": "11:57 PM IST",
+  "totalCount": 25,
+  "liveFeeds": 5,
+  "categories": [
+    {
+      "id": "national",
+      "label": "National",
+      "labelBn": "জাতীয়",
+      "count": 5
+    },
+    {
+      "id": "international",
+      "label": "International",
+      "labelBn": "আন্তর্জাতিক",
+      "count": 5
+    },
+    {
+      "id": "sports",
+      "label": "Sports",
+      "labelBn": "খেলাধুলা",
+      "count": 5
+    },
+    {
+      "id": "awards_events",
+      "label": "Awards, Obituary & Events",
+      "labelBn": "পুরস্কার, প্রয়াণ ও দিন",
+      "count": 5
+    },
+    {
+      "id": "wb_economy",
+      "label": "WB & Economy",
+      "labelBn": "পশ্চিমবঙ্গ ও অর্থনীতি",
+      "count": 5
+    }
+  ],
+  "items": [
+    {
+      "id": "national-1",
+      "categoryId": "national",
+      "category": "National",
+      "categoryBn": "জাতীয়",
+      "headline": "Parliament Winter Session Day 7 updates: Parliament adjourned sine die, ending the shortest Winter Session",
+      "source": "The Hindu",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORk44VDlZbE96dFJRNnVYazkxakhFTGZlbEdtekoySndraExHRnpOZUQ0LUFNNTB2Sl9Lemp2Zml1ZmtTTC1TWlMyNFo5SEozY2Y1OE53dTVtRlN6VlZFNFFBSnZSOUZOVkNTUW91akdiNE1TWUtET3E1T3RGcXdxbGFEU085N0tNR25rQlBkSTR0Z19UWm9JZzhfR2NiS1NfSXFPYThyWWlHb2RlODJabi1ZcFFHaWV5ZlNuOUgyMzYyMUQ0eU9xaEdUWksxbDloeGc0S2xHTWMxMTZ5N1ptclVOS3FXOFJTZDhLcmRZTTEzYnc?oc=5",
+      "examTag": "GS Prelims & Mains",
+      "summary": ""
+    },
+    {
+      "id": "national-2",
+      "categoryId": "national",
+      "category": "National",
+      "categoryBn": "জাতীয়",
+      "headline": "'Our relationship not defined by single tweet': Youth Congress clarifies post, hits back at Himanta",
+      "source": "The Times of India",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMkJvYzZnS3dhd3pVNVZMLWJUSEY3WTIzUzlsQnViU01LLVFoY01PTW8xSk9xd3FOQnJIRHlMamJ0STVUUGNCd2hQR2JtSlV6WUcyd05JTlUzMGtOYVlTc0I1MUpacm16R1VmU1JQS2FOd1pHTmV2UEEzRFN0X1NwLWRRd0RnRWpiTGg0QWVzaFJ0cmk5TC1TcHpJcmtJT3JxS0RXZTUwdk1hYnNEYTVQcnJ3bDdGWnJvTUxzRmkzLXBUaWFwM3hlV3dLVEJzZDF1M2YxcDlFU2VQX0UwS2RKWXh0T0UyUERudkk2WlBfRk15ZXZhSFE?oc=5",
+      "examTag": "GS Prelims & Mains",
+      "summary": ""
+    },
+    {
+      "id": "national-3",
+      "categoryId": "national",
+      "category": "National",
+      "categoryBn": "জাতীয়",
+      "headline": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
+      "source": "The Hindu",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQejlkcUZySkt6UlI2cnVaTC1GTy1jMXpqV2xJNTY0cDhMSXc4RVJhb1NsT29BSnFnUUR5c21TLU5wbDlpdW54cUpPcTZaRFhpYTJIemdoMjd3Y3RPanlZbTdYc2tKOXp1RWZYbzh5dF9VdW5tY0g1MzhoMElfYkNTMjNYRFNSRC1FNUt4Mml4RTlzY1hlTzloTVlYU1F2YXM1cTlVSHgyb3Fxa24yOWlCTlp5MTJvclNjYzhjSHpvbEhPVlVIRFlLNkMzZmhEbkV3TTdsLUREZFTSAd8BQVVfeXFMTWdkSDRLcllQZ2V6U29GTlM0SERCWUpIa2lCeEFFV3NRajdsdzF3aHZia3AzZzhESmhhbGZvX3ZnVERDNWhsdjJ1WTdFT3ZIN0dtRjhPSE1jYlRCNzlUVkJoaWhfcHVEMHlDbGxDVklyZDFIVVBLci1pbzNNRFFXQk80QWpyT2Z5S0JrZ1NPVVF2TUo5RVZEd0VTSHBaY3M0OHMxbkxHU0NJc2U5cjcyOTBUQTRxQzRHYUtxbnlYX1JqX05uZzcxVjE2VGdvbHluMThkRU5jSEVYSmprV3pIaw?oc=5",
+      "examTag": "GS Prelims & Mains",
+      "summary": ""
+    },
+    {
+      "id": "national-4",
+      "categoryId": "national",
+      "category": "National",
+      "categoryBn": "জাতীয়",
+      "headline": "No More Toll Plaza Stops? Nitin Gadkari Announces Big Highway Plan",
+      "source": "NDTV",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVG9qM3IyVWtYd3hLT2ZVel96NTNmel9WT1ZSTmJWVDRONEFYRmFYMFo3VENYSmNpMHNkU0R5azFwamFFSVY1cHpTZU82ckU4YnA0eTI5b3JFc2pIR1dnV3h1V2RFeS03ckRmUVJKekFqd0lRY0plYnBMY09mLVB1TjQzYk00WEVleE15ZTFOQkxUZmI0NGFDaFZPWG92SWJOUUhQMWpKbGNqd9IBsgFBVV95cUxOeW91QXVBX1ppWi1vVF9pdXctM1BGNV9BaHJteDlMY0g2RFY0cEhPWmgyNEJsYlkwc2ZreWZjSEpwTk5OY2VaeUkwaFVleXBmWUY1VHNSaFk1VXJYaGN6NFFsVjhDOHdLcFVGS01NcjROWUtMcXd0bWFWUG5VcW9XU2dQdFh3NEwxNXFfSXFMc0pRX2U1ZmhlemZaNjRDRVZtanRjZzEzaEt5TUNYemp5RmZ3?oc=5",
+      "examTag": "GS Prelims & Mains",
+      "summary": ""
+    },
+    {
+      "id": "national-5",
+      "categoryId": "national",
+      "category": "National",
+      "categoryBn": "জাতীয়",
+      "headline": "Heavy snow, avalanches hit Himachal, Uttarakhand; 326 roads shut, tourists stranded",
+      "source": "India Today",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQeDR1TXRVV2h0OHo1aDdKTVhUcDdoRVp5Q0FLa0ZNdDlpWUlWV2RYVF96Q0RKX29QM1RUUUdpVjZtV183SHMxYTlEYU53Z3VzMGhCTlVsdlZTWFhZNHBPN29FSXhjeVpqbUY3eU1uUzVZNVRBV2x4NW5zZDROM1E0aFhYY21OaEphSzM0N1ZKd2tMekpMd3R1d1RZUWpWa0JYX2VPY2hycFFVblZ3b0J5TzRaekxMU2pUTjZlT1YxeDRrSDlwVVV4elBmZ05wT0tjR3JLZjJDeDJ3R0podDRLaVJSWWpScFhqZ1VITk1KNG4tSEJQ0gH6AUFVX3lxTE5CZHVGNzB2OVhTNTRJeVRXdmRNdVl5YjFnTlBhbDVndFpSQTM2b2VjMndLUmFJSzF2MzI3ZkhFcUNaNXBoMHRFVGlKOVlPeERnVHI3Z3RQbUtlRUxGZTRJR1B5eS1KLXJDVHdib1l1UUtud3M5VnhXWENTUV9OamJtdmtkNjdfdHpiVnY2NzRRaGZwRkRFSmc3SUk4bXE0d3hCVGhQQ2Q3WHNxOXdSODBJYWdyMFZYV0p0X2x3clZtZU1iSWpYYlZ1cmloVkFiSEg1QVdua3ItQzZOdGJpX2dRSTRMdkhSQlhBUDBrV3NMR0tyQXRtTVpsWXc?oc=5",
+      "examTag": "GS Prelims & Mains",
+      "summary": ""
+    },
+    {
+      "id": "international-1",
+      "categoryId": "international",
+      "category": "International",
+      "categoryBn": "আন্তর্জাতিক",
+      "headline": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
+      "source": "The Hindu",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRjQ1YTZBVUE5elFKd2F0Yk5VbmZJSE51SmN5Qjd1WHREc2NpNWl1SkhtbmdMVFZOVmxkU0dLRmU1aG1fdUtiYXFxQWFQQzlKS2NXYjVGZFJOOG5wWkZYTTVJcnpZa25YcG9RREtiTkx1TXBNblVRR1M5ZDdFeXhaaGhXd1Z2Sk95ak5zRmlXNVBoVDRfTzZsbm52Q0dydVYxMnNwRVY0WlExQTTSAbIBQVVfeXFMUENydU5mS2pEVDhyZ1ZiYkZhLV9GMWpnaFZGTy0zNmlXb2NEalFLUGE0dVBES1hsUzhXa1BTQ0Rob0JLX0w0cDdJYnV6LTBDamRrTC1DX3BfQTRIQUNxeExtSVZQVE1MdVpFd0dUSWc3elY5ZEFsMHVDOVJuRElKWkVKTWsxN2VNbmNrVEV2TVRLeHcySTlTc21CM3N0RHd1WGlVOVA1SloxVWJCaVBwaFljZw?oc=5",
+      "examTag": "International Affairs",
+      "summary": ""
+    },
+    {
+      "id": "international-2",
+      "categoryId": "international",
+      "category": "International",
+      "categoryBn": "আন্তর্জাতিক",
+      "headline": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
+      "source": "Al Jazeera",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
+      "examTag": "International Affairs",
+      "summary": ""
+    },
+    {
+      "id": "international-3",
+      "categoryId": "international",
+      "category": "International",
+      "categoryBn": "আন্তর্জাতিক",
+      "headline": "\"Muslim In US, Not In Pak\": Ahmadi Man To Trump About Religious Persecution",
+      "source": "NDTV",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPamkwNjM3OUQzSVpfNXpBeGNCRk53QU5aY0tqeU9ONXFZckE2REhRRW9xYzdCbFJWbmZXZmxOaks2SHMxNjhmMkhDUm1mZkxBSENpX0lsSVBORDd1QW5ENnRiUE9zNGg3b25ZdUJDbXZOQkF1akNNcUtBZExoSzFaRklrQXdZUFZQemRBSVJINjZwRnl3RHVZeExsVmN5LUtQSHQtUlRsVHYwWHFLbEhIcGVUMXRPT3hsalZv0gHDAUFVX3lxTE5Ed0x2cmNYTUJXX0xDNXVvdFA5NGxqT2hsZ3pSaEF2ek9IZUo4VUp5MGdrd2tOVnVZZVE4aXFfbHNmc0hPcEZuVlZDbDlqRTVkSzZyejRjTWZseGc5aTRTQndobjRKcWg0aTZjSVBpTTBxUlQ1WGIyWHhhdWtqOUJieXo3aU9kSC1qNk4tT1JqWG9xUUU3REw4c0hseTZkZDd5cFhPRmhJd0t3Uml2VDIwa3VsZVVCYmpYclFpV3pxLU4tYw?oc=5",
+      "examTag": "International Affairs",
+      "summary": ""
+    },
+    {
+      "id": "international-4",
+      "categoryId": "international",
+      "category": "International",
+      "categoryBn": "আন্তর্জাতিক",
+      "headline": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
+      "source": "The Hindu",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOR0xXbGRWM0RnaUFSZDdoaWYxeWR2RjlEaVgxY1NXaVJ4cERrZDNPcmZidF9yLTFPRXM2WHZPRExXMV9sRmE3Z3ExRzBhSzFOWTlDNi1yazRqanpUT1hnTVBUTENvS01KNVhYM0RmWVU0SE90UldUbnFlald0cng0UWpKMlREaXhPV3BlbzR4NXVqdmVjVWI2aFI3di1oc3pKMERyWlcySHNGb0l2OGVUdmhhVk9FSWMtVUc3am1WdDZraEc1ckdyMHN4UmNscWI5ZjJwVF92RHNNcVJFQWRDbzVLWnVHNTJlT1ZBZmRoQ0lCd0JFYmhv0gH-AUFVX3lxTFBpZlNnQU13aWh1WjlPbU9lNHpNMzJ3NFlUeDZrSVA5Y3E0WFphOTZSdUJIa0RzV19jYjVqZ2FFNC1MWFJnaG94S0lpNUJPdmVKT3BzUV94NkZsbk9fUXVLNHRDV2U0c1Zob1pWd1lnTXhBY2g1Vi1FcWdJVG9rc3dGell6dlhwVEJWVHk5VzRnc0lzT3doN2lpWWVmTTFYbWVkamYzdGNsNmtoempKUnR2X19FUml6cHZYNFNNajRzZUp2NWNXYVVwRk5qbTdsb00yVWJjcmh1NmNoX1l1eWtjSzNORkw5ZVg3bFlwNHRxZ3B2Wkp2SGR0NFJkWVhB?oc=5",
+      "examTag": "International Affairs",
+      "summary": ""
+    },
+    {
+      "id": "international-5",
+      "categoryId": "international",
+      "category": "International",
+      "categoryBn": "আন্তর্জাতিক",
+      "headline": "Ex Israel PM Netanyahu delays exit from official residence, Eisenkot stays in hotel",
+      "source": "The Times of India",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZzk5elBRMVpha2x6bkNIc1VCS1VENEc0OGhGTW9nTldhZWdLLTlsQVNKejBwYnh5MFloeUJ2YkpoU29mUnBZaGcwenNRdEhacjlHMDdINkg2MEJadlIyTndPcWhSd056ZThLS1dTdjduS2JFRWE1WmlzbDViS3RKNlNHc0FKeWwta2UtaFAwd3ZrMExsNmZVbzFLbDNLb1ZfRlRnUng3aDVZZEM0Si1MYW5Cc29uNTBsVkZlQ3RKQXg3RzAxTUVOcHFyU1l0OThEMEx3ckE3UkM2VmlwaE5CS1l0N1dGdUtPUU90Mnk1RXRkSWFs?oc=5",
+      "examTag": "International Affairs",
+      "summary": ""
+    },
+    {
+      "id": "sports-1",
+      "categoryId": "sports",
+      "category": "Sports",
+      "categoryBn": "খেলাধুলা",
+      "headline": "Hyderabad Kingsmen drop Jason Gillespie as head coach",
+      "source": "Cricinfo",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVBjazJOeVM2OU92ZF9wS0JQdVBUQWM3ZVdlVVF0ekxMSGI3a2x6WV9sQjNoSFM5MGdENzRwR1lyejB6UEMtbzJGdjBad0tCUXpQdGV6TjRZYlVWTDZZajRRTzRFY296Y3hfeU44czdZblhRb0Q0Qy1qRV9HWnM2NmUyTGdJQkw2em1EQzZObVlXaExrcDBR0gGoAUFVX3lxTE0zOGcxVF92OTB4ZDhQOUNBd3U5a1J0NXlkcjFCSjRfakxtU3RhSUF0aTVPNGptTzdKOTBsVEg2Mnhia29tNFNsdzNVUVR2Qk9tR0xSYjZqNndKTTlacWtwWG84emtiRGttR0ZzVzlDN0UxNk9oMGlJR0c0Z1hPd1pmZXRQeGhKUjdaREs4cjFWQ0xtZXhON040Tk5ESlRrRnN2dFpDRV9fdw?oc=5",
+      "examTag": "Sports GK",
+      "summary": ""
+    },
+    {
+      "id": "sports-2",
+      "categoryId": "sports",
+      "category": "Sports",
+      "categoryBn": "খেলাধুলা",
+      "headline": "Chess drama at World Blitz! Controversial draw between Chinese GMs secures semi-final spot",
+      "source": "The Times of India",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbmppYVBUeG5mSHFLdDZLUmh2T0tpaE1XUlJadF84eDV6RDNhTGtvNUM1SXBvV0RrTE85cU5yczlUNkFVMG1IR1RXcmV5d2g2ck04VXZjQTEzck54SElRMlhSOElmNmI1LUkxMmJXeFk0bEFjT2stZnlGejZKRXRJLUFsT0p5V2JpRk1FUmVKd1JybGFUclk4cjR1VmdhVVB0QnFZdnJZV2tDa3NKdnZpTjhmRG5sNDdGVzFMbGhENXA1WGxfckJfYk9qaXhKOTVmNTNmYk9BREtNRDhaMWZzLXdFcGdnOExpd1IxRWtoYkpJbkY5aUlZ?oc=5",
+      "examTag": "Sports GK",
+      "summary": ""
+    },
+    {
+      "id": "sports-3",
+      "categoryId": "sports",
+      "category": "Sports",
+      "categoryBn": "খেলাধুলা",
+      "headline": "Umpire SK Bansal dies aged 86",
+      "source": "Cricinfo",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa0tHYkZxbUVTVG03UWdTcTlmMlhoZ09ELUNJVU02bE1HTjFyV0Fva2ViaEJEdVc3Wlh5ZW5hQVFnTUk3MldWem1nMkh3aU8wcExPVDU2UUF1RFZUS1pmdFM3dDljVWxvMzRrdFJmb3Uya0NyRUZIUjF1cHk4cm91dGFDYXBOd9IBlwFBVV95cUxPYW94Tm80NUQxbHk5cWIyMUpjYmtFRG9iM3k5XzU1N3ExWjh0X2JWVVNxMzFka0FCU3Z3cUhEbmltNTUxRkl5RkNMZlA1WU4yQ19vZEp6T1h1X3N4Szd5N2EtdjNJOEp2RUJaQU9WN21DQ1VrdmN0bkJ5cThiMjY5eUwwNUFLWnJYVWE3OWIzMHVfb2M2ZUFB?oc=5",
+      "examTag": "Sports GK",
+      "summary": ""
+    },
+    {
+      "id": "sports-4",
+      "categoryId": "sports",
+      "category": "Sports",
+      "categoryBn": "খেলাধুলা",
+      "headline": "Sahibzada Farhan joins Abhishek Sharma as No.1 T20I batter",
+      "source": "Cricinfo",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0xyeTBGYzZjV3lURklaclNKZkx4YWJnUzUwa2F5Z3BrOGcyNWl3T0ZMLVNmc3dkN0hDWllPcGlNYzFDZzAwUTdId2FLbFJHS1pNelBTSld0Nno3VjhXeHFxdjhHbnpmQjU3dDlrRzdWaDJmVVoyaTFha0RXMTRJMDB0Rm5XQ1dtbkg3Yzl1VEJ3UmxGLWs5WUNTa0VDY2FVX2R5Z3ZzSDhSZ9IBuwFBVV95cUxNLTJrVy1tNkpqaWdSSzNuUnotTHFVa1NxeV9xQlQxTlpIRGp2N1ZCX0ZXa0sxNUNhS1N1WkFrc0doX3FYbDlyN0FyM083QWg5WWotaUQtVDQ0ZGpwTDFRazljVDlkMXI3RFpaS0ZFSURQMXVOc2FsUVR0VmtHNDBiWW5aZWsxQ1FjRFZYbFl3dTM2NHVYVXVRSlFvRjBjUVJBdTVINGJPa3FsRi1kSzhoOWxIdEFLWWtaakhZ?oc=5",
+      "examTag": "Sports GK",
+      "summary": ""
+    },
+    {
+      "id": "sports-5",
+      "categoryId": "sports",
+      "category": "Sports",
+      "categoryBn": "খেলাধুলা",
+      "headline": "Most runs in 2026: Ishan Kishan leads India's run charts as Harry Brook becomes the only batter to breach",
+      "source": "The Times of India",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOU3gzd2JiM19Ta0pMM2FKUkhQOW9OR2tIclE4TlAxbGh5bER5bVBTTjF2MjhIYWg2U2lhc3B4MEhoNUhsNnRLU0RYRUZlSE9zcjVhb1cxdGF4UmFpTTJUTDBXZmtFU2JwUEZmb2pTRGtOb2N4NjBoT2NQM0JHcnluM2JOVDYzNTZuNVlXTGtiR1NIRWt0cm4xNlh2SVEwV2JreVpEdXlrYUJmSHZWbDRmcDdUMVBid3BNcE5kZ1BOc2hhMC1YTkMxbGpyaDJjZXhzM01tWGJpd3dZUkVmZ3Z0eDl2dHB0OU0zaHFVY0l6TExsaGhGdjZ5X0twTWZlWWJfeEFtNVZHd1AwOWVtWlhPY2hTUTREVktqa3lwRkIxUkc?oc=5",
+      "examTag": "Sports GK",
+      "summary": ""
+    },
+    {
+      "id": "awards_events-1",
+      "categoryId": "awards_events",
+      "category": "Awards, Obituary & Events",
+      "categoryBn": "পুরস্কার, প্রয়াণ ও দিন",
+      "headline": "Tommy Simsek appointed Head Physiotherapist of Indian Men’s Cricket Team",
+      "source": "BCCI",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM2RhRGhwZVFzX0VyRDg0MDRSNDFpR01YSWpsZmlDRWdXU3NUNUJUVFFSTUoxUkFsOVFIUWpzLVdqRC1leUhPWERNM0t5WnVlNzNZeVBmODk2WVNQVDRlRmlIMm1TaHNuNTA0SmkxMDF0UVNhWmR3M2M0NUN2TEZZd3UweXBRZ19zZG9tSjFlUWZQMWpIRGIzVFBQek9wNFRrcGVWMFV0WQ?oc=5",
+      "examTag": "Appointments",
+      "summary": ""
+    },
+    {
+      "id": "awards_events-2",
+      "categoryId": "awards_events",
+      "category": "Awards, Obituary & Events",
+      "categoryBn": "পুরস্কার, প্রয়াণ ও দিন",
+      "headline": "There is a Quantum Leap in the Performance of the Space Sector, particularly after the Space Reforms were Rolled out by PM Shri Narendra Modi: Dr Jitendra Singh",
+      "source": "Press Information Bureau",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91U3FOM3RnaTBoT1dmMU5rMVBZRzByS3ZlbEZybW5hU1FUdHNMTnBkc0xPUV9zOGMwTmFOSzhtZDJCWG9QMTdFZ2ZfWm14SFFnZnJhcWNNR3RENW9kQW5LQWxYWUtNOW1CS0dTM05femlDZlRYZF9HSWhkYw?oc=5",
+      "examTag": "Science & ISRO",
+      "summary": ""
+    },
+    {
+      "id": "awards_events-3",
+      "categoryId": "awards_events",
+      "category": "Awards, Obituary & Events",
+      "categoryBn": "পুরস্কার, প্রয়াণ ও দিন",
+      "headline": "Govt preparing guidelines for ₹2,814 cr scheme to promote critical mineral processing: Reddy",
+      "source": "ET Government",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNN3ZUd01jT1JwbE9HQWM1QlJyVml1MnMtQmRQQ2dkR2EtN0pyN3RTakhrR0FYMGZoakYzT2ZBR2JpQnp3Q2FMQVIxM3RyY3BtdU9rU0FjcXd1OTlDOTJnYmFfYlI3Q2dTeXljbFRIaWVhR3E2Z0Z2djFCN2V2ZUZGS1Y0blpVOGFqeDNtcWZmUThVR3FjelFMT3BUQzg5bTloUlN5V1h4bTR1Q2xrWXpfRHBTbkl1RzVUeS01WXJ0dUhlSmt6T3BzeFNPc29KeGF3d3BZSU9SXzRPZHZDWXZmRnVqbGJPajBDV25Gem9oSldSUdIB9wFBVV95cUxQVTNRVXZXcmR6NEF2ZGgxRzRaRkpEWmtJTnlXNW1YT3RNZ29hUWdLTjc2QzE4NEpuMGpIZm55NGo5a3FOQjByOC1haTRoNk1ZS1dtbGtpTmUtT19JcGNNMm5BaGFuWDFsNTdkRFNTa0ZiSlRjVGJsdEQyd1lZWXFpTTJ2X2ZLQ0xLTVM2bDVGWjN4VGJDdnhtRTNJWElISmwzOTRiUlhDVzhxazRodTkySTZXaGpVR0I5OE5XOFphNnA3WkZWeFpMVXNIaE9YdUtQSFltU0NtN2xzRGc0RDNFMzlha3FoeGhMZkdkVEpNQ1pIVmppM0ZN?oc=5",
+      "examTag": "Events & Schemes",
+      "summary": ""
+    },
+    {
+      "id": "awards_events-4",
+      "categoryId": "awards_events",
+      "category": "Awards, Obituary & Events",
+      "categoryBn": "পুরস্কার, প্রয়াণ ও দিন",
+      "headline": "Union Minister Pralhad Joshi says SAHAS scheme to strengthen India’s green hydrogen ecosystem",
+      "source": "News On AIR",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQnR1QlF6Y1RKaGFkdHFqY24zNVBfX2hTbXdVMVR1M2ZxWDdmQlpHc1IxUGNHQWtYZm5iUnRaX3BNaEFtLVQya0ZjVXVfY2k1S3Jwd2luYldIektuZkhQSU1fV2k1S19ZV1BDbEpjU1BrWUFzckRBY0xfN0RjZjFQbS0yT2FKdU11T0JYcGVCYWJpZnRHZV81VWtBbkRlOHItbF8xN2dBZTJydW1naENnS050LXNhNWwxOXc?oc=5",
+      "examTag": "Events & Schemes",
+      "summary": ""
+    },
+    {
+      "id": "awards_events-5",
+      "categoryId": "awards_events",
+      "category": "Awards, Obituary & Events",
+      "categoryBn": "পুরস্কার, প্রয়াণ ও দিন",
+      "headline": "India extends deadline to declare foreign assets under FAST-DS scheme to January 31",
+      "source": "The Economic Times",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQlA5cFA3d3RWdURIYjlhTVB3cHdHWVdhMFB4Y1FvSnVxTU95TldfaTdPTUJZMXFpT09sVG1JMWhoRWNpeVdFRUJBU3FHUG9WVjdIZl9jWkNUUlhtSkZaMC10cm1KbmlRN182TnpZb0paTElZRXVpc3BHeFdValhfN1B3ajdIbGd3Z0lndXpyR3ZoX1c2N2pCS0tGdDh6dFB0Z05FMVJEV1dNLUpVRkp6X2JRbG1iMWpob3JnU0l2NVBGbEQ2OTJNZjhrTXR0RFlRY09CZWlkV09seWR3WVpSXzFXcDFvWXN2Ml93QVpuQdIB9AFBVV95cUxPNFdPUTJ6V3RtVmRSS3paTFAxQXIxdHB0VWREVEFzUkRzb2VONU5zXzlUSnJCOUpkMTY5dGFaa2dnMWljVlltYmJiMXp1NDRwRnQ3bEJTMkZvWjFSR2R4ZjdDMUFCbUYtSEVzZGN5OXhqeEhCOVlBNmVrOUpWMEpuQlFjTTFTYnVTdkRjZzl5OGV6YThXS1dDc2RnSldWcFc2NFlfLWxMZ1dieEdhN0N5ZTNaMEFDd2R4QVJ2dnRjMXVRZ1ZGT21aeml3Zy1KUmFZZXYwNktZWHZOLWt5d2hocjB1U25aLXkzMkE4clJuOWJ5OWdH?oc=5",
+      "examTag": "Events & Schemes",
+      "summary": ""
+    },
+    {
+      "id": "wb_economy-1",
+      "categoryId": "wb_economy",
+      "category": "WB & Economy",
+      "categoryBn": "পশ্চিমবঙ্গ ও অর্থনীতি",
+      "headline": "Union Finance Minister Smt. Nirmala Sitharaman meets Shri Suvendu Adhikari, Chief Minister of West Bengal, in New Delhi, today",
+      "source": "Press Information Bureau",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWUlqcV9QdlM2ZlFwRkV0LXlkczlBUWk0NndOdGlVZDliclRIaDdGN3Rpcm5kT21pN0o0M0JSeXdxYmlDSy0yY0NBbVFyM2JWUy04RWhaYTlObzJvYUpwdjJnb1IyXzRraHJoS044N1A?oc=5",
+      "examTag": "West Bengal Special",
+      "summary": ""
+    },
+    {
+      "id": "wb_economy-2",
+      "categoryId": "wb_economy",
+      "category": "WB & Economy",
+      "categoryBn": "পশ্চিমবঙ্গ ও অর্থনীতি",
+      "headline": "BJP eyes Bengal industrial revival with 2026 policy overhaul, puts Singur back in focus",
+      "source": "The New Indian Express",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeUIxRldQSVlrOGtKdkhBNmVwWlZMaF8xMFFMenpweHktd19MOEZ2Ml93THlWYnNVdDlrZTlNRThjcFBPMGh3MndYMTRDVTY4aHI0elZLYk5RVjhKUFgtdWs3Y0cyRS1nSzdVcmktbVlXbUdlZzNLYVNUUnFZY3lTMnVuZ0Q2TnFXUlNRYlh6Uk9qLWVMWnE3WGdYX2d1dTBqOWVMd0ZkMEpKei1aTGJoNC1mTTVORzZSVFU5MU1EY1BheDYxNEcxeWRxVG0tNHBLVDBQQlU1dG40N3NyakdJclBfTVHSAfIBQVVfeXFMTU92RDZod1gxMnBBSnhIUG5xSF9kWUpyakNGZmV3V1YwdHVyZkFoYVlHV0JTcElKMEZuRWdaRUM4dkY1QzdGYnc2UG5kalBqeUpnMkJjc0YydVVENFZRVGZZQXNpZnkyU2htclVwaVJobThxTlY5QmR0elRuUU9pb3dWNVhNUmw0Y1lFMkowaTZyX3dEXzdJU1U2WEFPSkJDWnZOZnhZVHBOclVQYVY3aXFYSkdTYXJpMUhDZFUyR0FaZmFKbDI4YjZzWUc3dWFsM2ZVM0cxYW9BeFplTlZ3NHVGUnk5dndJc1F3blVYNUdtVHc?oc=5",
+      "examTag": "West Bengal Special",
+      "summary": ""
+    },
+    {
+      "id": "wb_economy-3",
+      "categoryId": "wb_economy",
+      "category": "WB & Economy",
+      "categoryBn": "পশ্চিমবঙ্গ ও অর্থনীতি",
+      "headline": "Nearly 45% of gold loans used for consumption, RBI warns of risks",
+      "source": "BusinessLine",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHoxS2t2anFIci10VmxXbjlFbEMxU1Z6aTQ0NjFWaHk4MFNmV3U1OENSZkxTOHVwdlppaWFVNTZ3Qi16WHNrS0UxR2lrckhCUktjRWxiTHlzUWlNc1pOWFZvWjdSaS1zbkFyOFE4bVlncWx6bFVoX183QW9ZcFlLR21nZl9PdDV0MmdtV2s5S09oT1c0emdoTGVTMjFIREVNcGRGVmJyZTBYaEdIRERlcVpZV2RVM2xQd3I1TkJEdHE3U2NZSVU4bXhUcDNZTjk0MHBEU9IB2wFBVV95cUxPOVZVcVhmZ2lxNHVWdU1oT05LUXprdkFXZHdwZ3pvNmwwWWo0TE5aa0pMYTNmR3hHbVZaZnVDZzVYc1JYaF9jVDEzLXNqUFZpYm9WallobFgtOU1wMUg5dFBzSldfUGRGZm1WQzJNZGxibUZjVy1QWUJSVDhROWQtbUp3aGZiV0pSNnllX2NEMkFqcnctZDR5dGU0UzA4SVgtdUprY09lTDYzQmI5QVJqd3VwQmU1Q2RWZlpiMUZQY0pkVF9yYktZbG1HbHp1VGNFNFpQaU1rbkRLeEU?oc=5",
+      "examTag": "Economy & Banking",
+      "summary": ""
+    },
+    {
+      "id": "wb_economy-4",
+      "categoryId": "wb_economy",
+      "category": "WB & Economy",
+      "categoryBn": "পশ্চিমবঙ্গ ও অর্থনীতি",
+      "headline": "RBI asks banks to simulate over two dozen cyberattacks, fraud scenarios amid rising AI threats: Report",
+      "source": "The Times of India",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdDVoOTNGVFY5ZVJsYVFUTFd6Ui1NWnBZeWVIMHp3LWFmQXhTR0ZYWWtUdzg2MDFDeXdmOWpVUXNRTmNrdFZxTmMzcGNGQmViRmszX1dZU19mVnVvOVVZVVJhcTMxY2YzQXZtSjZMSVZ2Z2xtOHNGeG5QbUhaX25TSjNkUUtxelp5SEF6ZzFEcmVPTllYcVRPZzJqY25oX3pxdkhXMmZhZ3lvQ053RmNBZTRZOEllSG5CR3RWVmFnV3N4OFdxcnM5QjBoeDJTUGd3eEk3QzZlOWtIV3k3cXJ0dG5uMDFVLXdta1FTQkNOb0FrNy1JTVlzX2RFYTdKcG9GT2NLLTJUVnFaNHhfZU9CMy1iQmfSAZoCQVVfeXFMT0QtaWV6YVplTE52eWRQdmVJaXU2RkZ0TEJNejFFMGpNMlEySEgwVHpNdnh2MmJ1UFdtY0Jxa0tyQko2NXVydHZUdWRwazNZZzJESTRkOVVka2NndjdmUDhzcGJlNEJyUG9GWEZqWDhXdXFxQ2dscE5YbEhuaTlKNWNjT1A5eTlvajRzemhxT2hsUmVKNVIxY010WmQtNHNZczF3M2pSWjl5Q1l3bThRMjZBbzV0QXRZOHF2SEVrM2dPc1RFOUJWeFRiWDVOdFctd202NzlVX0xVamR4ZV9UNlZUSmNXXzlxd1lBcXVaUHNJMFl2LXFUZmc4LVBFWGNDQV9rM3c1dHFEVU5YSUl1WlF2WThVWnRRRWJR?oc=5",
+      "examTag": "Economy & Banking",
+      "summary": ""
+    },
+    {
+      "id": "wb_economy-5",
+      "categoryId": "wb_economy",
+      "category": "WB & Economy",
+      "categoryBn": "পশ্চিমবঙ্গ ও অর্থনীতি",
+      "headline": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
+      "source": "The Hindu",
+      "pubDate": "30 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOaFJsMF95a0xjbTlCaUd1VzNiUER5N055U0trVFlsaU1WZm52NXJ3dUtxRlVoeGgzMGxpNnZTWTFHX1dTY3NkTzBDdlp3bFhVb1MxT2JXeGVLblV6MUx5NG1WLS1laXljOGlqUUlsYlR1SUhEcEh1UUlNUVp1X0FKeUZ6WE1mRWJSa3NtNDd5TXpuT09GSXVkMDRjWTQxa1hhQzR1VDFNdW9TTTRhQUJZLUVpZFVXM1FLYTltV0FMVFRwRm5KbG9ZQTA2MGl4cVN1TFJ1MTNhVnFQSExHVUpDQms1YUtVSEFJUUVZLVMtNVVfbWpyc2dkYkQyTThyb3Z6ZGktTHQ4TXllMTVoT1U2b0tXaXB1UdIBnAJBVV95cUxNa3c2RkVYMlFoTkZGaDFpSmNrQWZZNjRrNnRFZHZBYTdzWUt2eHBxeHAxdlNTYlJiSl9kUTRFYS12a0tRWjNCXzc3cjU3UXVyRGpaa0lMRlhtcFpMYXp1MDRBN3ctTzVIWVg4YkRIVGprang1M0JLc0xxQTREdVpBVEJDQU9LcE5FZWU0azFJREpDVHRzQUZfUzFTQnV4OVR4eDNPdVMyRWR1ZEhmNWxWVDFVQnhTSkRrODBHWVIxcGxETzM5cUJwZVdvS0o5bFV4TnZrakhSZ1lBV3M1bEZQd1c1RHp5X18ycHVtR1lhdjd5MnNlWDN0Vm15S25kdDdUM1ZPV0RXaW5QdWlVbENsWnpJaDFHR2lBUElSTA?oc=5",
+      "examTag": "Economy & Banking",
+      "summary": ""
+    }
+  ]
+}
