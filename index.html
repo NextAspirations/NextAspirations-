@@ -2455,6 +2455,1217 @@
         transition: none;
       }
     }
+
+    /* ==================== CAMPUS CHRONICLES PHOTO GALLERY ==================== */
+    .gallery-section {
+      position: relative;
+      background:
+        radial-gradient(ellipse 68% 54% at 14% 18%, rgba(var(--gallery-ambient-rgb, 232, 93, 4), 0.11), transparent 66%),
+        radial-gradient(ellipse 60% 48% at 88% 82%, rgba(20, 42, 79, 0.08), transparent 64%),
+        var(--na-surface);
+      border-block: 1px solid var(--na-border);
+      transition: background 0.6s ease;
+    }
+
+    .gallery-section-head {
+      align-items: flex-end;
+      margin-bottom: 24px;
+    }
+
+    .gallery-mode-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 5px;
+      border-radius: 14px;
+      background: var(--na-bg-alt);
+      border: 1px solid var(--na-border);
+      box-shadow: inset 0 1px 2px rgba(11, 25, 48, 0.05);
+    }
+
+    .gallery-mode-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-block-size: 38px;
+      padding: 8px 14px;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--na-body);
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .gallery-mode-btn:hover {
+      color: var(--na-navy);
+      background: rgba(255, 255, 255, 0.65);
+    }
+
+    .gallery-mode-btn[aria-pressed="true"] {
+      background: var(--na-navy);
+      color: #ffffff;
+      border-color: var(--na-navy);
+      box-shadow: 0 4px 12px rgba(11, 25, 48, 0.2);
+    }
+
+    .gallery-view {
+      position: relative;
+    }
+
+    .gallery-view[hidden] {
+      display: none !important;
+    }
+
+    /* Shared Dual-Layer Atmospheric Frame (prevents face cropping across 4:3 and 16:9 photos) */
+    .gallery-ambient-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: blur(22px) saturate(1.25);
+      transform: scale(1.14);
+      opacity: 0.48;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .gallery-main-picture {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+    }
+
+    .gallery-main-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* ---------- Mode 1: 3D Tactile Print Deck & Story Stage ---------- */
+    .gallery-deck-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.32fr) minmax(300px, 0.92fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .gallery-deck-column {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .gallery-deck-stage {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      min-height: 310px;
+      width: 100%;
+      padding: 6px 26px 22px 4px;
+      touch-action: pan-y;
+      user-select: none;
+    }
+
+    .gallery-stack-card {
+      position: absolute;
+      inset: 6px 26px 22px 4px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #10203a;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      box-shadow: 0 18px 40px rgba(11, 25, 48, 0.18), 0 4px 10px rgba(11, 25, 48, 0.12);
+      transform-origin: 50% 85%;
+      opacity: 0;
+      pointer-events: none;
+      transform: translate3d(28px, 16px, 0) scale(0.9) rotate(6deg);
+      z-index: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .gallery-stack-card {
+        transition:
+          transform 0.56s cubic-bezier(0.22, 1, 0.36, 1),
+          opacity 0.42s ease,
+          box-shadow 0.4s ease;
+      }
+    }
+
+    .gallery-stack-card[data-stack-pos="0"] {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+      z-index: 4;
+      cursor: zoom-in;
+      box-shadow: 0 22px 48px rgba(11, 25, 48, 0.24), 0 4px 14px rgba(11, 25, 48, 0.14);
+    }
+
+    .gallery-stack-card[data-stack-pos="1"] {
+      opacity: 0.92;
+      pointer-events: auto;
+      transform: translate3d(16px, 8px, 0) scale(0.955) rotate(2.2deg);
+      z-index: 3;
+      cursor: pointer;
+    }
+
+    .gallery-stack-card[data-stack-pos="1"]:hover {
+      transform: translate3d(20px, 5px, 0) scale(0.962) rotate(2.8deg);
+    }
+
+    .gallery-stack-card[data-stack-pos="2"] {
+      opacity: 0.72;
+      pointer-events: none;
+      transform: translate3d(30px, 16px, 0) scale(0.91) rotate(4.2deg);
+      z-index: 2;
+    }
+
+    .gallery-stack-card[data-stack-exit="next"] {
+      opacity: 0;
+      transform: translate3d(-44px, -18px, 0) scale(0.96) rotate(-5.5deg);
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    .gallery-stack-card[data-stack-exit="prev"] {
+      opacity: 0;
+      transform: translate3d(44px, -14px, 0) scale(0.96) rotate(5.5deg);
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    /* Decorative archival print border inside top deck card */
+    .gallery-stack-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18), inset 0 -76px 64px -38px rgba(8, 17, 34, 0.65);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .gallery-stack-frame-badge {
+      position: absolute;
+      inset-block-start: 14px;
+      inset-inline-start: 14px;
+      z-index: 6;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(11, 25, 48, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      max-width: calc(100% - 140px);
+    }
+
+    .gallery-counter-pill {
+      color: #fde68a;
+      font-family: var(--na-mono);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .gallery-stamp-text {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .gallery-stage-expand-btn {
+      position: absolute;
+      inset-block-start: 14px;
+      inset-inline-end: 36px;
+      z-index: 6;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-block-size: 34px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(11, 25, 48, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+
+    .gallery-stage-expand-btn:hover {
+      background: var(--na-saffron);
+      border-color: var(--na-saffron);
+    }
+
+    .gallery-stage-bottom-bar {
+      position: absolute;
+      inset-inline: 18px 40px;
+      inset-block-end: 34px;
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      pointer-events: none;
+    }
+
+    .gallery-progress-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.96);
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+    }
+
+    .gallery-progress-track {
+      width: 100%;
+      height: 5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.28);
+      overflow: hidden;
+    }
+
+    .gallery-progress-fill {
+      width: 0%;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--na-gold), var(--na-saffron));
+      transform-origin: left center;
+      will-change: width;
+    }
+
+    .gallery-deck-hint {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--na-muted);
+      padding-inline: 4px;
+    }
+
+    /* Right Panel: Memory Journal */
+    .gallery-journal {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      background: var(--na-surface-soft);
+      border: 1px solid var(--na-border);
+      border-radius: var(--na-radius-lg);
+      padding: 24px;
+      box-shadow: var(--na-shadow-sm);
+      min-width: 0;
+    }
+
+    .gallery-story-body {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .gallery-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .gallery-cat-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      background: var(--na-saffron-tint);
+      color: var(--na-saffron-dark);
+      border: 1px solid rgba(232, 93, 4, 0.22);
+    }
+
+    .gallery-date-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--na-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .gallery-active-title {
+      font-size: clamp(20px, 2.2vw, 25px);
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--na-navy);
+      letter-spacing: -0.02em;
+    }
+
+    .gallery-active-story {
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: var(--na-body);
+    }
+
+    .gallery-journal-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+
+    .gallery-cheer-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-block-size: 38px;
+      padding: 7px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(190, 18, 60, 0.25);
+      background: var(--na-rose-tint);
+      color: var(--na-rose);
+      font-size: 13px;
+      font-weight: 800;
+      transition: transform 0.16s ease, background 0.16s ease, color 0.16s ease;
+    }
+
+    .gallery-cheer-btn:hover {
+      background: var(--na-rose);
+      color: #ffffff;
+    }
+
+    .gallery-cheer-btn.is-pop {
+      animation: galleryCheerPop 0.34s ease;
+    }
+
+    @keyframes galleryCheerPop {
+      0% { transform: scale(1); }
+      45% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    .gallery-cheer-count {
+      font-family: var(--na-mono);
+      font-variant-numeric: tabular-nums;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--na-rose);
+      font-size: 12px;
+    }
+
+    .gallery-cheer-btn:hover .gallery-cheer-count {
+      background: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+
+    .gallery-transport {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding-top: 14px;
+      border-top: 1px solid var(--na-border);
+    }
+
+    .gallery-ctrl-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-block-size: 40px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--na-border-strong);
+      background: var(--na-surface);
+      color: var(--na-navy);
+      font-size: 13px;
+      font-weight: 700;
+      touch-action: manipulation;
+      transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.14s ease;
+    }
+
+    .gallery-ctrl-btn:hover {
+      background: var(--na-bg-alt);
+      border-color: var(--na-navy-mid);
+    }
+
+    .gallery-ctrl-btn.primary {
+      background: var(--na-navy);
+      border-color: var(--na-navy);
+      color: #ffffff;
+      flex: 1 1 120px;
+    }
+
+    .gallery-ctrl-btn.primary:hover {
+      background: var(--na-navy-soft);
+    }
+
+    .gallery-ctrl-btn.is-paused {
+      background: var(--na-saffron);
+      border-color: var(--na-saffron);
+      color: #ffffff;
+    }
+
+    .gallery-ctrl-btn.is-paused:hover {
+      background: var(--na-saffron-dark);
+      border-color: var(--na-saffron-dark);
+    }
+
+    /* Perforated Contact-Sheet Filmstrip */
+    .gallery-filmstrip-wrap {
+      background: var(--na-navy);
+      border-radius: 14px;
+      padding: 12px 10px;
+      border: 1px solid rgba(11, 25, 48, 0.25);
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.3);
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+    }
+
+    .gallery-filmstrip-sprockets {
+      height: 6px;
+      margin-bottom: 8px;
+      background-image: repeating-linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0.24) 0 10px,
+        transparent 10px 22px
+      );
+      border-radius: 2px;
+    }
+
+    .gallery-filmstrip-sprockets.bottom {
+      margin-bottom: 0;
+      margin-top: 8px;
+    }
+
+    .gallery-filmstrip {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(56px, 1fr));
+      gap: 7px;
+      min-width: 360px;
+    }
+
+    .film-frame {
+      position: relative;
+      display: block;
+      padding: 0;
+      border: 2px solid rgba(255, 255, 255, 0.16);
+      border-radius: 7px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: #081222;
+      opacity: 0.68;
+      transform: scale(0.97);
+      touch-action: manipulation;
+      transition: transform 0.18s ease, opacity 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .film-frame:hover {
+      opacity: 0.96;
+      border-color: rgba(255, 255, 255, 0.52);
+    }
+
+    /* WCAG 1.4.1: active indicator uses border thickness, lift, and bottom gold bar */
+    .film-frame[aria-current="true"] {
+      opacity: 1;
+      border-width: 3px;
+      border-color: var(--na-saffron);
+      transform: translateY(-2px) scale(1.04);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
+    }
+
+    .film-frame[aria-current="true"]::after {
+      content: "";
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: 0;
+      height: 3px;
+      background: var(--na-gold);
+    }
+
+    .film-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+    }
+
+    .film-frame-num {
+      position: absolute;
+      inset-block-start: 2px;
+      inset-inline-start: 4px;
+      font-family: var(--na-mono);
+      font-size: 9.5px;
+      font-weight: 800;
+      color: #ffffff;
+      background: rgba(8, 17, 34, 0.72);
+      padding: 1px 4px;
+      border-radius: 4px;
+      line-height: 1.2;
+    }
+
+    /* ---------- Mode 2: Polaroid Pinboard Wall ---------- */
+    .gallery-pinboard-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .gallery-filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .gallery-filter-btn {
+      min-block-size: 36px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--na-border-strong);
+      background: var(--na-surface);
+      color: var(--na-body);
+      font-size: 12.5px;
+      font-weight: 700;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .gallery-filter-btn:hover {
+      background: var(--na-bg-alt);
+      color: var(--na-navy);
+    }
+
+    .gallery-filter-btn[aria-pressed="true"] {
+      background: var(--na-saffron);
+      border-color: var(--na-saffron);
+      color: #ffffff;
+    }
+
+    .gallery-pinboard-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .gallery-mini-progress {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--na-bg-alt);
+      border: 1px solid var(--na-border);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--na-navy);
+    }
+
+    .gallery-mini-bar {
+      width: 58px;
+      height: 5px;
+      border-radius: 999px;
+      background: rgba(15, 29, 58, 0.14);
+      overflow: hidden;
+    }
+
+    .gallery-mini-fill {
+      width: 0%;
+      height: 100%;
+      background: var(--na-saffron);
+    }
+
+    .gallery-pinboard-wall {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px 24px;
+      padding: 36px 26px 34px;
+      border-radius: var(--na-radius-lg);
+      background:
+        radial-gradient(circle at 20% 25%, rgba(255, 255, 255, 0.45), transparent 55%),
+        radial-gradient(circle at 82% 75%, rgba(180, 130, 72, 0.14), transparent 58%),
+        #efe4d2;
+      border: 1px solid rgba(112, 82, 46, 0.24);
+      box-shadow: inset 0 2px 14px rgba(84, 58, 28, 0.14);
+    }
+
+    .polaroid-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: #fffdf9;
+      padding: 12px 12px 16px;
+      border-radius: 4px;
+      border: 1px solid rgba(15, 29, 58, 0.12);
+      box-shadow: 0 12px 24px rgba(56, 38, 18, 0.18), 0 2px 5px rgba(56, 38, 18, 0.12);
+      transform: rotate(var(--polaroid-tilt, 0deg));
+      text-align: left;
+      width: 100%;
+      cursor: pointer;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.22s ease;
+    }
+
+    .polaroid-card:hover,
+    .polaroid-card:focus-visible {
+      transform: translateY(-6px) rotate(0deg) scale(1.02);
+      box-shadow: 0 20px 36px rgba(11, 25, 48, 0.24);
+      z-index: 4;
+    }
+
+    .polaroid-card.is-spotlight {
+      border: 3px solid var(--na-gold);
+      box-shadow: 0 18px 34px rgba(180, 83, 9, 0.28), 0 0 0 4px rgba(245, 158, 11, 0.26);
+      transform: translateY(-5px) rotate(0deg) scale(1.015);
+      z-index: 3;
+    }
+
+    .polaroid-pin {
+      position: absolute;
+      inset-block-start: -10px;
+      inset-inline-start: 50%;
+      transform: translateX(-50%);
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 32%, #fb923c, var(--na-saffron-dark) 72%);
+      box-shadow: 0 4px 6px rgba(11, 25, 48, 0.36), inset 0 1px 2px rgba(255, 255, 255, 0.65);
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    .polaroid-spotlight-tag {
+      position: absolute;
+      inset-block-start: 18px;
+      inset-inline-start: 18px;
+      z-index: 4;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--na-navy);
+      color: #fde68a;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .polaroid-media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      overflow: hidden;
+      background: #10203a;
+      border-radius: 2px;
+      margin-bottom: 11px;
+    }
+
+    .polaroid-caption {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .polaroid-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--na-navy);
+      line-height: 1.3;
+    }
+
+    .polaroid-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--na-muted);
+    }
+
+    /* ---------- Mode 3: Cinema Theater Reel ---------- */
+    .gallery-cinema-shell {
+      background: var(--na-navy);
+      border-radius: var(--na-radius-lg);
+      padding: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: var(--na-shadow-lg);
+      color: #ffffff;
+    }
+
+    .gallery-cinema-stage {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      min-height: 300px;
+      max-height: 540px;
+      width: 100%;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #07101f;
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45);
+      cursor: zoom-in;
+      touch-action: pan-y;
+    }
+
+    .gallery-cinema-stage .gallery-ambient-bg {
+      opacity: 0.56;
+    }
+
+    .gallery-cinema-stage .gallery-main-img {
+      transform-origin: center center;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .gallery-cinema-stage.is-playing .gallery-main-img.is-kenburns {
+        animation: galleryKenBurns 5.2s ease-out forwards;
+      }
+    }
+
+    @keyframes galleryKenBurns {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.045); }
+    }
+
+    .gallery-cinema-overlay {
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: 0;
+      z-index: 4;
+      padding: 48px 22px 20px;
+      background: linear-gradient(to top, rgba(7, 16, 31, 0.92), rgba(7, 16, 31, 0.45) 55%, transparent);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      pointer-events: none;
+    }
+
+    .gallery-cinema-overlay h3 {
+      font-size: clamp(19px, 2.4vw, 27px);
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+
+    .gallery-cinema-overlay p {
+      max-width: 780px;
+      font-size: 14px;
+      color: rgba(226, 232, 240, 0.94);
+    }
+
+    .gallery-cinema-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    .gallery-cinema-progress {
+      width: 100%;
+      height: 5px;
+      margin-top: 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      overflow: hidden;
+    }
+
+    .gallery-cinema-progress .gallery-progress-fill {
+      background: linear-gradient(90deg, #fde68a, var(--na-gold), var(--na-saffron));
+    }
+
+    .gallery-cinema-scrubber {
+      margin-top: 12px;
+      background: rgba(7, 16, 31, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .gallery-cinema-shell .gallery-ctrl-btn {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+    }
+
+    .gallery-cinema-shell .gallery-ctrl-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    .gallery-cinema-shell .gallery-ctrl-btn.primary {
+      background: var(--na-gold);
+      border-color: var(--na-gold);
+      color: var(--na-navy);
+    }
+
+    .gallery-cinema-shell .gallery-ctrl-btn.is-paused {
+      background: var(--na-saffron);
+      border-color: var(--na-saffron);
+      color: #ffffff;
+    }
+
+    /* ---------- Native Lightbox Dialog (Modern Web Guidance compliant) ---------- */
+    dialog.na-lightbox {
+      width: min(96vw, 1120px);
+      max-height: 92dvh;
+      padding: 0;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 20px;
+      background: #0b1629;
+      color: #ffffff;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+      overflow: hidden;
+    }
+
+    dialog.na-lightbox[open] {
+      display: flex;
+      flex-direction: column;
+    }
+
+    dialog.na-lightbox:modal {
+      overscroll-behavior: contain;
+    }
+
+    dialog.na-lightbox::backdrop {
+      overflow: hidden;
+      overscroll-behavior: contain;
+      background: rgba(8, 17, 34, 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .lightbox-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      background: rgba(255, 255, 255, 0.04);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      flex-wrap: wrap;
+    }
+
+    .lightbox-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      flex: 1 1 220px;
+    }
+
+    .lightbox-head h1 {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #ffffff;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .lightbox-head-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lightbox-tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-block-size: 34px;
+      padding: 6px 11px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .lightbox-tool-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .lightbox-tool-btn.is-active {
+      background: var(--na-gold);
+      border-color: var(--na-gold);
+      color: var(--na-navy);
+    }
+
+    .lightbox-close-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .lightbox-close-btn:hover {
+      background: var(--na-saffron);
+      border-color: var(--na-saffron);
+    }
+
+    .lightbox-stage {
+      position: relative;
+      flex: 1 1 auto;
+      min-height: 280px;
+      height: clamp(320px, 60dvh, 620px);
+      background: #060d19;
+      overflow: hidden;
+    }
+
+    .lightbox-stage .gallery-main-img.is-fill {
+      object-fit: cover;
+    }
+
+    .lightbox-nav-btn {
+      position: absolute;
+      inset-block-start: 50%;
+      transform: translateY(-50%);
+      z-index: 6;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(11, 25, 48, 0.78);
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-nav-btn:hover {
+      background: var(--na-saffron);
+      border-color: var(--na-saffron);
+    }
+
+    .lightbox-nav-btn.prev { inset-inline-start: 14px; }
+    .lightbox-nav-btn.next { inset-inline-end: 14px; }
+
+    .lightbox-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding: 14px 18px;
+      background: rgba(255, 255, 255, 0.04);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .lightbox-caption {
+      flex: 1 1 320px;
+      min-width: 0;
+    }
+
+    .lightbox-caption strong {
+      display: block;
+      font-size: 12px;
+      color: #fde68a;
+      margin-bottom: 2px;
+      letter-spacing: 0.03em;
+    }
+
+    .lightbox-caption p {
+      font-size: 13.5px;
+      color: rgba(226, 232, 240, 0.92);
+      line-height: 1.45;
+    }
+
+    /* View Transitions (literal values since pseudo-elements live on <html>, outside .na-app) */
+    ::view-transition-group(gallery-stage),
+    ::view-transition-group(gallery-polaroid-0),
+    ::view-transition-group(gallery-polaroid-1),
+    ::view-transition-group(gallery-polaroid-2),
+    ::view-transition-group(gallery-polaroid-3),
+    ::view-transition-group(gallery-polaroid-4),
+    ::view-transition-group(gallery-polaroid-5) {
+      animation-duration: 0.38s;
+      animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @media (max-width: 1024px) {
+      .gallery-deck-layout {
+        grid-template-columns: 1fr;
+      }
+      .gallery-pinboard-wall {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 680px) {
+      .gallery-mode-bar {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .gallery-mode-btn {
+        justify-content: center;
+        padding: 8px 6px;
+        font-size: 12px;
+      }
+      .gallery-deck-stage {
+        padding: 4px 22px 18px 2px;
+        overflow: hidden;
+      }
+      .gallery-stack-card {
+        inset: 4px 22px 18px 2px;
+      }
+      .gallery-stack-card[data-stack-pos="1"] {
+        transform: translate3d(10px, 6px, 0) scale(0.955) rotate(1.6deg);
+      }
+      .gallery-stack-card[data-stack-pos="2"] {
+        transform: translate3d(18px, 12px, 0) scale(0.91) rotate(3deg);
+      }
+      .gallery-stack-frame-badge {
+        padding: 5px 9px;
+        font-size: 10.5px;
+        max-width: calc(100% - 126px);
+      }
+      .gallery-stage-expand-btn {
+        inset-inline-end: 30px;
+        padding: 5px 9px;
+        font-size: 11px;
+      }
+      .gallery-stage-bottom-bar {
+        inset-inline: 14px 34px;
+        inset-block-end: 26px;
+      }
+      #galleryDeckModeLabel {
+        display: none;
+      }
+      .gallery-journal {
+        padding: 18px;
+      }
+      .gallery-filmstrip {
+        min-width: 0;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 5px;
+      }
+      .gallery-pinboard-wall {
+        grid-template-columns: 1fr;
+        padding: 28px 16px 26px;
+      }
+      .gallery-cinema-shell {
+        padding: 12px;
+      }
+      .gallery-cinema-overlay {
+        padding: 36px 14px 14px;
+      }
+      .gallery-cinema-overlay p {
+        font-size: 12.5px;
+      }
+    }
+
+    /* Specificity & layout safeguards (overrides .na-app button { color: inherit }) */
+    .na-app .gallery-section {
+      overflow-x: clip;
+    }
+    .na-app .gallery-journal > * {
+      min-width: 0;
+      max-width: 100%;
+    }
+    .na-app .gallery-filmstrip-wrap {
+      max-width: 100%;
+    }
+    .na-app .gallery-mode-btn {
+      color: var(--na-body);
+    }
+    .na-app .gallery-mode-btn:hover {
+      color: var(--na-navy);
+    }
+    .na-app .gallery-mode-btn[aria-pressed="true"] {
+      color: #ffffff;
+    }
+    .na-app .gallery-stage-expand-btn {
+      color: #ffffff;
+    }
+    .na-app .gallery-cheer-btn {
+      color: var(--na-rose);
+    }
+    .na-app .gallery-cheer-btn:hover {
+      color: #ffffff;
+    }
+    .na-app .gallery-ctrl-btn {
+      color: var(--na-navy);
+    }
+    .na-app .gallery-ctrl-btn.primary {
+      color: #ffffff;
+    }
+    .na-app .gallery-ctrl-btn.is-paused {
+      color: #ffffff;
+    }
+    .na-app .gallery-filter-btn {
+      color: var(--na-body);
+    }
+    .na-app .gallery-filter-btn:hover {
+      color: var(--na-navy);
+    }
+    .na-app .gallery-filter-btn[aria-pressed="true"] {
+      color: #ffffff;
+    }
+    .na-app .gallery-cinema-shell .gallery-ctrl-btn {
+      color: #ffffff;
+    }
+    .na-app .gallery-cinema-shell .gallery-ctrl-btn.primary {
+      color: var(--na-navy);
+      flex: 0 0 auto;
+    }
+    .na-app .gallery-cinema-shell .gallery-ctrl-btn.is-paused {
+      color: #ffffff;
+      flex: 0 0 auto;
+    }
+    .na-app .lightbox-tool-btn,
+    .na-app .lightbox-close-btn,
+    .na-app .lightbox-nav-btn {
+      color: #ffffff;
+    }
+    .na-app .lightbox-tool-btn.is-active {
+      color: var(--na-navy);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      ::view-transition-group(*),
+      ::view-transition-old(*),
+      ::view-transition-new(*) {
+        animation: none !important;
+      }
+      .gallery-stack-card,
+      .polaroid-card,
+      .film-frame,
+      .gallery-cheer-btn.is-pop {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
   </style>
 </head>
 <body class="na-app">
@@ -2602,6 +3813,7 @@
             </ul>
           </li>
           <li><button type="button" class="nav-link-btn" data-page="materials" data-i18n="navMaterials">Study Notes</button></li>
+          <li><button type="button" class="nav-link-btn" id="navGalleryBtn" data-gallery-jump="true" data-i18n="navGallery">Gallery</button></li>
           <li><button type="button" class="nav-link-btn" data-page="contact" data-i18n="navContact">Contact</button></li>
         </ul>
       </nav>
@@ -2744,6 +3956,144 @@
           </div>
           <div class="flagship-grid" id="homeFlagshipGrid"></div>
           <div class="pillars-bar" id="pillarsBarHome"></div>
+        </div>
+      </section>
+
+      <!-- Home Feature: Campus Chronicles Photo Gallery (3 Modes + 5s Auto-Advance) -->
+      <section class="section gallery-section" id="campus-gallery" aria-roledescription="carousel" aria-labelledby="gallerySectionHeading">
+        <div class="na-container">
+          <div class="section-head gallery-section-head">
+            <div>
+              <p class="overline" data-i18n="galleryOverline">Campus Chronicles • Life at Ashoknagar</p>
+              <h2 class="section-title" id="gallerySectionHeading" tabindex="-1" data-i18n="galleryTitle">Moments That Build Future Officers</h2>
+              <p class="section-desc" data-i18n="galleryDesc">Every 5 seconds a new classroom memory steps forward. Switch between our 3D Photo Stack, Polaroid Pinboard Wall, and Cinema Theater Reel — or tap any frame to open fullscreen.</p>
+            </div>
+            <div class="gallery-mode-bar" role="group" aria-label="Choose gallery display mode">
+              <button type="button" class="gallery-mode-btn" id="galleryModeDeckBtn" data-gallery-mode="deck" aria-pressed="true" data-i18n="galleryModeDeck">🗂️ 3D Stack</button>
+              <button type="button" class="gallery-mode-btn" id="galleryModePinboardBtn" data-gallery-mode="pinboard" aria-pressed="false" data-i18n="galleryModePinboard">📌 Pinboard</button>
+              <button type="button" class="gallery-mode-btn" id="galleryModeCinemaBtn" data-gallery-mode="cinema" aria-pressed="false" data-i18n="galleryModeCinema">🎞️ Cinema</button>
+            </div>
+          </div>
+
+          <p class="na-sr-only" id="galleryLiveStatus" role="status" aria-live="polite"></p>
+
+          <!-- Mode 1: 3D Tactile Print Deck & Story Stage -->
+          <div class="gallery-view" id="galleryViewDeck">
+            <div class="gallery-deck-layout">
+              <div class="gallery-deck-column">
+                <div class="gallery-deck-stage" id="galleryDeckStage" role="group" aria-label="Campus photographs deck">
+                  <div class="gallery-stack-frame-badge">
+                    <span class="gallery-counter-pill" id="galleryCounter">01 / 06</span>
+                    <span class="gallery-stamp-text" id="galleryDateStamp">05 SEP 2026</span>
+                  </div>
+                  <button type="button" class="gallery-stage-expand-btn" id="galleryStageExpandBtn" aria-label="Open full-screen view">
+                    <span aria-hidden="true">⤢</span>
+                    <span data-i18n="galleryFullView">Full View</span>
+                  </button>
+                  <div id="galleryDeckCards"></div>
+                  <div class="gallery-stage-bottom-bar">
+                    <div class="gallery-progress-meta">
+                      <span id="galleryTimerStatus">5s Auto-Reel • Next in 5s</span>
+                      <span id="galleryDeckModeLabel">Uncropped Archive</span>
+                    </div>
+                    <div class="gallery-progress-track" aria-hidden="true">
+                      <div class="gallery-progress-fill" id="galleryProgressFill"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="gallery-deck-hint">
+                  <span data-i18n="galleryDeckHint">Tip: Swipe, tap the peeking card, or click any filmstrip frame below.</span>
+                  <span id="gallerySwipeCount">6 Authentic Classroom Photos</span>
+                </div>
+              </div>
+
+              <div class="gallery-journal">
+                <div class="gallery-story-body">
+                  <div class="gallery-meta-row">
+                    <span class="gallery-cat-badge" id="galleryActiveCategory">Celebrations</span>
+                    <span class="gallery-date-label" id="galleryActiveDate">05 SEP 2026 • ASHOKNAGAR CAMPUS</span>
+                  </div>
+                  <h3 class="gallery-active-title" id="galleryActiveTitle">Teachers’ Day Full-Batch Celebration</h3>
+                  <p class="gallery-active-story" id="galleryActiveStory"></p>
+                  <div class="gallery-journal-actions">
+                    <button type="button" class="gallery-cheer-btn" id="galleryCheerBtn">
+                      <span aria-hidden="true">❤️</span>
+                      <span data-i18n="galleryCheerLabel">Cheer Memory</span>
+                      <span class="gallery-cheer-count" id="galleryCheerCount">0</span>
+                    </button>
+                    <button type="button" class="btn btn-outline btn-sm" id="galleryOpenLightboxBtn" data-i18n="galleryOpenFullscreen">⤢ Fullscreen</button>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="gallery-transport">
+                    <button type="button" class="gallery-ctrl-btn" id="galleryPrevBtn" data-i18n="galleryPrev">← Prev</button>
+                    <button type="button" class="gallery-ctrl-btn primary" id="galleryPlayPauseBtn">⏸ Pause (5s)</button>
+                    <button type="button" class="gallery-ctrl-btn" id="galleryNextBtn" data-i18n="galleryNext">Next →</button>
+                  </div>
+
+                  <div class="gallery-filmstrip-wrap" style="margin-top: 14px;" aria-label="Choose a photo from the filmstrip">
+                    <div class="gallery-filmstrip-sprockets" aria-hidden="true"></div>
+                    <nav class="gallery-filmstrip" id="galleryFilmstrip" aria-label="Gallery slide frames"></nav>
+                    <div class="gallery-filmstrip-sprockets bottom" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mode 2: Polaroid Pinboard Wall -->
+          <div class="gallery-view" id="galleryViewPinboard" hidden>
+            <div class="gallery-pinboard-toolbar">
+              <div class="gallery-filter-pills" role="group" aria-label="Filter gallery photos by moment" id="galleryFilterPills"></div>
+              <div class="gallery-pinboard-actions">
+                <div class="gallery-mini-progress" aria-hidden="true">
+                  <span id="galleryPinboardTimerText">5s</span>
+                  <span class="gallery-mini-bar"><span class="gallery-mini-fill" id="galleryPinboardProgressFill"></span></span>
+                </div>
+                <button type="button" class="gallery-ctrl-btn" id="galleryPinboardPlayBtn">⏸ Pause (5s)</button>
+                <button type="button" class="gallery-ctrl-btn" id="galleryShuffleBtn" data-i18n="galleryShuffle">🔀 Shuffle Wall</button>
+              </div>
+            </div>
+            <div class="gallery-pinboard-wall" id="galleryPinboardWall"></div>
+          </div>
+
+          <!-- Mode 3: Cinema Theater Reel -->
+          <div class="gallery-view" id="galleryViewCinema" hidden>
+            <div class="gallery-cinema-shell">
+              <div class="gallery-cinema-stage is-playing" id="galleryCinemaStage" role="button" tabindex="0" aria-label="Open current photo in fullscreen lightbox">
+                <div id="galleryCinemaMedia" style="position:absolute;inset:0;"></div>
+                <div class="gallery-stack-frame-badge">
+                  <span class="gallery-counter-pill" id="galleryCinemaCounter">01 / 06</span>
+                  <span class="gallery-stamp-text" id="galleryCinemaStamp">05 SEP 2026</span>
+                </div>
+                <div class="gallery-cinema-overlay">
+                  <span class="gallery-cat-badge" style="width:fit-content;" id="galleryCinemaCategory">Celebrations</span>
+                  <h3 id="galleryCinemaTitle">Teachers’ Day Full-Batch Celebration</h3>
+                  <p id="galleryCinemaStory"></p>
+                </div>
+              </div>
+              <div class="gallery-cinema-progress" aria-hidden="true">
+                <div class="gallery-progress-fill" id="galleryCinemaProgressFill"></div>
+              </div>
+              <div class="gallery-cinema-bar">
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <button type="button" class="gallery-ctrl-btn" id="galleryCinemaPrevBtn" data-i18n="galleryPrev">← Prev</button>
+                  <button type="button" class="gallery-ctrl-btn primary" id="galleryCinemaPlayBtn">⏸ Pause (5s)</button>
+                  <button type="button" class="gallery-ctrl-btn" id="galleryCinemaNextBtn" data-i18n="galleryNext">Next →</button>
+                </div>
+                <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                  <span id="galleryCinemaTimerStatus" style="font-size:12.5px;color:rgba(226,232,240,0.88);font-weight:700;">5s Auto-Reel • Next in 5s</span>
+                  <button type="button" class="gallery-ctrl-btn" id="galleryCinemaExpandBtn" data-i18n="galleryOpenFullscreen">⤢ Fullscreen</button>
+                </div>
+              </div>
+              <div class="gallery-filmstrip-wrap gallery-cinema-scrubber">
+                <div class="gallery-filmstrip-sprockets" aria-hidden="true"></div>
+                <nav class="gallery-filmstrip" id="galleryCinemaFilmstrip" aria-label="Cinema reel frames"></nav>
+                <div class="gallery-filmstrip-sprockets bottom" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -3059,6 +4409,7 @@
               <div style="display:flex;gap:10px;flex-wrap:wrap;">
                 <a class="btn btn-navy btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Ashoknagar+Railway+Station+3+No+Rail+Gate+North+24+Parganas+West+Bengal+743222" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a>
                 <a class="btn btn-outline btn-sm" href="https://wa.me/919733634497?text=Hello%20Next%20Aspirations!%20Please%20share%20your%20exact%20Ashoknagar%20campus%20location%20pin." target="_blank" rel="noopener noreferrer">Get Location Pin on WhatsApp</a>
+                <button type="button" class="btn btn-saffron btn-sm" data-gallery-jump="true" data-i18n="contactSeeGallery">📸 View Campus Photo Gallery →</button>
               </div>
             </div>
           </div>
@@ -3091,6 +4442,7 @@
             <li><button type="button" data-page-jump="batches">Batches &amp; Fee Plans</button></li>
             <li><button type="button" data-page-jump="ca">Daily Current Affairs (25)</button></li>
             <li><button type="button" data-page-jump="exams">Free CBT Mock Tests</button></li>
+            <li><button type="button" data-gallery-jump="true" data-i18n="footerGallery">Campus Photo Gallery</button></li>
             <li><button type="button" data-page-jump="materials">Study PDFs &amp; Notes</button></li>
           </ul>
         </div>
@@ -3139,6 +4491,39 @@
       </form>
     </div>
     <div class="modal-body" id="modalBody"></div>
+  </dialog>
+
+  <!-- Native Fullscreen Lightbox Dialog (Modern Web Guidance compliant: no role=dialog, no aria-modal) -->
+  <dialog class="na-lightbox" id="galleryLightbox" closedby="any" aria-labelledby="lightboxTitle">
+    <div class="lightbox-head">
+      <div class="lightbox-title-group">
+        <span class="gallery-counter-pill" id="lightboxCounter">01 / 06</span>
+        <h1 id="lightboxTitle">Campus Photo</h1>
+      </div>
+      <div class="lightbox-head-tools">
+        <button type="button" class="lightbox-tool-btn" id="lightboxFitToggleBtn">⤢ Fill Frame</button>
+        <button type="button" class="lightbox-tool-btn" id="lightboxAutoToggleBtn">▶ 5s Auto</button>
+        <form method="dialog">
+          <button type="submit" value="close" class="lightbox-close-btn" aria-label="Close lightbox">×</button>
+        </form>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightboxStage">
+      <button type="button" class="lightbox-nav-btn prev" id="lightboxPrevBtn" aria-label="Previous photo">←</button>
+      <div id="lightboxMedia" style="position:absolute;inset:0;"></div>
+      <button type="button" class="lightbox-nav-btn next" id="lightboxNextBtn" aria-label="Next photo">→</button>
+    </div>
+    <div class="lightbox-foot">
+      <div class="lightbox-caption">
+        <strong id="lightboxDate">05 SEP 2026 • ASHOKNAGAR CAMPUS</strong>
+        <p id="lightboxStory"></p>
+      </div>
+      <button type="button" class="gallery-cheer-btn" id="lightboxCheerBtn">
+        <span aria-hidden="true">❤️</span>
+        <span data-i18n="galleryCheerLabel">Cheer Memory</span>
+        <span class="gallery-cheer-count" id="lightboxCheerCount">0</span>
+      </button>
+    </div>
   </dialog>
 
   <div class="na-toast" id="naToast" role="status" aria-live="polite" hidden></div>
@@ -3496,6 +4881,135 @@
         { year: "30 Dec 1906", title: "All-India Muslim League Founded at Dhaka", desc: "Founded under the leadership of Nawab Salimullah and Aga Khan III — a frequently asked Modern History milestone for WBCS." },
         { year: "30 Dec 1971", title: "Remembering Dr. Vikram Sarabhai", desc: "Death anniversary of Dr. Vikram Sarabhai, Father of the Indian Space Programme and visionary behind ISRO." }
       ],
+      galleryCategories: [
+        { id: "all", label: "All Moments", labelBn: "সব মুহূর্ত" },
+        { id: "celebrations", label: "Celebrations", labelBn: "উৎসব ও উদযাপন" },
+        { id: "mentorship", label: "Mentorship", labelBn: "মেন্টরশিপ" },
+        { id: "classroom", label: "Classroom & Notes", labelBn: "ক্লাসরুম ও নোটস" },
+        { id: "campus", label: "Campus Life", labelBn: "ক্যাম্পাস লাইফ" }
+      ],
+      galleryItems: [
+        {
+          id: "teachers-day-batch-selfie",
+          category: "celebrations",
+          categoryEn: "Celebrations",
+          categoryBn: "উৎসব ও উদযাপন",
+          webp: "./assets/gallery/teachers-day-batch-selfie.webp",
+          jpg: "./assets/gallery/teachers-day-batch-selfie.jpg",
+          width: 1024,
+          height: 768,
+          tilt: -1.8,
+          ambientRgb: "120, 108, 111",
+          shortDateEn: "05 SEP 2026",
+          shortDateBn: "৫ সেপ্টেম্বর ২০২৬",
+          dateBadgeEn: "05 SEP 2026 • ASHOKNAGAR CAMPUS",
+          dateBadgeBn: "৫ সেপ্টেম্বর ২০২৬ • অশোকনগর ক্যাম্পাস",
+          titleEn: "Teachers’ Day Full-Batch Celebration",
+          titleBn: "শিক্ষক দিবসে সম্পূর্ণ ব্যাচের আনন্দঘন মুহূর্ত",
+          storyEn: "One big Next Aspirations family — aspirants and mentors celebrating Teachers’ Day together with energy, unity, and big dreams.",
+          storyBn: "নেক্সট অ্যাসপিরেশনস পরিবার — শিক্ষক দিবসে মেন্টর ও ছাত্রছাত্রীদের একসাথে স্বপ্ন জয়ের উদযাপন।"
+        },
+        {
+          id: "independence-day-aspiration-edition",
+          category: "classroom",
+          categoryEn: "Classroom & Notes",
+          categoryBn: "ক্লাসরুম ও নোটস",
+          webp: "./assets/gallery/independence-day-aspiration-edition.webp",
+          jpg: "./assets/gallery/independence-day-aspiration-edition.jpg",
+          width: 1024,
+          height: 768,
+          tilt: 1.9,
+          ambientRgb: "155, 132, 124",
+          shortDateEn: "15 AUG",
+          shortDateBn: "১৫ আগস্ট",
+          dateBadgeEn: "15 AUG • SPECIAL EDITION",
+          dateBadgeBn: "১৫ আগস্ট • বিশেষ সংস্করণ",
+          titleEn: "Independence Day & ‘Aspiration’ Printed Edition",
+          titleBn: "স্বাধীনতা দিবস ও বিশেষ ‘Aspiration’ প্রিন্টেড সংস্করণ",
+          storyEn: "Aspirants proudly holding our commemorative Independence Day ‘Aspiration’ printed study edition inside the Ashoknagar classroom.",
+          storyBn: "স্বাধীনতা দিবস উপলক্ষে আমাদের বিশেষ প্রিন্টেড ‘Aspiration’ স্টাডি ম্যাটেরিয়াল হাতে গর্বিত ছাত্রছাত্রীরা।"
+        },
+        {
+          id: "teachers-day-tribute",
+          category: "mentorship",
+          categoryEn: "Mentorship",
+          categoryBn: "মেন্টরশিপ",
+          webp: "./assets/gallery/teachers-day-tribute.webp",
+          jpg: "./assets/gallery/teachers-day-tribute.jpg",
+          width: 1024,
+          height: 768,
+          tilt: -1.4,
+          ambientRgb: "149, 136, 123",
+          shortDateEn: "05 SEP 2026",
+          shortDateBn: "৫ সেপ্টেম্বর ২০২৬",
+          dateBadgeEn: "05 SEP 2026 • FACULTY & ASPIRANTS",
+          dateBadgeBn: "৫ সেপ্টেম্বর ২০২৬ • মেন্টর ও শিক্ষার্থী",
+          titleEn: "Happy Teachers’ Day Tribute",
+          titleBn: "গুরুপ্রণাম ও শিক্ষক দিবস শ্রদ্ধার্ঘ্য",
+          storyEn: "Honouring personal guidance and mentorship in front of our hand-lettered Teachers’ Day board decorated by students.",
+          storyBn: "ছাত্রছাত্রীদের হাতে সাজানো শিক্ষক দিবসের বোর্ডের সামনে শ্রদ্ধা, ভালোবাসা ও ব্যক্তিগত গাইডেন্সের বন্ধন।"
+        },
+        {
+          id: "campus-birthday-celebration",
+          category: "campus",
+          categoryEn: "Campus Life",
+          categoryBn: "ক্যাম্পাস লাইফ",
+          webp: "./assets/gallery/campus-birthday-celebration.webp",
+          jpg: "./assets/gallery/campus-birthday-celebration.jpg",
+          width: 1024,
+          height: 576,
+          tilt: 2.1,
+          ambientRgb: "130, 105, 93",
+          shortDateEn: "FEB SESSION",
+          shortDateBn: "ফেব্রুয়ারি সেশন",
+          dateBadgeEn: "FEB SESSION • CLASSROOM DESK",
+          dateBadgeBn: "ফেব্রুয়ারি সেশন • ক্লাসরুম পরিবার",
+          titleEn: "Classroom Birthday Celebration",
+          titleBn: "ক্লাসরুমে জন্মদিন উদযাপন",
+          storyEn: "Celebrating milestones around the mentor’s desk — a warm, supportive community near Ashoknagar Station & 3 No. Rail Gate.",
+          storyBn: "পড়াশোনার পাশাপাশি একসাথে খুশির মুহূর্ত ভাগ করে নেওয়া — অশোকনগরের এক আন্তরিক শিক্ষা পরিবার।"
+        },
+        {
+          id: "teachers-day-campus-gathering",
+          category: "celebrations",
+          categoryEn: "Celebrations",
+          categoryBn: "উৎসব ও উদযাপন",
+          webp: "./assets/gallery/teachers-day-campus-gathering.webp",
+          jpg: "./assets/gallery/teachers-day-campus-gathering.jpg",
+          width: 1024,
+          height: 768,
+          tilt: -2.1,
+          ambientRgb: "112, 101, 99",
+          shortDateEn: "05 SEP 2026",
+          shortDateBn: "৫ সেপ্টেম্বর ২০২৬",
+          dateBadgeEn: "05 SEP 2026 • MAIN CLASSROOM",
+          dateBadgeBn: "৫ সেপ্টেম্বর ২০২৬ • মেইন ক্লাসরুম",
+          titleEn: "Grand Classroom Gathering",
+          titleBn: "শিক্ষক দিবসের বিশেষ ক্লাসরুম সম্মিলন",
+          storyEn: "Every government job rank begins in this room — WBCS and One Day Mahapack aspirants gathered together on Teachers’ Day.",
+          storyBn: "এখান থেকেই শুরু হয় সরকারি চাকরির সাফল্যের যাত্রা — WBCS ও One Day Mahapack ব্যাচের ছাত্রছাত্রীদের আনন্দমুখর উপস্থিতি।"
+        },
+        {
+          id: "mentor-student-camaraderie",
+          category: "mentorship",
+          categoryEn: "Mentorship",
+          categoryBn: "মেন্টরশিপ",
+          webp: "./assets/gallery/mentor-student-camaraderie.webp",
+          jpg: "./assets/gallery/mentor-student-camaraderie.jpg",
+          width: 1024,
+          height: 768,
+          tilt: 1.5,
+          ambientRgb: "174, 151, 129",
+          shortDateEn: "05 SEP 2026",
+          shortDateBn: "৫ সেপ্টেম্বর ২০২৬",
+          dateBadgeEn: "05 SEP 2026 • AFTERNOON BATCH",
+          dateBadgeBn: "৫ সেপ্টেম্বর ২০২৬ • বিকেলের সেশন",
+          titleEn: "Mentor & Aspirant Camaraderie",
+          titleBn: "মেন্টর ও ছাত্রছাত্রীদের আন্তরিক মেলবন্ধন",
+          storyEn: "Beyond lectures and weekly OMR/CBT mocks — approachable 1:1 guidance where every student feels confident from Day 1.",
+          storyBn: "শুধু ক্লাস বা সাপ্তাহিক মক টেস্ট নয় — বন্ধুত্বপূর্ণ পরিবেশে প্রতিটি ছাত্রছাত্রীর পাশে ১:১ ব্যক্তিগত গাইডেন্স।"
+        }
+      ],
       quizzes: {
         daily: {
           title: "WBCS Prelims — Indian History & Polity",
@@ -3550,6 +5064,22 @@
         ancientHistoryTitle: "🏛️ Ancient History — Topic-Wise Free CBT",
         ancientHistorySub: "Select any topic-wise Ancient History CBT exam below to start practicing immediately.",
         navMaterials: "Study Notes",
+        navGallery: "Gallery",
+        footerGallery: "Campus Photo Gallery",
+        contactSeeGallery: "📸 View Campus Photo Gallery →",
+        galleryOverline: "Campus Chronicles • Life at Ashoknagar",
+        galleryTitle: "Moments That Build Future Officers",
+        galleryDesc: "Every 5 seconds a new classroom memory steps forward. Switch between our 3D Photo Stack, Polaroid Pinboard Wall, and Cinema Theater Reel — or tap any frame to open fullscreen.",
+        galleryModeDeck: "🗂️ 3D Stack",
+        galleryModePinboard: "📌 Pinboard",
+        galleryModeCinema: "🎞️ Cinema",
+        galleryFullView: "Full View",
+        galleryOpenFullscreen: "⤢ Fullscreen",
+        galleryDeckHint: "Tip: Swipe, tap the peeking card, or click any filmstrip frame below.",
+        galleryCheerLabel: "Cheer Memory",
+        galleryPrev: "← Prev",
+        galleryNext: "Next →",
+        galleryShuffle: "🔀 Shuffle Wall",
         navContact: "Contact",
         heroOverline: "Ashoknagar • Zero to Hero Classes",
         heroTitle: 'One-Stop Coaching for <span class="hl-gold">WBCS, SSC, Railway, PSC, Clerkship</span> &amp; Police',
@@ -3602,6 +5132,22 @@
         ancientHistoryTitle: "🏛️ প্রাচীন ভারতের ইতিহাস (Ancient History) — ফ্রি CBT",
         ancientHistorySub: "নিচের যেকোনো অধ্যায়ভিত্তিক প্রাচীন ইতিহাসের CBT এক্সামে ক্লিক করে শুরু করুন।",
         navMaterials: "স্টাডি নোটস",
+        navGallery: "গ্যালারি",
+        footerGallery: "ক্যাম্পাস ফটো গ্যালারি",
+        contactSeeGallery: "📸 ক্যাম্পাস ফটো গ্যালারি দেখুন →",
+        galleryOverline: "ক্যাম্পাস ক্রনিকলস • অশোকনগর জীবনের ঝলক",
+        galleryTitle: "স্বপ্ন জয়ের মুহূর্ত — আমাদের ক্লাসরুম পরিবার",
+        galleryDesc: "প্রতি ৫ সেকেন্ড পরপর একটি নতুন মুহূর্ত সামনে আসে। 3D ফটো স্ট্যাক, পোলারয়েড পিনবোর্ড বা সিনেমা থিয়েটার মোড বেছে নিন — অথবা যেকোনো ছবিতে ক্লিক করে ফুলস্ক্রিনে দেখুন।",
+        galleryModeDeck: "🗂️ 3D স্ট্যাক",
+        galleryModePinboard: "📌 পিনবোর্ড",
+        galleryModeCinema: "🎞️ সিনেমা",
+        galleryFullView: "পূর্ণ দৃশ্য",
+        galleryOpenFullscreen: "⤢ ফুলস্ক্রিন",
+        galleryDeckHint: "টিপস: সোয়াইপ করুন, পেছনের কার্ডে ট্যাপ করুন বা নিচের ফিল্মস্ট্রিপ থেকে ছবি বেছে নিন।",
+        galleryCheerLabel: "পছন্দ করুন",
+        galleryPrev: "← আগেরটি",
+        galleryNext: "পরেরটি →",
+        galleryShuffle: "🔀 সাজিয়ে নিন",
         navContact: "যোগাযোগ",
         heroOverline: "অশোকনগর • Zero to Hero ক্লাসেস",
         heroTitle: '<span class="hl-gold">WBCS, SSC, রেলওয়ে, PSC, ক্লার্কশিপ</span> ও পুলিশের সেরা প্রস্তুতি',
@@ -3961,6 +5507,7 @@
       renderCaCategoryTabs();
       renderAllCa();
       renderHomeCaPreview();
+      if (typeof renderGalleryLanguage === "function") renderGalleryLanguage();
       if (typeof window.__naSyncHeader === "function") {
         requestAnimationFrame(window.__naSyncHeader);
       }
@@ -4646,8 +6193,839 @@
       }
     }
 
+    /* ==================== CAMPUS CHRONICLES PHOTO GALLERY ==================== */
+    const GALLERY_DURATION_MS = 5000;
+    const GALLERY_REDUCED_MOTION = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    let galleryIdx = 0;
+    let galleryMode = "deck";
+    let galleryFilter = "all";
+    let galleryOrder = NA_CONFIG.galleryItems.map((_, i) => i);
+    let galleryAutoPlaying = !GALLERY_REDUCED_MOTION.matches;
+    let galleryLightboxAuto = false;
+    let galleryLightboxFill = false;
+    let galleryTimeoutId = null;
+    let galleryRafId = null;
+    let galleryCycleStart = 0;
+    let galleryElapsedMs = 0;
+    let galleryDeckBuilt = false;
+    let galleryExitTimer = null;
+    let galleryJustSwiped = false;
+    const galleryAmbientCache = {};
+    let galleryCheers = {};
+    try {
+      const savedCheers = JSON.parse(localStorage.getItem("na_gallery_cheers") || "{}");
+      if (savedCheers && typeof savedCheers === "object" && !Array.isArray(savedCheers)) {
+        galleryCheers = savedCheers;
+      }
+    } catch {
+      galleryCheers = {};
+    }
+
+    function galleryText(item, field) {
+      return currentLang === "bn" ? item[`${field}Bn`] : item[`${field}En`];
+    }
+
+    function galleryPad(n) {
+      return String(n).padStart(2, "0");
+    }
+
+    function galleryPictureMarkup(item, imgClass, loadingMode = "eager", fetchPriority = "") {
+      const alt = esc(`${galleryText(item, "title")} — Next Aspirations Ashoknagar`);
+      const fpAttr = fetchPriority ? ` fetchpriority="${fetchPriority}"` : "";
+      return `<picture class="gallery-main-picture">
+        <source type="image/webp" srcset="${item.webp}">
+        <img class="${imgClass}" src="${item.jpg}" alt="${alt}" width="${item.width}" height="${item.height}" loading="${loadingMode}" decoding="async"${fpAttr}>
+      </picture>`;
+    }
+
+    function galleryAmbientMarkup(item, loadingMode = "eager") {
+      return `<img class="gallery-ambient-bg" src="${item.webp}" alt="" aria-hidden="true" width="${item.width}" height="${item.height}" loading="${loadingMode}" decoding="async">`;
+    }
+
+    function sampleGalleryAmbient(item) {
+      const cacheKey = item.id;
+      const section = document.getElementById("campus-gallery");
+      const applyRgb = (rgb) => {
+        if (section && galleryIdx === NA_CONFIG.galleryItems.findIndex((x) => x.id === item.id)) {
+          section.style.setProperty("--gallery-ambient-rgb", rgb);
+        }
+      };
+      if (galleryAmbientCache[cacheKey]) {
+        applyRgb(galleryAmbientCache[cacheKey]);
+        return;
+      }
+      applyRgb(item.ambientRgb);
+      const probe = new Image();
+      probe.decoding = "async";
+      probe.onload = () => {
+        try {
+          const canvas = document.createElement("canvas");
+          canvas.width = 16;
+          canvas.height = 16;
+          const ctx = canvas.getContext("2d", { willReadFrequently: true });
+          if (!ctx) return;
+          ctx.drawImage(probe, 0, 0, 16, 16);
+          const data = ctx.getImageData(0, 0, 16, 16).data;
+          let r = 0, g = 0, b = 0, count = 0;
+          for (let i = 0; i < data.length; i += 4) {
+            r += data[i];
+            g += data[i + 1];
+            b += data[i + 2];
+            count++;
+          }
+          if (count > 0) {
+            const rgb = `${Math.round(r / count)}, ${Math.round(g / count)}, ${Math.round(b / count)}`;
+            galleryAmbientCache[cacheKey] = rgb;
+            applyRgb(rgb);
+          }
+        } catch {
+          galleryAmbientCache[cacheKey] = item.ambientRgb;
+        }
+      };
+      probe.src = item.webp;
+    }
+
+    function getFilteredPinboardIndices() {
+      if (galleryFilter === "all") return galleryOrder.slice();
+      return galleryOrder.filter((idx) => NA_CONFIG.galleryItems[idx].category === galleryFilter);
+    }
+
+    function isGalleryTimerAllowed() {
+      if (document.hidden) return false;
+      const lightbox = document.getElementById("galleryLightbox");
+      if (lightbox && lightbox.open) return galleryLightboxAuto;
+      return galleryAutoPlaying;
+    }
+
+    function getGalleryPlayButtonLabel(isPlaying) {
+      if (currentLang === "bn") {
+        return isPlaying ? "⏸ বিরতি (5s)" : "▶ চালু (5s)";
+      }
+      return isPlaying ? "⏸ Pause (5s)" : "▶ Play (5s)";
+    }
+
+    function getGalleryTimerStatusLabel(isPlaying, remainSec) {
+      if (currentLang === "bn") {
+        return isPlaying ? `৫ সে. অটো-রিল • পরের ছবি ${remainSec} সে.` : "বিরতি — চালু করতে Play চাপুন";
+      }
+      return isPlaying ? `5s Auto-Reel • Next in ${remainSec}s` : "Paused — Press Play to resume";
+    }
+
+    function updateGalleryProgressVisuals(pct, remainSec, isPlaying) {
+      const clamped = Math.max(0, Math.min(100, pct));
+      const fillIds = ["galleryProgressFill", "galleryPinboardProgressFill", "galleryCinemaProgressFill"];
+      fillIds.forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.style.width = `${clamped.toFixed(1)}%`;
+      });
+      const statusText = getGalleryTimerStatusLabel(isPlaying, remainSec);
+      const deckStatus = document.getElementById("galleryTimerStatus");
+      if (deckStatus) deckStatus.textContent = statusText;
+      const cinemaStatus = document.getElementById("galleryCinemaTimerStatus");
+      if (cinemaStatus) cinemaStatus.textContent = statusText;
+      const pinText = document.getElementById("galleryPinboardTimerText");
+      if (pinText) pinText.textContent = isPlaying ? `${remainSec}s` : (currentLang === "bn" ? "বিরতি" : "Paused");
+    }
+
+    function syncGalleryPlayButtons() {
+      const btnIds = ["galleryPlayPauseBtn", "galleryPinboardPlayBtn", "galleryCinemaPlayBtn"];
+      const label = getGalleryPlayButtonLabel(galleryAutoPlaying);
+      btnIds.forEach((id) => {
+        const btn = document.getElementById(id);
+        if (!btn) return;
+        btn.textContent = label;
+        btn.classList.toggle("is-paused", !galleryAutoPlaying);
+      });
+      const cinemaStage = document.getElementById("galleryCinemaStage");
+      if (cinemaStage) {
+        cinemaStage.classList.toggle("is-playing", galleryAutoPlaying && !document.hidden);
+      }
+      const lbAutoBtn = document.getElementById("lightboxAutoToggleBtn");
+      if (lbAutoBtn) {
+        lbAutoBtn.classList.toggle("is-active", galleryLightboxAuto);
+        lbAutoBtn.textContent = galleryLightboxAuto
+          ? (currentLang === "bn" ? "⏸ অটো থামান" : "⏸ Stop 5s")
+          : (currentLang === "bn" ? "▶ 5s অটো" : "▶ 5s Auto");
+      }
+    }
+
+    function clearGalleryTimers() {
+      if (galleryTimeoutId !== null) {
+        clearTimeout(galleryTimeoutId);
+        galleryTimeoutId = null;
+      }
+      if (galleryRafId !== null) {
+        cancelAnimationFrame(galleryRafId);
+        galleryRafId = null;
+      }
+    }
+
+    function runGalleryRafLoop() {
+      if (!isGalleryTimerAllowed()) return;
+      const elapsed = Math.min(GALLERY_DURATION_MS, Math.max(0, performance.now() - galleryCycleStart));
+      const pct = (elapsed / GALLERY_DURATION_MS) * 100;
+      const remainSec = Math.max(1, Math.ceil((GALLERY_DURATION_MS - elapsed) / 1000));
+      updateGalleryProgressVisuals(pct, remainSec, true);
+      if (elapsed < GALLERY_DURATION_MS) {
+        galleryRafId = requestAnimationFrame(runGalleryRafLoop);
+      }
+    }
+
+    function scheduleGalleryTick(resetElapsed = true) {
+      clearGalleryTimers();
+      if (resetElapsed) {
+        galleryElapsedMs = 0;
+      }
+      syncGalleryPlayButtons();
+      const allowed = isGalleryTimerAllowed();
+      if (!allowed) {
+        const pct = (galleryElapsedMs / GALLERY_DURATION_MS) * 100;
+        const remainSec = Math.max(1, Math.ceil((GALLERY_DURATION_MS - galleryElapsedMs) / 1000));
+        updateGalleryProgressVisuals(resetElapsed ? 0 : pct, resetElapsed ? 5 : remainSec, false);
+        return;
+      }
+      const remaining = Math.max(80, GALLERY_DURATION_MS - galleryElapsedMs);
+      galleryCycleStart = performance.now() - galleryElapsedMs;
+      galleryTimeoutId = setTimeout(() => {
+        galleryElapsedMs = 0;
+        advanceGallery(1, "next", false);
+      }, remaining);
+      runGalleryRafLoop();
+    }
+
+    function pauseGalleryClockPreservingElapsed() {
+      if (galleryTimeoutId !== null) {
+        galleryElapsedMs = Math.min(GALLERY_DURATION_MS - 100, Math.max(0, performance.now() - galleryCycleStart));
+      }
+      clearGalleryTimers();
+    }
+
+    function announceGallerySlide(userInitiated) {
+      if (!userInitiated) return;
+      const live = document.getElementById("galleryLiveStatus");
+      if (!live) return;
+      const items = NA_CONFIG.galleryItems;
+      const item = items[galleryIdx];
+      live.textContent = currentLang === "bn"
+        ? `ছবি ${galleryIdx + 1} / ${items.length}: ${galleryText(item, "title")}`
+        : `Slide ${galleryIdx + 1} of ${items.length}: ${galleryText(item, "title")}`;
+    }
+
+    function buildGalleryDeckCards() {
+      const container = document.getElementById("galleryDeckCards");
+      if (!container) return;
+      const items = NA_CONFIG.galleryItems;
+      container.innerHTML = items.map((item, idx) => `
+        <div
+          class="gallery-stack-card"
+          role="group"
+          aria-roledescription="slide"
+          aria-label="${idx + 1} of ${items.length}"
+          data-deck-idx="${idx}"
+          data-stack-pos="rest"
+        >
+          ${galleryAmbientMarkup(item, idx <= 1 ? "eager" : "lazy")}
+          ${galleryPictureMarkup(item, "gallery-main-img", idx <= 1 ? "eager" : "lazy", idx === 0 ? "" : "low")}
+        </div>
+      `).join("");
+      galleryDeckBuilt = true;
+    }
+
+    function updateGalleryDeckPositions(prevIdx = null, direction = "next") {
+      if (!galleryDeckBuilt) buildGalleryDeckCards();
+      const container = document.getElementById("galleryDeckCards");
+      if (!container) return;
+      const total = NA_CONFIG.galleryItems.length;
+      const cards = container.querySelectorAll(".gallery-stack-card");
+      if (galleryExitTimer) {
+        clearTimeout(galleryExitTimer);
+        galleryExitTimer = null;
+      }
+      cards.forEach((card) => {
+        const idx = Number(card.dataset.deckIdx);
+        card.removeAttribute("data-stack-exit");
+        const rel = (idx - galleryIdx + total) % total;
+        if (rel === 0) card.setAttribute("data-stack-pos", "0");
+        else if (rel === 1) card.setAttribute("data-stack-pos", "1");
+        else if (rel === 2) card.setAttribute("data-stack-pos", "2");
+        else card.setAttribute("data-stack-pos", "rest");
+
+        if (prevIdx !== null && prevIdx !== galleryIdx && idx === prevIdx) {
+          card.setAttribute("data-stack-exit", direction);
+        }
+      });
+      if (prevIdx !== null && prevIdx !== galleryIdx) {
+        galleryExitTimer = setTimeout(() => {
+          const exiting = container.querySelector(`[data-deck-idx="${prevIdx}"]`);
+          if (exiting) exiting.removeAttribute("data-stack-exit");
+        }, 520);
+      }
+    }
+
+    function renderGalleryFilmstrip(targetId) {
+      const strip = document.getElementById(targetId);
+      if (!strip) return;
+      const items = NA_CONFIG.galleryItems;
+      strip.innerHTML = items.map((item, idx) => `
+        <button
+          type="button"
+          class="film-frame"
+          data-gallery-jump-idx="${idx}"
+          aria-current="${idx === galleryIdx ? "true" : "false"}"
+          aria-label="${esc(currentLang === "bn" ? `ছবি ${idx + 1}: ${item.titleBn}` : `Go to slide ${idx + 1}: ${item.titleEn}`)}"
+        >
+          <img src="${item.webp}" alt="" width="120" height="90" loading="lazy" decoding="async">
+          <span class="film-frame-num">${galleryPad(idx + 1)}</span>
+        </button>
+      `).join("");
+    }
+
+    function updateFilmstripActiveState() {
+      document.querySelectorAll("[data-gallery-jump-idx]").forEach((btn) => {
+        const isCurrent = Number(btn.dataset.galleryJumpIdx) === galleryIdx;
+        btn.setAttribute("aria-current", isCurrent ? "true" : "false");
+      });
+    }
+
+    function renderGalleryFilterPills() {
+      const container = document.getElementById("galleryFilterPills");
+      if (!container) return;
+      container.innerHTML = NA_CONFIG.galleryCategories.map((cat) => {
+        const count = cat.id === "all"
+          ? NA_CONFIG.galleryItems.length
+          : NA_CONFIG.galleryItems.filter((it) => it.category === cat.id).length;
+        const label = currentLang === "bn" ? cat.labelBn : cat.label;
+        return `<button type="button" class="gallery-filter-btn" data-gallery-filter="${cat.id}" aria-pressed="${galleryFilter === cat.id}">${esc(label)} (${count})</button>`;
+      }).join("");
+    }
+
+    function renderGalleryPinboard() {
+      const wall = document.getElementById("galleryPinboardWall");
+      if (!wall) return;
+      const visible = getFilteredPinboardIndices();
+      if (visible.length && !visible.includes(galleryIdx)) {
+        galleryIdx = visible[0];
+      }
+      wall.innerHTML = visible.map((idx, pos) => {
+        const item = NA_CONFIG.galleryItems[idx];
+        const cheers = Number(galleryCheers[item.id] || 0);
+        const isSpot = idx === galleryIdx;
+        const tilt = (pos % 2 === 0 ? -1 : 1) * (1.2 + ((idx * 7) % 10) * 0.1);
+        const spotText = currentLang === "bn" ? "✨ এখন দেখানো হচ্ছে" : "✨ Spotlighting Now";
+        return `
+          <button
+            type="button"
+            class="polaroid-card${isSpot ? " is-spotlight" : ""}"
+            data-pinboard-idx="${idx}"
+            style="--polaroid-tilt: ${tilt.toFixed(1)}deg;"
+            aria-label="${esc(`${galleryText(item, "title")} — ${currentLang === "bn" ? "পূর্ণ দৃশ্যে খুলুন" : "Open fullscreen"}`)}"
+          >
+            <span class="polaroid-pin" aria-hidden="true"></span>
+            ${isSpot ? `<span class="polaroid-spotlight-tag">${spotText}</span>` : ""}
+            <span class="polaroid-media">
+              ${galleryAmbientMarkup(item, "lazy")}
+              ${galleryPictureMarkup(item, "gallery-main-img", "lazy")}
+            </span>
+            <span class="polaroid-caption">
+              <span class="polaroid-title">${esc(galleryText(item, "title"))}</span>
+              <span class="polaroid-foot">
+                <span>${esc(galleryText(item, "shortDate"))}</span>
+                <span>❤️ ${cheers}</span>
+              </span>
+            </span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function updatePinboardSpotlight() {
+      const wall = document.getElementById("galleryPinboardWall");
+      if (!wall) return;
+      const spotText = currentLang === "bn" ? "✨ এখন দেখানো হচ্ছে" : "✨ Spotlighting Now";
+      wall.querySelectorAll(".polaroid-card").forEach((card) => {
+        const idx = Number(card.dataset.pinboardIdx);
+        const isSpot = idx === galleryIdx;
+        card.classList.toggle("is-spotlight", isSpot);
+        const existingTag = card.querySelector(".polaroid-spotlight-tag");
+        if (isSpot && !existingTag) {
+          const tag = document.createElement("span");
+          tag.className = "polaroid-spotlight-tag";
+          tag.textContent = spotText;
+          card.appendChild(tag);
+        } else if (!isSpot && existingTag) {
+          existingTag.remove();
+        }
+      });
+    }
+
+    function renderGalleryCinemaStage() {
+      const item = NA_CONFIG.galleryItems[galleryIdx];
+      const media = document.getElementById("galleryCinemaMedia");
+      if (media) {
+        media.innerHTML = `
+          ${galleryAmbientMarkup(item, "eager")}
+          ${galleryPictureMarkup(item, "gallery-main-img is-kenburns", "eager")}
+        `;
+      }
+      const totalStr = galleryPad(NA_CONFIG.galleryItems.length);
+      const cCount = document.getElementById("galleryCinemaCounter");
+      if (cCount) cCount.textContent = `${galleryPad(galleryIdx + 1)} / ${totalStr}`;
+      const cStamp = document.getElementById("galleryCinemaStamp");
+      if (cStamp) cStamp.textContent = galleryText(item, "shortDate");
+      const cCat = document.getElementById("galleryCinemaCategory");
+      if (cCat) cCat.textContent = galleryText(item, "category");
+      const cTitle = document.getElementById("galleryCinemaTitle");
+      if (cTitle) cTitle.textContent = galleryText(item, "title");
+      const cStory = document.getElementById("galleryCinemaStory");
+      if (cStory) cStory.textContent = galleryText(item, "story");
+      const cinemaStage = document.getElementById("galleryCinemaStage");
+      if (cinemaStage) {
+        cinemaStage.classList.toggle("is-playing", galleryAutoPlaying && !document.hidden);
+      }
+    }
+
+    function renderGalleryLightbox() {
+      const lightbox = document.getElementById("galleryLightbox");
+      if (!lightbox) return;
+      const item = NA_CONFIG.galleryItems[galleryIdx];
+      const totalStr = galleryPad(NA_CONFIG.galleryItems.length);
+      document.getElementById("lightboxCounter").textContent = `${galleryPad(galleryIdx + 1)} / ${totalStr}`;
+      document.getElementById("lightboxTitle").textContent = galleryText(item, "title");
+      document.getElementById("lightboxDate").textContent = galleryText(item, "dateBadge");
+      document.getElementById("lightboxStory").textContent = galleryText(item, "story");
+      document.getElementById("lightboxCheerCount").textContent = String(Number(galleryCheers[item.id] || 0));
+      const media = document.getElementById("lightboxMedia");
+      media.innerHTML = `
+        ${galleryAmbientMarkup(item, "eager")}
+        ${galleryPictureMarkup(item, `gallery-main-img${galleryLightboxFill ? " is-fill" : ""}`, "eager")}
+      `;
+      const fitBtn = document.getElementById("lightboxFitToggleBtn");
+      fitBtn.classList.toggle("is-active", galleryLightboxFill);
+      fitBtn.textContent = galleryLightboxFill
+        ? (currentLang === "bn" ? "⤢ পূর্ণ ছবি দেখুন" : "⤢ Fit Uncropped")
+        : (currentLang === "bn" ? "⤢ ফ্রেম ভরুন" : "⤢ Fill Frame");
+      syncGalleryPlayButtons();
+    }
+
+    function updateGalleryMeta() {
+      const item = NA_CONFIG.galleryItems[galleryIdx];
+      const totalStr = galleryPad(NA_CONFIG.galleryItems.length);
+      document.getElementById("galleryCounter").textContent = `${galleryPad(galleryIdx + 1)} / ${totalStr}`;
+      document.getElementById("galleryDateStamp").textContent = galleryText(item, "shortDate");
+      document.getElementById("galleryActiveCategory").textContent = galleryText(item, "category");
+      document.getElementById("galleryActiveDate").textContent = galleryText(item, "dateBadge");
+      document.getElementById("galleryActiveTitle").textContent = galleryText(item, "title");
+      document.getElementById("galleryActiveStory").textContent = galleryText(item, "story");
+      document.getElementById("galleryCheerCount").textContent = String(Number(galleryCheers[item.id] || 0));
+      const modeLbl = document.getElementById("galleryDeckModeLabel");
+      if (modeLbl) modeLbl.textContent = currentLang === "bn" ? "সম্পূর্ণ অক্রপড আর্কাইভ" : "Uncropped Archive";
+      const swipeCount = document.getElementById("gallerySwipeCount");
+      if (swipeCount) {
+        swipeCount.textContent = currentLang === "bn"
+          ? "৬টি বাস্তব ক্লাসরুম মুহূর্ত"
+          : "6 Authentic Classroom Photos";
+      }
+      sampleGalleryAmbient(item);
+    }
+
+    function syncGalleryViews(prevIdx = null, direction = "next", userInitiated = false) {
+      updateGalleryMeta();
+      updateGalleryDeckPositions(prevIdx, direction);
+      updateFilmstripActiveState();
+      if (galleryMode === "pinboard") {
+        updatePinboardSpotlight();
+      }
+      if (galleryMode === "cinema") {
+        renderGalleryCinemaStage();
+      }
+      const lightbox = document.getElementById("galleryLightbox");
+      if (lightbox && lightbox.open) {
+        renderGalleryLightbox();
+      }
+      announceGallerySlide(userInitiated);
+    }
+
+    function advanceGallery(delta, direction = "next", userInitiated = true) {
+      const prevIdx = galleryIdx;
+      const lightbox = document.getElementById("galleryLightbox");
+      const inFilteredPinboard = galleryMode === "pinboard" && (!lightbox || !lightbox.open) && galleryFilter !== "all";
+      if (inFilteredPinboard) {
+        const visible = getFilteredPinboardIndices();
+        if (visible.length === 0) return;
+        const pos = Math.max(0, visible.indexOf(galleryIdx));
+        const nextPos = (pos + delta + visible.length) % visible.length;
+        galleryIdx = visible[nextPos];
+      } else {
+        const total = NA_CONFIG.galleryItems.length;
+        galleryIdx = (galleryIdx + delta + total) % total;
+      }
+      syncGalleryViews(prevIdx, direction, userInitiated);
+      scheduleGalleryTick(true);
+    }
+
+    function jumpToGallerySlide(targetIdx, userInitiated = true) {
+      const total = NA_CONFIG.galleryItems.length;
+      if (targetIdx < 0 || targetIdx >= total) return;
+      const prevIdx = galleryIdx;
+      const direction = targetIdx >= prevIdx ? "next" : "prev";
+      galleryIdx = targetIdx;
+      syncGalleryViews(prevIdx, direction, userInitiated);
+      scheduleGalleryTick(true);
+    }
+
+    function cheerActiveGalleryPhoto(buttonEl) {
+      const item = NA_CONFIG.galleryItems[galleryIdx];
+      galleryCheers[item.id] = Number(galleryCheers[item.id] || 0) + 1;
+      try { localStorage.setItem("na_gallery_cheers", JSON.stringify(galleryCheers)); } catch {}
+      const val = String(galleryCheers[item.id]);
+      const deckCount = document.getElementById("galleryCheerCount");
+      if (deckCount) deckCount.textContent = val;
+      const lbCount = document.getElementById("lightboxCheerCount");
+      if (lbCount) lbCount.textContent = val;
+      if (galleryMode === "pinboard") renderGalleryPinboard();
+      if (buttonEl) {
+        buttonEl.classList.remove("is-pop");
+        void buttonEl.offsetWidth;
+        buttonEl.classList.add("is-pop");
+      }
+      showToast(currentLang === "bn" ? "এই মুহূর্তটি পছন্দ করার জন্য ধন্যবাদ! ❤️" : "Cheered this campus memory! ❤️");
+    }
+
+    function runGalleryViewTransition(updateFn, assignNamesFn, cleanupFn) {
+      if (typeof assignNamesFn === "function") assignNamesFn();
+      if (!document.startViewTransition || GALLERY_REDUCED_MOTION.matches) {
+        updateFn();
+        if (typeof cleanupFn === "function") cleanupFn();
+        return;
+      }
+      const transition = document.startViewTransition(() => {
+        updateFn();
+      });
+      transition.finished.finally(() => {
+        if (typeof cleanupFn === "function") cleanupFn();
+      });
+    }
+
+    function switchGalleryMode(nextMode) {
+      if (!["deck", "pinboard", "cinema"].includes(nextMode) || nextMode === galleryMode) return;
+      const views = {
+        deck: document.getElementById("galleryViewDeck"),
+        pinboard: document.getElementById("galleryViewPinboard"),
+        cinema: document.getElementById("galleryViewCinema")
+      };
+      const applyModeDom = () => {
+        galleryMode = nextMode;
+        Object.entries(views).forEach(([key, el]) => {
+          if (el) el.hidden = key !== nextMode;
+        });
+        document.querySelectorAll("[data-gallery-mode]").forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.galleryMode === nextMode));
+        });
+        if (nextMode === "pinboard") {
+          renderGalleryFilterPills();
+          renderGalleryPinboard();
+        } else if (nextMode === "cinema") {
+          renderGalleryCinemaStage();
+          renderGalleryFilmstrip("galleryCinemaFilmstrip");
+        } else {
+          updateGalleryDeckPositions();
+          updateFilmstripActiveState();
+        }
+        updateGalleryMeta();
+      };
+      runGalleryViewTransition(
+        applyModeDom,
+        () => {
+          const activeView = views[galleryMode];
+          if (activeView) activeView.style.viewTransitionName = "gallery-stage";
+        },
+        () => {
+          Object.values(views).forEach((el) => {
+            if (el) el.style.viewTransitionName = "";
+          });
+        }
+      );
+      scheduleGalleryTick(true);
+    }
+
+    function shufflePinboardWall() {
+      const wall = document.getElementById("galleryPinboardWall");
+      if (!wall) return;
+      const cards = () => wall.querySelectorAll(".polaroid-card");
+      runGalleryViewTransition(
+        () => {
+          for (let i = galleryOrder.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [galleryOrder[i], galleryOrder[j]] = [galleryOrder[j], galleryOrder[i]];
+          }
+          renderGalleryPinboard();
+          cards().forEach((card, k) => {
+            if (k < 6) card.style.viewTransitionName = `gallery-polaroid-${card.dataset.pinboardIdx}`;
+          });
+        },
+        () => {
+          cards().forEach((card, k) => {
+            if (k < 6) card.style.viewTransitionName = `gallery-polaroid-${card.dataset.pinboardIdx}`;
+          });
+        },
+        () => {
+          wall.querySelectorAll(".polaroid-card").forEach((card) => {
+            card.style.viewTransitionName = "";
+          });
+        }
+      );
+    }
+
+    function openGalleryLightbox(idx = galleryIdx) {
+      const prevIdx = galleryIdx;
+      galleryIdx = idx;
+      syncGalleryViews(prevIdx, "next", false);
+      const lightbox = document.getElementById("galleryLightbox");
+      if (!lightbox) return;
+      renderGalleryLightbox();
+      if (typeof lightbox.showModal === "function") {
+        lightbox.showModal();
+      } else {
+        lightbox.setAttribute("open", "");
+      }
+      pauseGalleryClockPreservingElapsed();
+      syncGalleryPlayButtons();
+    }
+
+    function renderGalleryLanguage() {
+      renderGalleryFilterPills();
+      renderGalleryFilmstrip("galleryFilmstrip");
+      renderGalleryFilmstrip("galleryCinemaFilmstrip");
+      if (galleryMode === "pinboard") renderGalleryPinboard();
+      if (galleryMode === "cinema") renderGalleryCinemaStage();
+      updateGalleryMeta();
+      const lightbox = document.getElementById("galleryLightbox");
+      if (lightbox && lightbox.open) renderGalleryLightbox();
+      syncGalleryPlayButtons();
+      const allowed = isGalleryTimerAllowed();
+      const pct = (galleryElapsedMs / GALLERY_DURATION_MS) * 100;
+      const remainSec = Math.max(1, Math.ceil((GALLERY_DURATION_MS - galleryElapsedMs) / 1000));
+      updateGalleryProgressVisuals(pct, remainSec, allowed);
+    }
+
+    function wireGallerySwipe(el, onClickCenter) {
+      if (!el) return;
+      let startX = null;
+      let startY = null;
+      el.addEventListener("pointerdown", (e) => {
+        if (e.target.closest("button")) return;
+        startX = e.clientX;
+        startY = e.clientY;
+        galleryJustSwiped = false;
+      });
+      el.addEventListener("pointerup", (e) => {
+        if (startX === null || startY === null) return;
+        const dx = e.clientX - startX;
+        const dy = e.clientY - startY;
+        startX = null;
+        startY = null;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+          galleryJustSwiped = true;
+          advanceGallery(dx < 0 ? 1 : -1, dx < 0 ? "next" : "prev", true);
+          return;
+        }
+        if (typeof onClickCenter === "function" && Math.abs(dx) < 12 && Math.abs(dy) < 12) {
+          onClickCenter(e);
+        }
+      });
+      el.addEventListener("pointercancel", () => {
+        startX = null;
+        startY = null;
+      });
+    }
+
+    function preloadGalleryImages() {
+      NA_CONFIG.galleryItems.forEach((item, idx) => {
+        if (idx === 0) return;
+        const img = new Image();
+        img.decoding = "async";
+        img.src = item.webp;
+      });
+    }
+
+    function initCampusGallery() {
+      const section = document.getElementById("campus-gallery");
+      if (!section) return;
+
+      buildGalleryDeckCards();
+      renderGalleryFilmstrip("galleryFilmstrip");
+      renderGalleryFilmstrip("galleryCinemaFilmstrip");
+      renderGalleryFilterPills();
+      syncGalleryViews(null, "next", false);
+      scheduleGalleryTick(true);
+
+      if (typeof requestIdleCallback === "function") {
+        requestIdleCallback(preloadGalleryImages);
+      } else {
+        setTimeout(preloadGalleryImages, 800);
+      }
+
+      document.querySelectorAll("[data-gallery-mode]").forEach((btn) => {
+        btn.addEventListener("click", () => switchGalleryMode(btn.dataset.galleryMode));
+      });
+
+      const togglePlay = () => {
+        galleryAutoPlaying = !galleryAutoPlaying;
+        if (galleryAutoPlaying) {
+          scheduleGalleryTick(false);
+        } else {
+          pauseGalleryClockPreservingElapsed();
+          syncGalleryPlayButtons();
+          const pct = (galleryElapsedMs / GALLERY_DURATION_MS) * 100;
+          const remainSec = Math.max(1, Math.ceil((GALLERY_DURATION_MS - galleryElapsedMs) / 1000));
+          updateGalleryProgressVisuals(pct, remainSec, false);
+        }
+      };
+
+      ["galleryPlayPauseBtn", "galleryPinboardPlayBtn", "galleryCinemaPlayBtn"].forEach((id) => {
+        document.getElementById(id)?.addEventListener("click", togglePlay);
+      });
+
+      ["galleryPrevBtn", "galleryCinemaPrevBtn"].forEach((id) => {
+        document.getElementById(id)?.addEventListener("click", () => advanceGallery(-1, "prev", true));
+      });
+
+      ["galleryNextBtn", "galleryCinemaNextBtn"].forEach((id) => {
+        document.getElementById(id)?.addEventListener("click", () => advanceGallery(1, "next", true));
+      });
+
+      ["galleryStageExpandBtn", "galleryOpenLightboxBtn", "galleryCinemaExpandBtn"].forEach((id) => {
+        document.getElementById(id)?.addEventListener("click", () => openGalleryLightbox(galleryIdx));
+      });
+
+      document.getElementById("galleryCheerBtn")?.addEventListener("click", (e) => cheerActiveGalleryPhoto(e.currentTarget));
+      document.getElementById("lightboxCheerBtn")?.addEventListener("click", (e) => cheerActiveGalleryPhoto(e.currentTarget));
+      document.getElementById("galleryShuffleBtn")?.addEventListener("click", shufflePinboardWall);
+
+      document.getElementById("galleryFilterPills")?.addEventListener("click", (e) => {
+        const pill = e.target.closest("[data-gallery-filter]");
+        if (!pill) return;
+        galleryFilter = pill.dataset.galleryFilter;
+        renderGalleryFilterPills();
+        renderGalleryPinboard();
+        const visible = getFilteredPinboardIndices();
+        if (visible.length && !visible.includes(galleryIdx)) {
+          galleryIdx = visible[0];
+          updateGalleryMeta();
+          updateFilmstripActiveState();
+        }
+        scheduleGalleryTick(true);
+      });
+
+      document.getElementById("galleryPinboardWall")?.addEventListener("click", (e) => {
+        const card = e.target.closest("[data-pinboard-idx]");
+        if (!card) return;
+        openGalleryLightbox(Number(card.dataset.pinboardIdx));
+      });
+
+      ["galleryFilmstrip", "galleryCinemaFilmstrip"].forEach((id) => {
+        document.getElementById(id)?.addEventListener("click", (e) => {
+          const frame = e.target.closest("[data-gallery-jump-idx]");
+          if (!frame) return;
+          jumpToGallerySlide(Number(frame.dataset.galleryJumpIdx), true);
+        });
+      });
+
+      wireGallerySwipe(document.getElementById("galleryDeckStage"), (e) => {
+        if (galleryJustSwiped || e.target.closest("button")) return;
+        const card = e.target.closest(".gallery-stack-card");
+        if (!card) return;
+        const pos = card.getAttribute("data-stack-pos");
+        if (pos === "1") advanceGallery(1, "next", true);
+        else if (pos === "0") openGalleryLightbox(galleryIdx);
+      });
+
+      const cinemaStage = document.getElementById("galleryCinemaStage");
+      wireGallerySwipe(cinemaStage, () => {
+        if (!galleryJustSwiped) openGalleryLightbox(galleryIdx);
+      });
+      cinemaStage?.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openGalleryLightbox(galleryIdx);
+        }
+      });
+
+      /* Native Lightbox wiring & closedby fallback */
+      const lightbox = document.getElementById("galleryLightbox");
+      if (lightbox) {
+        if (!("closedBy" in HTMLDialogElement.prototype)) {
+          const outside = (e) => {
+            const r = lightbox.getBoundingClientRect();
+            return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+          };
+          let pressedOutside = false;
+          lightbox.addEventListener("pointerdown", (e) => { pressedOutside = outside(e); });
+          lightbox.addEventListener("pointerup", (e) => {
+            if (pressedOutside && outside(e) && lightbox.open) lightbox.close();
+          });
+        }
+        lightbox.addEventListener("close", () => {
+          galleryLightboxAuto = false;
+          lightbox.returnValue = "";
+          scheduleGalleryTick(true);
+        });
+        document.getElementById("lightboxPrevBtn")?.addEventListener("click", () => advanceGallery(-1, "prev", true));
+        document.getElementById("lightboxNextBtn")?.addEventListener("click", () => advanceGallery(1, "next", true));
+        document.getElementById("lightboxFitToggleBtn")?.addEventListener("click", () => {
+          galleryLightboxFill = !galleryLightboxFill;
+          renderGalleryLightbox();
+        });
+        document.getElementById("lightboxAutoToggleBtn")?.addEventListener("click", () => {
+          galleryLightboxAuto = !galleryLightboxAuto;
+          syncGalleryPlayButtons();
+          scheduleGalleryTick(true);
+        });
+        document.addEventListener("keydown", (e) => {
+          if (!lightbox.open) return;
+          if (e.key === "ArrowRight") {
+            e.preventDefault();
+            advanceGallery(1, "next", true);
+          } else if (e.key === "ArrowLeft") {
+            e.preventDefault();
+            advanceGallery(-1, "prev", true);
+          }
+        });
+      }
+
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) {
+          pauseGalleryClockPreservingElapsed();
+        } else {
+          scheduleGalleryTick(false);
+        }
+      });
+    }
+
     /* ==================== GLOBAL EVENT WIRING ==================== */
     document.addEventListener("click", (e) => {
+      const galleryJump = e.target.closest("[data-gallery-jump]");
+      if (galleryJump) {
+        if (activePage !== "home") {
+          switchPage("home", false);
+        } else {
+          const menu = document.getElementById("siteMenu");
+          if (menu && menu.hasAttribute("popover") && typeof menu.hidePopover === "function") {
+            try { menu.hidePopover(); } catch {}
+          }
+        }
+        requestAnimationFrame(() => {
+          const sec = document.getElementById("campus-gallery");
+          const heading = document.getElementById("gallerySectionHeading");
+          if (sec) {
+            sec.scrollIntoView({ behavior: GALLERY_REDUCED_MOTION.matches ? "auto" : "smooth", block: "start" });
+          }
+          if (heading) heading.focus({ preventScroll: true });
+        });
+        return;
+      }
+
       const jump = e.target.closest("[data-page-jump]");
       if (jump) {
         switchPage(jump.dataset.pageJump);
@@ -4875,6 +7253,7 @@
       renderOneliners();
       updateCalculator();
       updatePomoUI();
+      initCampusGallery();
       tryLoadLiveCurrentAffairs();
     })();
   </script>
