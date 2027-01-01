@@ -403,7 +403,7 @@
 
     .submenu-exam-link {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 10px;
       width: 100%;
@@ -414,8 +414,15 @@
       border: 1px solid rgba(232, 93, 4, 0.24);
       font-size: 13px;
       font-weight: 800;
+      line-height: 1.35;
+      white-space: normal;
+      text-align: left;
       letter-spacing: 0.01em;
       transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .submenu-exam-link > span:last-child {
+      flex-shrink: 0;
     }
 
     .submenu-exam-link:hover {
@@ -546,7 +553,7 @@
       gap: 4px;
       inline-size: max-content;
       min-inline-size: 255px;
-      max-inline-size: min(92dvw, 320px);
+      max-inline-size: min(92dvw, 380px);
       padding: 8px;
       border-radius: var(--na-radius-md);
       border: 1px solid var(--na-border-strong);
@@ -2538,6 +2545,53 @@
                   </li>
                 </ul>
               </li>
+              <li class="submenu-group">
+                <button
+                  type="button"
+                  id="ancientHistoryTrigger"
+                  class="submenu-trigger"
+                  aria-expanded="false"
+                  aria-controls="ancientHistorySubmenu"
+                >
+                  <span><span aria-hidden="true">🏛️ </span><span data-i18n="navAncientHistory">Ancient History</span></span>
+                  <span class="submenu-caret" aria-hidden="true">▸</span>
+                </button>
+                <ul id="ancientHistorySubmenu" class="submenu-nested" hidden>
+                  <li>
+                    <a
+                      class="submenu-exam-link"
+                      href="https://share.gemini.google/HyFNs5L3okyt"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span>📝 PART 1: PREHISTORIC INDIA &amp; INDUS VALLEY CIVILIZATION</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="submenu-exam-link"
+                      href="https://share.gemini.google/ckBc0llUmCln"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span>📝 PART 2: THE VEDIC AGE (EARLY &amp; LATER VEDIC PERIOD)</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      class="submenu-exam-link"
+                      href="https://share.gemini.google/uhTGPOzImqRB"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span>📝 PART 3: BUDDHISM, JAINISM &amp; HETERODOX SECTS (6TH CENTURY BCE)</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
               <li class="submenu-divider" role="separator" aria-hidden="true"></li>
               <li>
                 <button type="button" class="submenu-page-btn" data-page="exams">
@@ -2806,6 +2860,8 @@
           </div>
 
           <div class="class-exams-box" id="classExamsDirectory"></div>
+
+          <div class="class-exams-box" id="ancientHistoryDirectory"></div>
 
           <div class="tablist-scroll" style="margin-bottom: 20px;" focusgroup="tablist nomemory" aria-label="Filter mock tests" id="mockCategoryTabs"></div>
 
@@ -3235,6 +3291,29 @@
           ]
         }
       ],
+      ancientHistoryExams: [
+        {
+          id: "ancient-history-part-1",
+          title: "PART 1: PREHISTORIC INDIA & INDUS VALLEY CIVILIZATION",
+          meta: "Free Ancient History CBT • Next Aspirations",
+          url: "https://share.gemini.google/HyFNs5L3okyt",
+          actionLabel: "Start Exam ↗"
+        },
+        {
+          id: "ancient-history-part-2",
+          title: "PART 2: THE VEDIC AGE (EARLY & LATER VEDIC PERIOD)",
+          meta: "Free Ancient History CBT • Next Aspirations",
+          url: "https://share.gemini.google/ckBc0llUmCln",
+          actionLabel: "Start Exam ↗"
+        },
+        {
+          id: "ancient-history-part-3",
+          title: "PART 3: BUDDHISM, JAINISM & HETERODOX SECTS (6TH CENTURY BCE)",
+          meta: "Free Ancient History CBT • Next Aspirations",
+          url: "https://share.gemini.google/uhTGPOzImqRB",
+          actionLabel: "Start Exam ↗"
+        }
+      ],
       freeExams: [
         {
           id: "class-english-verb-test-1",
@@ -3245,6 +3324,36 @@
           badgeClass: "badge-green",
           url: "https://share.gemini.google/d8J5gebDBxub",
           actionLabel: "Open VERB TEST 1 ↗"
+        },
+        {
+          id: "ancient-history-part-1",
+          category: "Ancient History",
+          title: "PART 1: PREHISTORIC INDIA & INDUS VALLEY CIVILIZATION",
+          meta: "Free Ancient History CBT • Next Aspirations",
+          status: "Free CBT Exam",
+          badgeClass: "badge-gold",
+          url: "https://share.gemini.google/HyFNs5L3okyt",
+          actionLabel: "Start Exam ↗"
+        },
+        {
+          id: "ancient-history-part-2",
+          category: "Ancient History",
+          title: "PART 2: THE VEDIC AGE (EARLY & LATER VEDIC PERIOD)",
+          meta: "Free Ancient History CBT • Next Aspirations",
+          status: "Free CBT Exam",
+          badgeClass: "badge-gold",
+          url: "https://share.gemini.google/ckBc0llUmCln",
+          actionLabel: "Start Exam ↗"
+        },
+        {
+          id: "ancient-history-part-3",
+          category: "Ancient History",
+          title: "PART 3: BUDDHISM, JAINISM & HETERODOX SECTS (6TH CENTURY BCE)",
+          meta: "Free Ancient History CBT • Next Aspirations",
+          status: "Free CBT Exam",
+          badgeClass: "badge-gold",
+          url: "https://share.gemini.google/uhTGPOzImqRB",
+          actionLabel: "Start Exam ↗"
         },
         {
           id: "clerkship-cbt-1",
@@ -3437,6 +3546,9 @@
         navAllFreeMocks: "Mock Tests &amp; CBT Arena",
         classExamsTitle: "🎓 Class Exams — Subject-Wise CBT",
         classExamsSub: "Click a subject below and select a test to launch the CBT exam.",
+        navAncientHistory: "Ancient History",
+        ancientHistoryTitle: "🏛️ Ancient History — Topic-Wise Free CBT",
+        ancientHistorySub: "Select any topic-wise Ancient History CBT exam below to start practicing immediately.",
         navMaterials: "Study Notes",
         navContact: "Contact",
         heroOverline: "Ashoknagar • Zero to Hero Classes",
@@ -3486,6 +3598,9 @@
         navAllFreeMocks: "মক টেস্ট ও CBT অ্যারেনা",
         classExamsTitle: "🎓 ক্লাস এক্সামস — বিষয়ভিত্তিক CBT",
         classExamsSub: "নিচের বিষয় থেকে টেস্টে ক্লিক করে সরাসরি CBT এক্সাম শুরু করুন।",
+        navAncientHistory: "প্রাচীন ইতিহাস",
+        ancientHistoryTitle: "🏛️ প্রাচীন ভারতের ইতিহাস (Ancient History) — ফ্রি CBT",
+        ancientHistorySub: "নিচের যেকোনো অধ্যায়ভিত্তিক প্রাচীন ইতিহাসের CBT এক্সামে ক্লিক করে শুরু করুন।",
         navMaterials: "স্টাডি নোটস",
         navContact: "যোগাযোগ",
         heroOverline: "অশোকনগর • Zero to Hero ক্লাসেস",
@@ -3842,6 +3957,7 @@
         if (dict[key]) el.innerHTML = dict[key];
       });
       renderClassExamsDirectory();
+      renderAncientHistoryDirectory();
       renderCaCategoryTabs();
       renderAllCa();
       renderHomeCaPreview();
@@ -4158,8 +4274,35 @@
       `;
     }
 
+    function renderAncientHistoryDirectory() {
+      const container = document.getElementById("ancientHistoryDirectory");
+      if (!container) return;
+      const dict = I18N[currentLang] || I18N.en;
+      const exams = NA_CONFIG.ancientHistoryExams || [];
+      container.innerHTML = `
+        <div class="class-exams-head">
+          <div>
+            <h3>${esc(dict.ancientHistoryTitle)}</h3>
+            <p>${esc(dict.ancientHistorySub)}</p>
+          </div>
+          <span class="badge badge-gold">Ancient History</span>
+        </div>
+        <div class="class-test-grid">
+          ${exams.map((t) => `
+            <div class="class-test-card">
+              <div>
+                <strong>${esc(t.title)}</strong>
+                <span>${esc(t.meta)}</span>
+              </div>
+              <a class="btn btn-saffron btn-sm" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">${esc(t.actionLabel || "Start Exam ↗")}</a>
+            </div>
+          `).join("")}
+        </div>
+      `;
+    }
+
     function renderMockTabs() {
-      const cats = ["All", "Class Exams", "Clerkship", "WBCS", "Police"];
+      const cats = ["All", "Ancient History", "Class Exams", "Clerkship", "WBCS", "Police"];
       document.getElementById("mockCategoryTabs").innerHTML = cats.map((c) => `
         <button type="button" class="tab-btn" role="tab" aria-selected="${c === activeMockFilter}" data-mock-cat="${esc(c)}">${esc(c)}</button>
       `).join("");
@@ -4723,6 +4866,7 @@
       renderHomeCaPreview();
       renderHistoryPanels();
       renderClassExamsDirectory();
+      renderAncientHistoryDirectory();
       renderMockTabs();
       renderMockList();
       loadQuiz("daily");
