@@ -229,6 +229,16 @@
       white-space: nowrap;
     }
 
+    .na-app [hidden] {
+      display: none !important;
+    }
+
+    @supports not selector(:popover-open) {
+      .na-app [popover]:not(.\:popover-open) {
+        display: none;
+      }
+    }
+
     .site-nav {
       display: flex;
       align-items: center;
@@ -302,18 +312,143 @@
     }
 
     /* WCAG 1.4.1: indicate active page with both color AND bottom indicator */
-    .nav-link-btn[aria-current="page"] {
+    .nav-link-btn[aria-current="page"],
+    .nav-link-btn.is-current-group {
       color: var(--na-saffron-dark);
       background: var(--na-saffron-tint);
     }
 
-    .nav-link-btn[aria-current="page"]::after {
+    .nav-link-btn[aria-current="page"]::after,
+    .nav-link-btn.is-current-group::after {
       content: "";
       position: absolute;
       inset-inline: 12px;
       inset-block-end: 0;
       border-block-end: 3px solid var(--na-saffron);
       border-radius: 3px 3px 0 0;
+    }
+
+    .nav-dropdown {
+      position: relative;
+    }
+
+    .dropdown-trigger {
+      gap: 6px;
+      justify-content: space-between;
+      anchor-name: --na-exams-btn;
+    }
+
+    .dropdown-caret,
+    .submenu-caret {
+      display: inline-block;
+      font-size: 11px;
+      line-height: 1;
+      transition: transform 0.16s ease;
+    }
+
+    .dropdown-trigger[aria-expanded="true"] .dropdown-caret {
+      transform: rotate(180deg);
+    }
+
+    .submenu-trigger[aria-expanded="true"] .submenu-caret {
+      transform: rotate(90deg);
+    }
+
+    .dropdown-list {
+      margin-block-start: 4px;
+      padding: 6px;
+      border-radius: 12px;
+      background: var(--na-surface-soft);
+      border: 1px solid var(--na-border);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .submenu-trigger {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 9px;
+      background: transparent;
+      color: var(--na-ink);
+      font-size: 13.5px;
+      font-weight: 700;
+      text-align: left;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .submenu-trigger:hover {
+      background: var(--na-bg-alt);
+    }
+
+    .submenu-trigger[aria-expanded="true"] {
+      background: var(--na-saffron-tint);
+      color: var(--na-saffron-dark);
+    }
+
+    .submenu-nested {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-block-start: 4px;
+      margin-inline-start: 12px;
+      padding-inline-start: 10px;
+      border-inline-start: 2px solid rgba(232, 93, 4, 0.25);
+    }
+
+    .submenu-exam-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 9px;
+      background: var(--na-saffron-tint);
+      color: var(--na-saffron-dark);
+      border: 1px solid rgba(232, 93, 4, 0.24);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .submenu-exam-link:hover {
+      background: var(--na-saffron);
+      color: #ffffff;
+    }
+
+    .submenu-divider {
+      block-size: 1px;
+      background: var(--na-border);
+      margin-block: 4px;
+    }
+
+    .submenu-page-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      padding: 9px 12px;
+      border: 0;
+      border-radius: 9px;
+      background: transparent;
+      color: var(--na-navy-mid);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: left;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .submenu-page-btn:hover {
+      background: var(--na-bg-alt);
+      color: var(--na-navy);
     }
 
     .header-actions {
@@ -396,8 +531,58 @@
       border-radius: 9px;
     }
 
-    .site-header.is-wide .nav-link-btn[aria-current="page"] {
+    .site-header.is-wide .nav-link-btn[aria-current="page"],
+    .site-header.is-wide .nav-link-btn.is-current-group {
       background: transparent;
+    }
+
+    .site-header.is-wide .dropdown-list:not(:is(:popover-open, .\:popover-open)) {
+      display: none;
+    }
+
+    .site-header.is-wide .dropdown-list:is(:popover-open, .\:popover-open) {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      inline-size: max-content;
+      min-inline-size: 255px;
+      max-inline-size: min(92dvw, 320px);
+      padding: 8px;
+      border-radius: var(--na-radius-md);
+      border: 1px solid var(--na-border-strong);
+      background: var(--na-surface);
+      box-shadow: var(--na-shadow-lg);
+      z-index: 960;
+      overflow: visible;
+    }
+
+    @supports (position-area: block-end) {
+      .site-header.is-wide .dropdown-list[popover] {
+        position: absolute;
+        position-anchor: --na-exams-btn;
+        position-area: block-end span-inline-end;
+        position-try-fallbacks: flip-block, flip-inline;
+        inset: auto;
+        height: auto;
+        margin: 0;
+        margin-block-start: 8px;
+      }
+    }
+
+    @supports not (position-area: block-end) {
+      .site-header.is-wide .dropdown-list[popover] {
+        position: fixed;
+        inset: auto;
+        margin: 0;
+      }
+    }
+
+    .site-header.is-wide .dropdown-list::before {
+      content: "";
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: 100%;
+      block-size: 10px;
     }
 
     .site-header.is-measuring * {
@@ -1523,6 +1708,103 @@
     }
 
     /* ==================== FREE MOCK TESTS & CBT ARENA ==================== */
+    .class-exams-box {
+      background: var(--na-surface);
+      border: 1px solid var(--na-border-strong);
+      border-radius: var(--na-radius-md);
+      padding: 18px 20px;
+      margin-bottom: 22px;
+      box-shadow: var(--na-shadow-xs);
+    }
+
+    .class-exams-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .class-exams-head h3 {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--na-navy);
+    }
+
+    .class-exams-head p {
+      font-size: 13.5px;
+      color: var(--na-muted);
+      margin-top: 3px;
+    }
+
+    .class-subject-details {
+      border: 1px solid var(--na-border);
+      border-radius: 12px;
+      background: var(--na-surface-soft);
+      padding: 10px 14px;
+      margin-top: 12px;
+    }
+
+    .class-subject-details > summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--na-navy);
+    }
+
+    .class-subject-details > summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .class-subject-details > summary::before {
+      content: "▸";
+      display: inline-block;
+      font-size: 12px;
+      color: var(--na-saffron-dark);
+      transition: transform 0.16s ease;
+    }
+
+    .class-subject-details[open] > summary::before {
+      transform: rotate(90deg);
+    }
+
+    .class-test-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .class-test-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(232, 93, 4, 0.22);
+      background: var(--na-surface);
+    }
+
+    .class-test-card strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--na-navy);
+    }
+
+    .class-test-card span {
+      display: block;
+      font-size: 12.5px;
+      color: var(--na-muted);
+      margin-top: 2px;
+    }
+
     .exams-layout {
       display: grid;
       grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
@@ -2204,7 +2486,67 @@
           <li><button type="button" class="nav-link-btn" data-page="home" aria-current="page" data-i18n="navHome">Home</button></li>
           <li><button type="button" class="nav-link-btn" data-page="batches" data-i18n="navBatches">Batches &amp; Fees</button></li>
           <li><button type="button" class="nav-link-btn" data-page="ca" data-i18n="navCa">Daily CA (25)</button></li>
-          <li><button type="button" class="nav-link-btn" data-page="exams" data-i18n="navExams">Free Mock Tests</button></li>
+          <li class="nav-dropdown" id="freeExamsNavItem">
+            <button
+              type="button"
+              id="freeExamsTrigger"
+              class="nav-link-btn dropdown-trigger"
+              aria-expanded="false"
+              aria-controls="freeExamsSubmenu"
+              popovertarget="freeExamsSubmenu"
+            >
+              <span data-i18n="navExams">Free Exams</span>
+              <span class="dropdown-caret" aria-hidden="true">▾</span>
+            </button>
+            <ul id="freeExamsSubmenu" class="dropdown-list">
+              <li class="submenu-group">
+                <button
+                  type="button"
+                  id="classExamsTrigger"
+                  class="submenu-trigger"
+                  aria-expanded="false"
+                  aria-controls="classExamsSubmenu"
+                >
+                  <span><span aria-hidden="true">🎓 </span><span data-i18n="navClassExams">Class Exams</span></span>
+                  <span class="submenu-caret" aria-hidden="true">▸</span>
+                </button>
+                <ul id="classExamsSubmenu" class="submenu-nested" hidden>
+                  <li class="submenu-group">
+                    <button
+                      type="button"
+                      id="classExamsEnglishTrigger"
+                      class="submenu-trigger"
+                      aria-expanded="false"
+                      aria-controls="classExamsEnglishSubmenu"
+                    >
+                      <span><span aria-hidden="true">📘 </span><span data-i18n="navSubjectEnglish">English</span></span>
+                      <span class="submenu-caret" aria-hidden="true">▸</span>
+                    </button>
+                    <ul id="classExamsEnglishSubmenu" class="submenu-nested" hidden>
+                      <li>
+                        <a
+                          class="submenu-exam-link"
+                          href="https://share.gemini.google/d8J5gebDBxub"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <span>📝 VERB TEST 1</span>
+                          <span aria-hidden="true">↗</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li class="submenu-divider" role="separator" aria-hidden="true"></li>
+              <li>
+                <button type="button" class="submenu-page-btn" data-page="exams">
+                  <span data-i18n="navAllFreeMocks">Mock Tests &amp; CBT Arena</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </li>
+            </ul>
+          </li>
           <li><button type="button" class="nav-link-btn" data-page="materials" data-i18n="navMaterials">Study Notes</button></li>
           <li><button type="button" class="nav-link-btn" data-page="contact" data-i18n="navContact">Contact</button></li>
         </ul>
@@ -2462,6 +2804,8 @@
               <p class="section-desc">Launch full external mock tests or practice instantly right here with automated <strong>+1.00 / −0.25</strong> negative marking, countdown timer, and instant answer explanations.</p>
             </div>
           </div>
+
+          <div class="class-exams-box" id="classExamsDirectory"></div>
 
           <div class="tablist-scroll" style="margin-bottom: 20px;" focusgroup="tablist nomemory" aria-label="Filter mock tests" id="mockCategoryTabs"></div>
 
@@ -2875,7 +3219,33 @@
           syllabus: "Targeted modules for West Bengal state recruitment exams, complete with printed bilingual notes inside the One Day Mahapack Batch."
         }
       ],
+      classExams: [
+        {
+          id: "english",
+          subject: "English",
+          subjectBn: "ইংরেজি (English)",
+          icon: "📘",
+          tests: [
+            {
+              id: "verb-test-1",
+              title: "VERB TEST 1",
+              meta: "CBT Format Class Exam • English Grammar",
+              url: "https://share.gemini.google/d8J5gebDBxub"
+            }
+          ]
+        }
+      ],
       freeExams: [
+        {
+          id: "class-english-verb-test-1",
+          category: "Class Exams",
+          title: "Class Exams (English) — VERB TEST 1",
+          meta: "CBT Format Class Exam • English Grammar",
+          status: "Live Class CBT",
+          badgeClass: "badge-green",
+          url: "https://share.gemini.google/d8J5gebDBxub",
+          actionLabel: "Open VERB TEST 1 ↗"
+        },
         {
           id: "clerkship-cbt-1",
           category: "Clerkship",
@@ -3061,7 +3431,12 @@
         navHome: "Home",
         navBatches: "Batches & Fees",
         navCa: "Daily CA (25)",
-        navExams: "Free Mock Tests",
+        navExams: "Free Exams",
+        navClassExams: "Class Exams",
+        navSubjectEnglish: "English",
+        navAllFreeMocks: "Mock Tests &amp; CBT Arena",
+        classExamsTitle: "🎓 Class Exams — Subject-Wise CBT",
+        classExamsSub: "Click a subject below and select a test to launch the CBT exam.",
         navMaterials: "Study Notes",
         navContact: "Contact",
         heroOverline: "Ashoknagar • Zero to Hero Classes",
@@ -3105,7 +3480,12 @@
         navHome: "হোম",
         navBatches: "ব্যাচ ও ফি",
         navCa: "ডেইলি CA (২৫)",
-        navExams: "ফ্রি মক টেস্ট",
+        navExams: "ফ্রি এক্সামস",
+        navClassExams: "ক্লাস এক্সামস",
+        navSubjectEnglish: "ইংরেজি (English)",
+        navAllFreeMocks: "মক টেস্ট ও CBT অ্যারেনা",
+        classExamsTitle: "🎓 ক্লাস এক্সামস — বিষয়ভিত্তিক CBT",
+        classExamsSub: "নিচের বিষয় থেকে টেস্টে ক্লিক করে সরাসরি CBT এক্সাম শুরু করুন।",
         navMaterials: "স্টাডি নোটস",
         navContact: "যোগাযোগ",
         heroOverline: "অশোকনগর • Zero to Hero ক্লাসেস",
@@ -3222,12 +3602,42 @@
       }
     })();
 
-    /* Responsive navbar inline vs popover measurement */
+    /* Responsive navbar inline vs popover measurement & nested Free Exams menu */
     (function setupResponsiveHeader() {
       const header = document.getElementById("siteHeader");
       const inner = document.getElementById("headerInner");
       const menu = document.getElementById("siteMenu");
+      const subItem = document.getElementById("freeExamsNavItem");
+      const subTrigger = document.getElementById("freeExamsTrigger");
+      const subMenu = document.getElementById("freeExamsSubmenu");
       if (!header || !inner || !menu) return;
+
+      let layoutWide = null;
+      let hoverPreview = false;
+
+      const resetNestedExamsMenu = () => {
+        if (!subMenu) return;
+        subMenu.querySelectorAll(".submenu-trigger").forEach((btn) => {
+          btn.setAttribute("aria-expanded", "false");
+          const targetId = btn.getAttribute("aria-controls");
+          const panel = targetId ? document.getElementById(targetId) : null;
+          if (panel) panel.hidden = true;
+        });
+      };
+
+      const positionSubmenuFallback = () => {
+        if (!subTrigger || !subMenu || !header.classList.contains("is-wide")) return;
+        if (CSS.supports("position-area", "block-end")) return;
+        const tr = subTrigger.getBoundingClientRect();
+        const sr = subMenu.getBoundingClientRect();
+        let top = tr.bottom + 8;
+        if (top + sr.height > window.innerHeight - 8 && tr.top - sr.height - 8 >= 8) {
+          top = tr.top - sr.height - 8;
+        }
+        const left = Math.max(8, Math.min(tr.left, window.innerWidth - sr.width - 8));
+        subMenu.style.top = `${Math.round(top)}px`;
+        subMenu.style.left = `${Math.round(left)}px`;
+      };
 
       const syncLayout = () => {
         const wasOpen = menu.matches(":popover-open");
@@ -3243,8 +3653,131 @@
             try { menu.showPopover(); } catch {}
           }
         }
+        if (subMenu && subTrigger && fits !== layoutWide) {
+          hoverPreview = false;
+          resetNestedExamsMenu();
+          if (fits) {
+            subMenu.setAttribute("popover", "auto");
+            subMenu.hidden = false;
+            subTrigger.setAttribute("aria-expanded", "false");
+          } else {
+            subMenu.removeAttribute("popover");
+            subMenu.style.top = "";
+            subMenu.style.left = "";
+            subMenu.hidden = true;
+            subTrigger.setAttribute("aria-expanded", "false");
+          }
+          layoutWide = fits;
+        }
         requestAnimationFrame(() => header.classList.remove("is-measuring"));
       };
+
+      window.__naSyncHeader = syncLayout;
+
+      if (subMenu && subTrigger && subItem) {
+        subMenu.addEventListener("toggle", (e) => {
+          const open = e.newState === "open";
+          subTrigger.setAttribute("aria-expanded", String(open));
+          if (open) {
+            positionSubmenuFallback();
+          } else {
+            hoverPreview = false;
+            resetNestedExamsMenu();
+          }
+        });
+
+        subItem.addEventListener("pointerenter", (e) => {
+          if (
+            header.classList.contains("is-wide") &&
+            matchMedia("(hover: hover)").matches &&
+            e.pointerType !== "touch" &&
+            subMenu.hasAttribute("popover") &&
+            !subMenu.matches(":popover-open")
+          ) {
+            hoverPreview = true;
+            try {
+              subMenu.showPopover({ source: subTrigger });
+            } catch {
+              try { subMenu.showPopover(); } catch {}
+            }
+          }
+        });
+
+        subItem.addEventListener("pointerleave", () => {
+          if (
+            hoverPreview &&
+            header.classList.contains("is-wide") &&
+            subMenu.hasAttribute("popover") &&
+            subMenu.matches(":popover-open")
+          ) {
+            try { subMenu.hidePopover(); } catch {}
+          }
+        });
+
+        subTrigger.addEventListener("click", (e) => {
+          if (header.classList.contains("is-wide")) {
+            if (hoverPreview) {
+              hoverPreview = false;
+              e.preventDefault();
+            }
+          } else {
+            const nextOpen = subMenu.hidden;
+            subMenu.hidden = !nextOpen;
+            subTrigger.setAttribute("aria-expanded", String(nextOpen));
+            if (!nextOpen) resetNestedExamsMenu();
+          }
+        });
+
+        subItem.addEventListener("focusout", (e) => {
+          if (
+            header.classList.contains("is-wide") &&
+            e.relatedTarget &&
+            !subItem.contains(e.relatedTarget) &&
+            subMenu.hasAttribute("popover") &&
+            subMenu.matches(":popover-open")
+          ) {
+            try { subMenu.hidePopover(); } catch {}
+          }
+        });
+
+        subMenu.addEventListener("click", (e) => {
+          const toggleBtn = e.target.closest(".submenu-trigger");
+          if (toggleBtn) {
+            hoverPreview = false;
+            const targetId = toggleBtn.getAttribute("aria-controls");
+            const panel = targetId ? document.getElementById(targetId) : null;
+            if (!panel) return;
+            const nextOpen = panel.hidden;
+            panel.hidden = !nextOpen;
+            toggleBtn.setAttribute("aria-expanded", String(nextOpen));
+            if (!nextOpen) {
+              panel.querySelectorAll(".submenu-trigger").forEach((childBtn) => {
+                childBtn.setAttribute("aria-expanded", "false");
+                const childId = childBtn.getAttribute("aria-controls");
+                const childPanel = childId ? document.getElementById(childId) : null;
+                if (childPanel) childPanel.hidden = true;
+              });
+            }
+            if (header.classList.contains("is-wide")) {
+              requestAnimationFrame(positionSubmenuFallback);
+            }
+            return;
+          }
+
+          if (e.target.closest(".submenu-exam-link")) {
+            if (subMenu.hasAttribute("popover") && subMenu.matches(":popover-open")) {
+              try { subMenu.hidePopover(); } catch {}
+            } else if (!header.classList.contains("is-wide")) {
+              subMenu.hidden = true;
+              subTrigger.setAttribute("aria-expanded", "false");
+              resetNestedExamsMenu();
+            }
+            if (menu.hasAttribute("popover") && menu.matches(":popover-open")) {
+              try { menu.hidePopover(); } catch {}
+            }
+          }
+        });
+      }
 
       // Simple breakpoint-free check using ResizeObserver when supported
       if (typeof ResizeObserver === "function") {
@@ -3265,13 +3798,32 @@
       document.querySelectorAll(".page-view").forEach((v) => {
         v.classList.toggle("active", v.id === `page-${pageId}`);
       });
-      document.querySelectorAll(".nav-link-btn").forEach((btn) => {
+      document.querySelectorAll("[data-page]").forEach((btn) => {
         if (btn.dataset.page === pageId) {
           btn.setAttribute("aria-current", "page");
         } else {
           btn.removeAttribute("aria-current");
         }
       });
+      const freeExamsTrigger = document.getElementById("freeExamsTrigger");
+      if (freeExamsTrigger) {
+        freeExamsTrigger.classList.toggle("is-current-group", pageId === "exams");
+      }
+      const subMenu = document.getElementById("freeExamsSubmenu");
+      if (subMenu) {
+        if (subMenu.hasAttribute("popover") && typeof subMenu.hidePopover === "function") {
+          try { if (subMenu.matches(":popover-open")) subMenu.hidePopover(); } catch {}
+        } else if (!document.getElementById("siteHeader")?.classList.contains("is-wide")) {
+          subMenu.hidden = true;
+          if (freeExamsTrigger) freeExamsTrigger.setAttribute("aria-expanded", "false");
+          subMenu.querySelectorAll(".submenu-trigger").forEach((btn) => {
+            btn.setAttribute("aria-expanded", "false");
+            const targetId = btn.getAttribute("aria-controls");
+            const panel = targetId ? document.getElementById(targetId) : null;
+            if (panel) panel.hidden = true;
+          });
+        }
+      }
       // Close mobile popover if open
       const menu = document.getElementById("siteMenu");
       if (menu && menu.hasAttribute("popover") && typeof menu.hidePopover === "function") {
@@ -3289,9 +3841,13 @@
         const key = el.dataset.i18n;
         if (dict[key]) el.innerHTML = dict[key];
       });
+      renderClassExamsDirectory();
       renderCaCategoryTabs();
       renderAllCa();
       renderHomeCaPreview();
+      if (typeof window.__naSyncHeader === "function") {
+        requestAnimationFrame(window.__naSyncHeader);
+      }
     }
 
     /* ==================== RENDER: COUNTDOWN ==================== */
@@ -3567,8 +4123,43 @@
     }
 
     /* ==================== RENDER: FREE MOCKS & CBT ARENA ==================== */
+    function renderClassExamsDirectory() {
+      const container = document.getElementById("classExamsDirectory");
+      if (!container) return;
+      const dict = I18N[currentLang] || I18N.en;
+      const groups = NA_CONFIG.classExams || [];
+      container.innerHTML = `
+        <div class="class-exams-head">
+          <div>
+            <h3>${esc(dict.classExamsTitle)}</h3>
+            <p>${esc(dict.classExamsSub)}</p>
+          </div>
+          <span class="badge badge-green">Class Exams</span>
+        </div>
+        ${groups.map((g) => `
+          <details class="class-subject-details" open>
+            <summary>
+              <span aria-hidden="true">${g.icon}</span>
+              <span>${esc(currentLang === "bn" ? g.subjectBn : g.subject)}</span>
+            </summary>
+            <div class="class-test-grid">
+              ${(g.tests || []).map((t) => `
+                <div class="class-test-card">
+                  <div>
+                    <strong>${esc(t.title)}</strong>
+                    <span>${esc(t.meta)}</span>
+                  </div>
+                  <a class="btn btn-saffron btn-sm" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">Open ${esc(t.title)} ↗</a>
+                </div>
+              `).join("")}
+            </div>
+          </details>
+        `).join("")}
+      `;
+    }
+
     function renderMockTabs() {
-      const cats = ["All", "Clerkship", "WBCS", "Police"];
+      const cats = ["All", "Class Exams", "Clerkship", "WBCS", "Police"];
       document.getElementById("mockCategoryTabs").innerHTML = cats.map((c) => `
         <button type="button" class="tab-btn" role="tab" aria-selected="${c === activeMockFilter}" data-mock-cat="${esc(c)}">${esc(c)}</button>
       `).join("");
@@ -3920,7 +4511,7 @@
         return;
       }
 
-      const navBtn = e.target.closest(".nav-link-btn");
+      const navBtn = e.target.closest("[data-page]");
       if (navBtn) {
         switchPage(navBtn.dataset.page);
         return;
@@ -4131,6 +4722,7 @@
       renderAllCa();
       renderHomeCaPreview();
       renderHistoryPanels();
+      renderClassExamsDirectory();
       renderMockTabs();
       renderMockList();
       loadQuiz("daily");
@@ -4141,6 +4733,11 @@
       updatePomoUI();
       tryLoadLiveCurrentAffairs();
     })();
+  </script>
+  <script type="module">
+    if (!Object.hasOwn(HTMLElement.prototype, "popover")) {
+      import("https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js");
+    }
   </script>
 </body>
 </html>
