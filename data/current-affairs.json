@@ -1,9 +1,41 @@
 {
-  "updatedAtISO": "2027-01-02T07:03:20+05:30",
+  "updatedAtISO": "2027-01-02T07:51:23+05:30",
   "displayDate": "02 January 2027",
-  "displayTime": "07:03 AM IST",
+  "displayTime": "07:51 AM IST",
   "totalCount": 25,
   "liveFeeds": 5,
+  "historyDateKey": "01-02",
+  "historyDisplayDate": "02 January",
+  "historyEvents": [
+    {
+      "year": "02 Jan 1954",
+      "title": "Bharat Ratna",
+      "desc": "India establishes its highest civilian awards, the Bharat Ratna and the Padma Vibhushan.",
+      "tag": "India GK",
+      "url": "https://en.wikipedia.org/wiki/Bharat_Ratna"
+    },
+    {
+      "year": "02 Jan 1878",
+      "title": "Birth of Mannathu Padmanabha Pillai",
+      "desc": "Mannathu Padmanabha Pillai, Indian activist, founded the Nair Service Society (died 1970).",
+      "tag": "India GK",
+      "url": "https://en.wikipedia.org/wiki/Mannathu_Padmanabha_Pillai"
+    },
+    {
+      "year": "02 Jan 1860",
+      "title": "Vulcan (hypothetical planet)",
+      "desc": "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris.",
+      "tag": "Science & Space",
+      "url": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)"
+    },
+    {
+      "year": "02 Jan 1959",
+      "title": "Luna 1",
+      "desc": "Luna 1, the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome in the Soviet Union.",
+      "tag": "Science & Space",
+      "url": "https://en.wikipedia.org/wiki/Luna_1"
+    }
+  ],
   "categories": [
     {
       "id": "national",
@@ -42,10 +74,10 @@
       "categoryId": "national",
       "category": "National",
       "categoryBn": "জাতীয়",
-      "headline": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-      "source": "The Guardian",
-      "pubDate": "01 Jan 2027",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSlE0RzVPbkVMWndvdFF6V3dXSGlFai1EWS0tTHhRakQzWVZKVnRJcVVSUGZOd1ljbTRyXy02OWJkX0tna2t5ODEzS2QwdjluT2M4dHkybzVESlR2T0hXRE53Y1NTY2FkTW9taUwwMUM4SWR3dU5ySUtlMGdwWnNqTTh2UG9XYmtDNmN3Q19LdDdCTG1va1VYMFdn?oc=5",
+      "headline": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "source": "BBC",
+      "pubDate": "02 Jan 2027",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Fd0RSTngzbWNfcVUybUxDUnJONm9rVWtLS2plSGN1ZzlfWlpUbFJtaHZXOUpDSlVVeWlielFzeEtNeFRWSWJMa0ptWUhsY0tfN2xXLThWXzN1TGs?oc=5",
       "examTag": "GS Prelims & Mains",
       "summary": ""
     },
@@ -66,10 +98,10 @@
       "categoryId": "national",
       "category": "National",
       "categoryBn": "জাতীয়",
-      "headline": "'44 Seats Not Acceptable': Congress' Rajendra Gautam Throws 'Self-Respect' Jibe At Samajwadi Party",
+      "headline": "NEET PG 2026 Cut-Off Reduced By 10 Percentile Points Across All Categories, Check Details",
       "source": "NDTV",
-      "pubDate": "01 Jan 2027",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSGRZTG13NzIyOG9IdE1tX295WUNtNXE4eVZQWldyQlFKWm05NFhoakpRVnRkeV9jMnVCTGl3QXRGb3B1Z1VqNUJGU2J1bF80bWNhVXhWRFcwNEgwclZib1NPdHJQMVJ5Z29UNjA3TFl4Y1BfY21QbmFhU1hNZW5FUVV3blVGc0NBTFE0cGs3THRicWlLYlE5ZGFVTlhFc2NHajhYdDhuMXRtX1VlMlB3VjdGWnUzNGVHeGpiMUNMQkVwQUNvVDVBRk9hQ2lrZ9IB1gFBVV95cUxOZmVacDIyWUpmRFZHNkJpdXRZUWszUlRNbUhXa1d1MWp3S2ZLMmFpb3IyVFlxSUpfQl9xd1YtUFVhUUkyQ2RlY1RVVUowcTU2UnlrM1o1OWFuNXYwZlktbXRHOHRISjVrS09hazB1TXY4bVcyX0x3UHhkRWI2UzNuS1R1dHJmdjlxYnlmaUFwaXdkenUxakpLRW9rdGMtbmZsWE01U05SMU9BNTFQdmxsSTg5UVFvUXdPNmxFNTB6Y3VlRUVXSXUySjhWZ3dnSlJlRDNBdDBn?oc=5",
+      "pubDate": "31 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU3FGZ2xtdWxTYjJIU29CdS02MFZTYW55Q2xwZFAwX1VuOGhORXJqUGw5bE9PQVZuZ2lQWmk0NmJJMHFYY3h5MGlfckZDYnFXbkl4eVZfRFVuM29KREVMaFRKWlh5cDFneVhoU1lBZGQ1ZlR0SVpPVHFIS0lucW1UMjFTaFF4cHBOaGY4OFBwUFI2WmVuQS1oY3RvQk9SVHhoeVJTQXNEWHNFclZVRnpCZUFmeEFYWmFOWGVqSkFqcW9UTElzaElB0gHPAUFVX3lxTE9ITVl0QnIwRzA3NEhjLUhOUnJhMUY5T3R5UTZVS1VRR0I5a1NHTTBjc3RaaTNBeVk2a3QxMW5QMDRGUFFEOXJnaTBHaXljYXlLQTFaV2V6TjdOT2JJMDAtNFJrVXJEUk9vSE90UlZTWF9GRExZYmlrcGt6bDNlSGJiYnVhUW1hazFaMjFod0hRZlE3NnNHaTlLRHM4YVV2MW54OXowTzVzT0N1WHhWQzByX3VLZHdNRzNKTi1nWldmQW5iRmtTcFdnQ2NOT0NEWQ?oc=5",
       "examTag": "GS Prelims & Mains",
       "summary": ""
     },
@@ -78,10 +110,10 @@
       "categoryId": "national",
       "category": "National",
       "categoryBn": "জাতীয়",
-      "headline": "IAF mobilises helicopters across avalanche-hit Kashmir and Ladakh as Gurez toll mounts - videos",
-      "source": "The Times of India",
+      "headline": "Mumbai-Ahmedabad bullet train project first stretch to be opened for public in 2027 second half",
+      "source": "The Hindu",
       "pubDate": "01 Jan 2027",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVlh0Tkx6ME9IaTM2b3dxbS1fUXczWkRDQXZtSGxiaTF4S3paVjZwS3BKMnJ0WFkwekpDMElhY1VnMFNNYmlnb1VqV09BS0xCcmtENFQ5OExqNUY1cm84V0gta2gwQ2doWEJ5M2UyRnpMdFJlQlpuMVhITzVEaGRpMkszWUpCSHVaODB1VWFaSk9hM3VfbUV4ZDVFUThsZk5xbXMzQmdRSFg5T3RnaTNqcjZuWndHSXhOamY1b2lpVE5QQTBMUFRmdHJOR3Z3NUZxM3QyQThHazY1WWJyd1dmejFkQk0wNjRwTnN1Yk5NN0hDZ0k?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPY2tHck1hN3d1N0NSWjktel9ULWtvOXRVTDdpSjlFNDJKWGpBcExIYjI2X2FITXhPcmEwZ0RnMGQ2NmRreDJKeTgycTdfLXpaLWhLT2xPcHVJV0x0UGp0QVZDdVgwZ25NTncyaEE2SGFNQzJMR18xWjI4aHJPbEpNSW5vY1Z4UDhXeUVhMnNsWmZ6VnlxNzliMmpoSWlZMmpfazZOenU0akJ5TTRzOEdTbS1RZXl6Z0U5Xy0wLTBJZWtUZzhySHRudzQyZ1g0VFRhaWg0OWg3THktX25lbVJybEd6Wmp6am1hWlHSAfABQVVfeXFMTTRzeV8xSVlUem9aNkhjODFoTDNKQXZDWGxVcGlaZzdrVU90YXdDMDNRbGp6MHJEOUdoa01Ceno5M1FXSVhleHVrd0FDTHd3S0lOOHBtZnJMcXBwaUoxaEx6MTZXMXZSVWJDeUR5OFNPT1JjTUlMLXZEdS05eGRtVThYLTA4NWlHSGNra2pHVl81Y3dQaWJVUmlzZlJ6Rk5JVndWQS05eVEwUXoxQ25veEhkNHpQVjQ1MktVMGlTeTJhMkNzVzB6dndaYnVmcmxJVzZoS0s2Tkl3b2pPUFhHZnJwWHdtSE9LV05XZWVDVnFF?oc=5",
       "examTag": "GS Prelims & Mains",
       "summary": ""
     },
@@ -90,10 +122,10 @@
       "categoryId": "national",
       "category": "National",
       "categoryBn": "জাতীয়",
-      "headline": "J&K, Himachal Pradesh likely to receive heavy snowfall on January 3, temperature to rise in NCT Delhi: IMD | India News",
-      "source": "Hindustan Times",
+      "headline": "SP, Congress need each other despite seat-sharing differences: Experts",
+      "source": "The New Indian Express",
       "pubDate": "01 Jan 2027",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYW1tN0RsdTkwUTFUQ2NHdi1uaVdEOUE3SEJOanU1VUd1YUJwSl9pUkY5T3R0ZWp0bVdmQnd0ci1vR1hhNXFHMzdsT3V1N3oxXzJOTi1ELVNxWGk4SEszcURNRjBndC00MEpTU1R2MVFEOGZQa3JrZnpEd3ZDUzZ4N2tUOW9uVWt5VkdzRnFjbTU0aVVVZ1dmZ0ZmTHh1b3pwWm9YamxYMGpNOXdwMF9reVlucms0SEEyOFdXME5WaC1jTmw4QVhCQXpzQUVwa3RvOXg3b2ZLbzlIdVVFVXRyZzByR1V1Y1FTc2oxVkh5MFF5MFRNalh1RzJ3MU5vSHRUdm9zSG1WV182MUln0gGSAkFVX3lxTFBVLUlwcjgtdnZLeUVsZTNkQXJuM1BuR25KNVkxLWdWWmFXblZBREgwOFdwTFViYWxXY3pDdUFjazlqck1lZmZ1eFRsLUVuZlIxU00tc0YzRXR1WVBSOVhrdFA5ZEI2cFhmX3FlMUtEZFUtbDc2VTFxOXFCWkxDRVZBV3QwbjgxbGw3QXdzZks5d3RoRVAwUUFFbjR0M2lFaHRLY2FfeXp5U3AyZTVPRHhCeF9mV0RZY1VpUUgwMVU2MTJ0ak1JbE1xWUVRU1MtNXRZLU44R1RKNEwwQjFWUkE2MTE2SXpkNnN6OTMxNUtKMFk4NUVnYWduMHhyaGx4WXk2Umo5UWJOZkZQa19obF81MlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb1dYSDVmWGJGVjAyLU5IX2d4WE9HOWduSk5QRzMwVUhPc24tLW45SjJTNDRrYjZTWFd2UzBWYlZNdEVlUFgyOExLa01sMWNlSDlJTVFzYklBVnp4NFFlc1plVExwZ2daLUFscWhXdi1wblpJN1JiY2tlTmJzNzgtR09wQXdlbDVSdktBWjdhWGd1aDA4djRKTndtN1RCSktEZHctaEJwajY1Y0lBLW9kUk9rZHUwTy1EdFg4TVJYNHZOVW1OS1YwQmtxbnBQUlXSAdwBQVVfeXFMUG9lcmRjRXJQS2VRYmc4cjd2Q19MM0hreEE0RmRYVkh5WmJza0RFYXlpUi1QR0R4Tm1tX2VFTEpQNGFDR2F0SHdQRnBOd0Z0WXoxa0xma2dQVTRaLTFTOXhodzNUVVhKUW1SM0tWVUFqcGU4czVtcEhPT3JMNkNrOFZiRm9iX2dRR2x4MWd0c1lfUWlqbm5ZYTBkZnBjaVhrSGUxYWZFX0NENXY4LV9vcnBFOGMxZWctbXdMMHozREJRQ0laNlRnZ1ZKSFVsLUdrdGhITHY0RWRqMWtNZg?oc=5",
       "examTag": "GS Prelims & Mains",
       "summary": ""
     },
@@ -114,18 +146,6 @@
       "categoryId": "international",
       "category": "International",
       "categoryBn": "আন্তর্জাতিক",
-      "headline": "Indian-origin nurse stabbed to death at Canadian hospital, patient charged with murder",
-      "source": "The Tribune",
-      "pubDate": "01 Jan 2027",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDhkM2FMbUxWVnNQMGtETExEMnpHUE5GZGJKX3hkY2ZvUUhBRTM0WE5URUFSMkMyWDh2dzg0UnZYUGttUkxPTXdZQW93eWRlUDFKZFFXaG53YkRUM1ZqcFRub2pqSEdTbGpVbXlrRlA2aDlZQWFvMEVSVF9IUC1rckFiMWFfeFN6RjlPUmJnbUc3TGZwUjhpRWtBMG54VUJWSlJMS2dqTlFDdnlocVdjQzN5YzVtNGlmYjh4M1FGSUF2UGMyU1HSAcoBQVVfeXFMT3RIVzdMZURkZXZnZDduaEtRcmRxMEl2WFU1LTVBdXpsUEd0OEtueHA1ZzJJZmdRMkdlLVpoQmt6bkdvenQ4dDY4YVVENWRGS1VtT0oxLVluSUl3cGg2akcyOUltM1BERmtuQ1ZBazNRck42bzZJbWU5VGU1WDAzRVRqbUNmR1dETl9DSDZKakljQko1SW9RUVlsWXhiZU82WjFRWWE5YWRuS3RhUDhjbWl0VC1xQlA0U1FFWG83LTBIRjdUaERfV3dYdw?oc=5",
-      "examTag": "International Affairs",
-      "summary": ""
-    },
-    {
-      "id": "international-3",
-      "categoryId": "international",
-      "category": "International",
-      "categoryBn": "আন্তর্জাতিক",
       "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
       "source": "Reuters",
       "pubDate": "02 Jan 2027",
@@ -134,7 +154,7 @@
       "summary": ""
     },
     {
-      "id": "international-4",
+      "id": "international-3",
       "categoryId": "international",
       "category": "International",
       "categoryBn": "আন্তর্জাতিক",
@@ -146,14 +166,26 @@
       "summary": ""
     },
     {
+      "id": "international-4",
+      "categoryId": "international",
+      "category": "International",
+      "categoryBn": "আন্তর্জাতিক",
+      "headline": "US attacks Cuba: Trump says precision strike destroyed military facility, shipyard",
+      "source": "The Times of India",
+      "pubDate": "28 Dec 2026",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUnFEOUZpMXZxVkZyNFFKWk4ya1Z3YnBaamh6dDI2cVYwSndvMjYwQWE3N3N4TXk4eEZhNzJ5dHUwcm5QdFFqcmhRMlBnREEtM2piX2lFWkdEc3JTYkk1QTRvUXdzWjhuZlNkU1lzTjR3Y1c1R0dSVzhXNDljbTlyN3NIdXJYb0N5R2R3bGtONzMwZExLd1F2N3VVR3lDRThGNGQyUkxEY3B1emczUm9PeGc1eGFOV0lGaW5MOUFwR1BfTjFKS3FidDdOVU1Fc2xGcWMwQWc0dG16eG4yTEQwTzFKaUlBUWwwZEJnTW02dy1iNjY4WHFsQUt3c2p1SlhHcXc?oc=5",
+      "examTag": "International Affairs",
+      "summary": ""
+    },
+    {
       "id": "international-5",
       "categoryId": "international",
       "category": "International",
       "categoryBn": "আন্তর্জাতিক",
-      "headline": "Donald Trump says Iran strikes not imminent as Tehran seeks regional talks",
-      "source": "Arab News",
+      "headline": "Trump hikes tariffs on Canadian cars to 35%, Mark Carney calls move unjustified",
+      "source": "India Today",
       "pubDate": "01 Jan 2027",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQblZjZVBNWUl1SGNTWFdmQ2J6ZHI3VDhMRURmWEtkanJCTkNQeG40QmZobDUzcG40eUkwN1I2dVJYZmJkUTEzUEZwMjVFXzdmbDc3cEEwU1RFQ1Ayc2E4VExCQ0lLZ0JiRkhONnc1bkZzOVdoVEZ2c3o3VU5iekRNRG1HTE4tMV91U042N2NaOFlKaTB2blhuOXJVN1JjR3lueHd0Q0lDMmpRdFI3UFRlWG00RlFIZ1ZzTnVR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMXZyc3VCMWJ1NjZCRG1ZdmtjYURWQ0VjWERFaXRIVHN5TDFwOW9UTXdsZmlucF9UVTJoYkU0U2NPLWNJMjYwc1Fxb25IOUR0Sm85MXhnUC1aWHE4aGUxSWI3SHRBR2hxOE9JMF9HUFVTcy1iMUQ1cnM2RmJ1WXhsaUE4X0RjcWpTa2R1bXhXWlU4M2JRT2ZOVDVLcVNVMHdoZHg2ejRyb05XR3pVclMxVkxlME93cmVtX2V4bzd3TzAxV2prUmZB0gHMAUFVX3lxTE1UeWl6Y1ktdmJUNkFrNFJ3ZjBqdGJ6QUY5cTZ3T0hySnh1ZmlXc2JOSDdkSUo4b196a3ljejZYUVZVQkxfOUVxaUFnWlo3R0N4dk9NSTA2YVg0T0c1MGxndmlWNGxsUkphLTFTR1Z3SWNoMnZYWFl0S2FvLXNyZ1FFbU5yeTl1dXoxMDEyenhiRW41MFhLNWRnNnlXeENxcDI1U1FUcnF6UkNWY1N2MGxvMjc5ZVM3NU1WcEQwbEhTMDVFZGw2VHgtTDl6ZQ?oc=5",
       "examTag": "International Affairs",
       "summary": ""
     },
@@ -174,18 +206,6 @@
       "categoryId": "sports",
       "category": "Sports",
       "categoryBn": "খেলাধুলা",
-      "headline": "'Telling it affects his life': Mohammed Shami keeps Sooryavanshi's batting flaws secret, says career shou",
-      "source": "The Times of India",
-      "pubDate": "01 Jan 2027",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOWjUxTGN0VGxxaXRQanFGWGlPUHdieFFoZmdGb2JxODhuc3BBamVqWU5hazZhb0dUZFM5N0xESnAzLWpNS0RrT010VlpVSENGOWtpTV83X3lzWmpmQ2RDOVFZVHhCbGJWTE1qMnRTWTdCaHlvLUJUWGlIQlBLeURGZXRxZmJQUW5mT3g5R25Uakt3SlZnWnI4Rkk5WlpZQmo5MmhLSXVHWU1aZ3ZRSk55MjFwd29HWWx4cFFfc015NE9MVFpRZm1hY0wtYnNsbFR6VzNCNmZ2STJSMjZPZldQczAzVFJJWEVkTzQ3LVZ6ZnhiMU5ycVZNb3M1d05QZnhLUlNQVmdEbThQNUxHTWZYb2VROHktU0dDdndZTnk1WkU?oc=5",
-      "examTag": "Sports GK",
-      "summary": ""
-    },
-    {
-      "id": "sports-3",
-      "categoryId": "sports",
-      "category": "Sports",
-      "categoryBn": "খেলাধুলা",
       "headline": "Sports Ministry calls IPL franchises for meeting in New Delhi on January 13",
       "source": "Cricbuzz",
       "pubDate": "02 Jan 2027",
@@ -194,7 +214,7 @@
       "summary": ""
     },
     {
-      "id": "sports-4",
+      "id": "sports-3",
       "categoryId": "sports",
       "category": "Sports",
       "categoryBn": "খেলাধুলা",
@@ -202,6 +222,18 @@
       "source": "Cricbuzz",
       "pubDate": "01 Jan 2027",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR3pyWVhsLW5haWlpTXF0ZmktNy14NTJTVTB2bW40N0JGTE1hUTZpem1ydnlkZVN1dDZWUWRiMkVrVHNOSzBMN0hUOVI0Q2NvOTVRWVVIeFlwWDNYUU1Nb01VZ0lCQlVweTFDVWtJY1ljd2JmMFpwd245MkpLbkdqeEFVRm03eW1vZ0NxdkxZMzdueEI5OG8tbm5RRUEwSEtXZk1YZTBIZw?oc=5",
+      "examTag": "Sports GK",
+      "summary": ""
+    },
+    {
+      "id": "sports-4",
+      "categoryId": "sports",
+      "category": "Sports",
+      "categoryBn": "খেলাধুলা",
+      "headline": "'Telling it affects his life': Mohammed Shami keeps Sooryavanshi's batting flaws secret, says career shou",
+      "source": "The Times of India",
+      "pubDate": "01 Jan 2027",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOWjUxTGN0VGxxaXRQanFGWGlPUHdieFFoZmdGb2JxODhuc3BBamVqWU5hazZhb0dUZFM5N0xESnAzLWpNS0RrT010VlpVSENGOWtpTV83X3lzWmpmQ2RDOVFZVHhCbGJWTE1qMnRTWTdCaHlvLUJUWGlIQlBLeURGZXRxZmJQUW5mT3g5R25Uakt3SlZnWnI4Rkk5WlpZQmo5MmhLSXVHWU1aZ3ZRSk55MjFwd29HWWx4cFFfc015NE9MVFpRZm1hY0wtYnNsbFR6VzNCNmZ2STJSMjZPZldQczAzVFJJWEVkTzQ3LVZ6ZnhiMU5ycVZNb3M1d05QZnhLUlNQVmdEbThQNUxHTWZYb2VROHktU0dDdndZTnk1WkU?oc=5",
       "examTag": "Sports GK",
       "summary": ""
     },
@@ -222,11 +254,11 @@
       "categoryId": "awards_events",
       "category": "Awards, Obituary & Events",
       "categoryBn": "পুরস্কার, প্রয়াণ ও দিন",
-      "headline": "ISRO plans 14 launches in 2027 with focus on national missions | Akashvani News",
-      "source": "News On AIR",
-      "pubDate": "01 Jan 2027",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSWFRRUxIamZrbVIyYUNrbHV3XzZqdnVxQmZRZEttcEh6REx5bTRteUxiTjY5SzgyNDdTbmNZZTdOTm9DZXhvVm5vd0RzNG55bEFXc2U2OTdCSmNFcWppT3pHSWhTTjhaZmhaTVVGNHZTYUcwRk95YWNNaGt0dXJORUFCX3RHR1ktQnZaOEl4bFhudw?oc=5",
-      "examTag": "Science & ISRO",
+      "headline": "International Space Cooperation in 2025 and 2026: Partnerships that advance missions; Cooperation that builds capability; & Engagements that shape global space governance",
+      "source": "ISRO",
+      "pubDate": "02 Jan 2027",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kUlpOWl9wTjJPdGhsVl9GWS16ZmNvTmVJU1hWWllfcXU1cVFQbUxMa2VnN0VtREVfV0JLbC1zRVpFYjJ3Nk10aWlMVGhjVHg4WDZPVXhwRmhpNVE1dzA5S3Y5SnVoZE9jQUpRSjRGZ2s2Z3Vpd012Y0lFQWlMZw?oc=5",
+      "examTag": "Appointments / Awards / Obituary",
       "summary": ""
     },
     {
@@ -246,6 +278,18 @@
       "categoryId": "awards_events",
       "category": "Awards, Obituary & Events",
       "categoryBn": "পুরস্কার, প্রয়াণ ও দিন",
+      "headline": "ISRO plans 14 launches in 2027 with focus on national missions | Akashvani News",
+      "source": "News On AIR",
+      "pubDate": "01 Jan 2027",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSWFRRUxIamZrbVIyYUNrbHV3XzZqdnVxQmZRZEttcEh6REx5bTRteUxiTjY5SzgyNDdTbmNZZTdOTm9DZXhvVm5vd0RzNG55bEFXc2U2OTdCSmNFcWppT3pHSWhTTjhaZmhaTVVGNHZTYUcwRk95YWNNaGt0dXJORUFCX3RHR1ktQnZaOEl4bFhudw?oc=5",
+      "examTag": "Science & ISRO",
+      "summary": ""
+    },
+    {
+      "id": "awards_events-4",
+      "categoryId": "awards_events",
+      "category": "Awards, Obituary & Events",
+      "categoryBn": "পুরস্কার, প্রয়াণ ও দিন",
       "headline": "India proposes local manufacturing norms for battery storage equipment, allows cell imports",
       "source": "ET Auto",
       "pubDate": "01 Jan 2027",
@@ -254,7 +298,7 @@
       "summary": ""
     },
     {
-      "id": "awards_events-4",
+      "id": "awards_events-5",
       "categoryId": "awards_events",
       "category": "Awards, Obituary & Events",
       "categoryBn": "পুরস্কার, প্রয়াণ ও দিন",
@@ -262,18 +306,6 @@
       "source": "AFP.com",
       "pubDate": "01 Jan 2027",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sNGNCdnNIbHRQRU9DcGowVExZYllfVXhsYUVfNllxLWNvcnJmT3llNWluVnREN3NYenp1YmQ1RVRlX25tNFo1ZFVRSQ?oc=5",
-      "examTag": "Events & Schemes",
-      "summary": ""
-    },
-    {
-      "id": "awards_events-5",
-      "categoryId": "awards_events",
-      "category": "Awards, Obituary & Events",
-      "categoryBn": "পুরস্কার, প্রয়াণ ও দিন",
-      "headline": "From Knesset Ovations to Empty Chairs: Why India’s Foreign Policy Faces Strategic Irrelevance in 2026",
-      "source": "Frontline Magazine",
-      "pubDate": "01 Jan 2027",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGNsNFA0UjhFOU9hRkxSMVZ3eEcwWVgwSkhsZ0JDSFBwLWZsWmVoTXl3M1R4cXp3VGFLMVczN2x1TmJVeGV5aWs5OUFIN1ZIWDM0ZWdyTXIyMTYwMTdqZGkwVno2OUVxY2lkeDRtMmtJTWczY2poWFg0SUNtcG4wSVppMzFla1l4X1ozWXYwam51bEtiWGRHaVBzd3laM1h1SWRkQmFQM3dhM19ZRHRQX1I1cFA3c2JmM1NJ0gHCAUFVX3lxTE55M01RMGVDLW51SF9nNEtVbjJDb3JJLVotaFc4UG0tQThTQzJEbElvSkQxdjdseFNqMFI1Z1dDaVdNSTNHMFlOajl2QlFHeE9JZjJuenB3bXNxcW5oRVJfRlN0X3U1OFV5OF9yOThzenBfZGVxR2gzbGQzSHMwdXVBWTJQVmd3TzBreHI2Ul9YbnFOM0l3QU5kZjFlTVEzYzcyUk5zSE12dzN0SUZnak1EQlp4Sm5JNTlmSi1VR0ZXZEJB?oc=5",
       "examTag": "Events & Schemes",
       "summary": ""
     },

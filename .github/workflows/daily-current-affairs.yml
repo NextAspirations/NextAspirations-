@@ -1,4 +1,4 @@
-name: Daily Current Affairs Auto-Update
+name: Daily 6 AM Current Affairs & Today in History Auto-Update
 
 on:
   schedule:
@@ -30,16 +30,16 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Fetch latest 25 Daily Current Affairs items
+      - name: Fetch latest 25 Daily Current Affairs & 4 Today in History items
         run: python3 scripts/fetch_daily_ca.py
 
-      - name: Commit & push updated Current Affairs JSON
+      - name: Commit & push updated Current Affairs & Today in History JSON
         run: |
           if [ -n "$(git status --porcelain data/current-affairs.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/current-affairs.json
-            git commit -m "chore(ca): auto-update daily current affairs ($(TZ=Asia/Kolkata date +'%Y-%m-%d'))"
+            git commit -m "chore(daily): auto-update current affairs & today in history ($(TZ=Asia/Kolkata date +'%Y-%m-%d'))"
             git push
           else
             echo "No changes in data/current-affairs.json"

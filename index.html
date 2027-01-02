@@ -1666,6 +1666,35 @@
       font-size: 17px;
       font-weight: 800;
       color: #fde68a;
+      margin: 0;
+    }
+
+    .history-head-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .history-date-pill {
+      font-family: var(--na-mono);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: var(--na-navy);
+      background: #fde68a;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .history-subnote {
+      font-size: 11.5px;
+      color: rgba(226, 232, 240, 0.78);
+      margin-top: -8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
     }
 
     .history-item {
@@ -1678,6 +1707,14 @@
       border-bottom: 0;
     }
 
+    .history-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
     .history-year {
       font-family: var(--na-mono);
       font-size: 12px;
@@ -1685,17 +1722,39 @@
       color: #fde68a;
     }
 
+    .history-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(253, 230, 138, 0.3);
+      padding: 1px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
     .history-item strong {
       display: block;
       font-size: 14px;
-      margin-top: 2px;
+      margin-top: 3px;
       color: #ffffff;
+    }
+
+    .history-link {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .history-link:hover {
+      color: #fde68a;
+      text-decoration: underline;
     }
 
     .history-item p {
       font-size: 12.5px;
       color: rgba(226, 232, 240, 0.85);
       margin-top: 3px;
+      line-height: 1.48;
     }
 
     .auto-info-box {
@@ -4189,7 +4248,7 @@
               <aside class="side-panel" id="allHistoryPanel"></aside>
               <div class="auto-info-box">
                 <strong>⚙️ How Auto-Update Works on Your Live Site</strong>
-                A free GitHub Actions cron job (<code>scripts/fetch_daily_ca.py</code>) runs daily at <strong>6:00 AM IST</strong>, fetches fresh RSS headlines across all 5 categories (5 each = 25), and updates <code>data/current-affairs.json</code> automatically — zero paid API tokens required!
+                A free GitHub Actions cron job (<code>scripts/fetch_daily_ca.py</code>) runs daily at <strong>6:00 AM IST</strong>, fetches fresh RSS headlines across all 5 categories (5 each = 25) plus 4 exam-focused <strong>Today in History</strong> milestones, and updates <code>data/current-affairs.json</code> automatically — zero paid API tokens required!
               </div>
             </div>
           </div>
@@ -4876,10 +4935,13 @@
           ]
         }
       ],
+      historyDateKey: "01-02",
+      historyDisplayDate: "02 January",
       historyEvents: [
-        { year: "30 Dec 1943", title: "Netaji Hoists Tricolour at Port Blair", desc: "Subhas Chandra Bose raised the Indian national flag at the Gymkhana Ground, Port Blair (Andaman Islands), declaring independence from British rule." },
-        { year: "30 Dec 1906", title: "All-India Muslim League Founded at Dhaka", desc: "Founded under the leadership of Nawab Salimullah and Aga Khan III — a frequently asked Modern History milestone for WBCS." },
-        { year: "30 Dec 1971", title: "Remembering Dr. Vikram Sarabhai", desc: "Death anniversary of Dr. Vikram Sarabhai, Father of the Indian Space Programme and visionary behind ISRO." }
+        { year: "02 Jan 1954", title: "Bharat Ratna", desc: "India establishes its highest civilian awards, the Bharat Ratna and the Padma Vibhushan.", tag: "India GK", url: "https://en.wikipedia.org/wiki/Bharat_Ratna" },
+        { year: "02 Jan 1878", title: "Birth of Mannathu Padmanabha Pillai", desc: "Mannathu Padmanabha Pillai, Indian activist, founded the Nair Service Society (died 1970).", tag: "India GK", url: "https://en.wikipedia.org/wiki/Mannathu_Padmanabha_Pillai" },
+        { year: "02 Jan 1860", title: "Vulcan (hypothetical planet)", desc: "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris.", tag: "Science & Space", url: "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)" },
+        { year: "02 Jan 1959", title: "Luna 1", desc: "Luna 1, the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome in the Soviet Union.", tag: "Science & Space", url: "https://en.wikipedia.org/wiki/Luna_1" }
       ],
       galleryCategories: [
         { id: "all", label: "All Moments", labelBn: "সব মুহূর্ত" },
@@ -5507,6 +5569,7 @@
       renderCaCategoryTabs();
       renderAllCa();
       renderHomeCaPreview();
+      renderHistoryPanels();
       if (typeof renderGalleryLanguage === "function") renderGalleryLanguage();
       if (typeof window.__naSyncHeader === "function") {
         requestAnimationFrame(window.__naSyncHeader);
@@ -5759,15 +5822,36 @@
     }
 
     function renderHistoryPanels() {
+      const items = (Array.isArray(caData.historyEvents) && caData.historyEvents.length)
+        ? caData.historyEvents
+        : NA_CONFIG.historyEvents;
+      const dateLabel = caData.historyDisplayDate || NA_CONFIG.historyDisplayDate || "";
+      const heading = currentLang === "bn" ? "🏛 ইতিহাসে আজকের দিন" : "🏛 Today in History";
+      const subnote = currentLang === "bn"
+        ? "রোজ সকাল ৬:০০টায় অটো-আপডেট • Exam GK"
+        : "Auto-updated daily at 6:00 AM IST • Static & Exam GK";
       const html = `
-        <h3>🏛 Today in History</h3>
-        ${NA_CONFIG.historyEvents.map((h) => `
-          <div class="history-item">
-            <span class="history-year">${esc(h.year)}</span>
-            <strong>${esc(h.title)}</strong>
-            <p>${esc(h.desc)}</p>
-          </div>
-        `).join("")}
+        <div class="history-head-row">
+          <h3>${heading}</h3>
+          ${dateLabel ? `<span class="history-date-pill">${esc(dateLabel)}</span>` : ""}
+        </div>
+        <p class="history-subnote">${subnote}</p>
+        ${items.map((h) => {
+          const safeUrl = (typeof h.url === "string" && /^https?:\/\//i.test(h.url)) ? h.url : "";
+          const titleHtml = safeUrl
+            ? `<strong><a class="history-link" href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">${esc(h.title)} ↗</a></strong>`
+            : `<strong>${esc(h.title)}</strong>`;
+          return `
+            <div class="history-item">
+              <div class="history-meta-row">
+                <span class="history-year">${esc(h.year)}</span>
+                ${h.tag ? `<span class="history-tag">${esc(h.tag)}</span>` : ""}
+              </div>
+              ${titleHtml}
+              <p>${esc(h.desc)}</p>
+            </div>
+          `;
+        }).join("")}
       `;
       document.getElementById("homeHistoryPanel").innerHTML = html;
       document.getElementById("allHistoryPanel").innerHTML = html;
@@ -5781,6 +5865,14 @@
         group.forEach((it, i) => lines.push(`${i + 1}. ${it.headline} (${it.source})`));
         lines.push("");
       });
+      const historyItems = (Array.isArray(caData.historyEvents) && caData.historyEvents.length)
+        ? caData.historyEvents
+        : NA_CONFIG.historyEvents;
+      if (historyItems.length) {
+        lines.push(`*🏛 Today in History (${caData.historyDisplayDate || NA_CONFIG.historyDisplayDate || "Today"})*`);
+        historyItems.forEach((h, i) => lines.push(`${i + 1}. ${h.year} — ${h.title}: ${h.desc}`));
+        lines.push("");
+      }
       lines.push("Next Aspirations, Ashoknagar • WhatsApp: +91 97336 34497");
       return lines.join("\n");
     }
@@ -6069,10 +6161,19 @@
     }
 
     function applyCaUpdate(nextData) {
-      caData = nextData;
+      const merged = Object.assign({}, nextData);
+      if (!Array.isArray(merged.historyEvents) || !merged.historyEvents.length) {
+        if (Array.isArray(caData.historyEvents) && caData.historyEvents.length) {
+          merged.historyEvents = caData.historyEvents;
+          merged.historyDateKey = caData.historyDateKey;
+          merged.historyDisplayDate = caData.historyDisplayDate;
+        }
+      }
+      caData = merged;
       renderCaCategoryTabs();
       renderAllCa();
       renderHomeCaPreview();
+      renderHistoryPanels();
     }
 
     async function fetchLiveCaFromRss(istDayKey, istNow) {
@@ -6147,15 +6248,210 @@
         displayTime: `${nowDisplay.toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", hour12: true, timeZone: "Asia/Kolkata" })} IST`,
         totalCount: items.length,
         liveFeeds: categories.length,
+        historyDateKey: caData.historyDateKey || "",
+        historyDisplayDate: caData.historyDisplayDate || "",
+        historyEvents: Array.isArray(caData.historyEvents) ? caData.historyEvents : [],
         categories,
         items
       };
     }
 
+    let activeSixAmEditionKey = "";
+
+    function getSixAmIstEdition() {
+      // Shift UTC by +5.5h - 6h = -0.5h so the edition rolls over exactly at 06:00:00 AM IST
+      const shifted = new Date(Date.now() - 0.5 * 3600 * 1000);
+      const editionDayKey = shifted.toISOString().slice(0, 10);
+      const mm = editionDayKey.slice(5, 7);
+      const dd = editionDayKey.slice(8, 10);
+      const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+      const monthShort = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+      const mIdx = Math.max(0, Math.min(11, Number(mm) - 1));
+      return {
+        editionDayKey,
+        mm,
+        dd,
+        dateKey: `${mm}-${dd}`,
+        monthShort: monthShort[mIdx],
+        displayDayMonth: `${dd} ${monthNames[mIdx]}`
+      };
+    }
+
+    function curateHistoryFromWiki(data, edition) {
+      const indiaPosRe = /\b(india|indian|bharat|bengal|calcutta|kolkata|delhi|new delhi|mumbai|bombay|madras|chennai|punjab|assam|odisha|orissa|bihar|kerala|maharashtra|gujarat|rajasthan|hyderabad|mysore|kashmir|isro|drdo|rbi|sebi|lok sabha|rajya sabha|constituent assembly|constitution of india|mahatma gandhi|subhas chandra bose|netaji|rabindranath tagore|swami vivekananda|ambedkar|jawaharlal nehru|nehru|sardar patel|bhagat singh|vidyasagar|ram mohan roy|aurobindo|tilak|lajpat rai|sarojini naidu|apj abdul kalam|cv raman|homi bhabha|vikram sarabhai|satyendra nath bose|mughal|maurya|ashoka|gupta|chola|maratha|sikh|british raj|east india company|satyagraha|dandi|quit india|non-cooperation|swadeshi|jallianwala|chandrayaan|mangalyaan|pokhran|padma vibhushan|padma bhushan|padma shri|bharat ratna|param vir chakra)\b/i;
+      const indiaFalseRe = /\b(american indian|northwest indian|west indies|west indian|indiana|indianapolis|red indian|plains indians)\b/gi;
+      const unsuitableRe = /\b(serial killer|rapist|porn|pornographic|stripper|playboy|mass shooting|school shooting|child murder|bomb blast|fatally wounds|murdered)\b/i;
+      const gkRe = /\b(spacecraft|satellite|moon|mars|comet|nasa|esa|nobel|treaty|united nations|unesco|who|wto|constitution|republic|independence|revolution|invention|invented|discovered|discovery|first|vaccine|penicillin|telescope|olympic|world war|antarctica|canal|railway|university|academy|established|establishes|founded)\b/i;
+      const scienceRe = /\b(spacecraft|satellite|moon|mars|comet|nasa|esa|nobel|vaccine|penicillin|invented|invention|discovered|discovery|telescope|rocket|orbit|physics|chemistry)\b/i;
+      const bengalCoreRe = /\b(bengal|kolkata|calcutta|netaji|subhas chandra bose|tagore|vivekananda|vidyasagar|ram mohan roy|bharat ratna|padma vibhushan|constitution|constituent assembly|isro|gandhi|ambedkar|quit india|satyagraha|chandrayaan|mangalyaan)\b/i;
+      const excludedPersonRe = /\b(actor|actress|model|youtuber|rapper|footballer|cricketer|television|singer|songwriter|producer|comedian)\b/i;
+      const notableRoleRe = /\b(founded|founder|reformer|philosopher|monk|scientist|physicist|mathematician|freedom|activist|prime minister|president|chief minister|governor|nobel|bharat ratna|padma|constitution|poet|independence|statesman|leader)\b/i;
+      const picturedRe = /\s*\((?:[^)]*\b(?:pictured|shown|depicted)\b[^)]*)\)/gi;
+      const genericTitles = new Set(["india", "united states", "united kingdom", "france", "germany", "russia", "soviet union", "china", "japan", "england", "london", "new york city", "paris", "world war ii", "world war i"]);
+
+      const cleanBlurb = (txt) => {
+        let s = String(txt || "").replace(picturedRe, "").replace(/\s+/g, " ").trim();
+        if (s && !/[.!?]$/.test(s)) s += ".";
+        return s;
+      };
+      const overlap = (a, b) => {
+        const wa = new Set((a.toLowerCase().match(/[a-z0-9]{4,}/g) || []));
+        let hits = 0;
+        for (const w of (b.toLowerCase().match(/[a-z0-9]{4,}/g) || [])) {
+          if (wa.has(w)) hits++;
+        }
+        return hits;
+      };
+      const pickTitle = (item, bucket) => {
+        const pages = Array.isArray(item.pages) ? item.pages : [];
+        if ((bucket === "births" || bucket === "deaths") && pages.length) {
+          const p0 = pages[0];
+          const t = String(p0.normalizedtitle || p0.title || "").replace(/_/g, " ").trim();
+          const u = (p0.content_urls && p0.content_urls.desktop && p0.content_urls.desktop.page) || "";
+          if (t) return { title: `${bucket === "births" ? "Birth of " : "Remembering "}${t}`, url: u };
+        }
+        for (const p of pages) {
+          const t = String(p.normalizedtitle || p.title || "").replace(/_/g, " ").trim();
+          const low = t.toLowerCase();
+          if (!t || genericTitles.has(low) || low.startsWith("list of ") || t.length < 3 || /^\d{1,4}$/.test(t)) continue;
+          const u = (p.content_urls && p.content_urls.desktop && p.content_urls.desktop.page) || "";
+          return { title: t, url: u };
+        }
+        if (pages.length) {
+          const p0 = pages[0];
+          const t = String(p0.normalizedtitle || p0.title || "").replace(/_/g, " ").trim();
+          const u = (p0.content_urls && p0.content_urls.desktop && p0.content_urls.desktop.page) || "";
+          if (t) return { title: t, url: u };
+        }
+        return { title: cleanBlurb(item.text).slice(0, 56).replace(/[.,;:]+$/, ""), url: "" };
+      };
+
+      const eventsPool = [];
+      const peoplePool = [];
+      const seen = new Set();
+      const buckets = [
+        ["selected", 38, false],
+        ["events", 30, false],
+        ["holidays", 26, false],
+        ["births", 18, true],
+        ["deaths", 14, true]
+      ];
+      for (const [bucket, baseW, isPerson] of buckets) {
+        for (const it of (Array.isArray(data[bucket]) ? data[bucket] : [])) {
+          const year = bucket === "holidays" ? Number(edition.editionDayKey.slice(0, 4)) : it.year;
+          const desc = cleanBlurb(it.text);
+          if (!desc || unsuitableRe.test(desc)) continue;
+          if (!isPerson && bucket !== "holidays" && (typeof year !== "number" || year < 100)) continue;
+          if (isPerson && (typeof year !== "number" || year < 1000)) continue;
+          const india = indiaPosRe.test(desc.replace(indiaFalseRe, " "));
+          if (isPerson) {
+            if (!india) continue;
+            if (excludedPersonRe.test(desc) && !bengalCoreRe.test(desc)) continue;
+            if (!(year < 1940 || notableRoleRe.test(desc))) continue;
+          }
+          let score = baseW;
+          if (india) {
+            score += 60;
+            if (bengalCoreRe.test(desc)) score += 28;
+          }
+          if (gkRe.test(desc)) score += 18;
+          if (isPerson) {
+            if (notableRoleRe.test(desc)) score += 20;
+            if (year < 1940) score += 24;
+            else if (year >= 1965) score -= 22;
+          }
+          const { title, url } = pickTitle(it, bucket);
+          const key = `${year}:${title.toLowerCase().slice(0, 24)}`;
+          if (seen.has(key)) continue;
+          seen.add(key);
+          const tag = india ? "India GK" : (scienceRe.test(desc) ? "Science & Space" : "World History");
+          const entry = {
+            year: bucket === "holidays" ? `${edition.dd} ${edition.monthShort}` : `${edition.dd} ${edition.monthShort} ${year}`,
+            title,
+            desc,
+            tag,
+            url,
+            _score: score,
+            _year: Number(year) || 0,
+            _india: india
+          };
+          if (isPerson) peoplePool.push(entry);
+          else eventsPool.push(entry);
+        }
+      }
+
+      const sortFn = (a, b) => (b._score - a._score) || (a._year - b._year);
+      eventsPool.sort(sortFn);
+      peoplePool.sort(sortFn);
+
+      const picked = [];
+      const isDup = (cand) => picked.some((ex) => (ex._year === cand._year && overlap(ex.desc, cand.desc) >= 3) || ex.title.toLowerCase() === cand.title.toLowerCase());
+      for (const e of eventsPool) {
+        if (e._india && !isDup(e)) {
+          picked.push(e);
+          if (picked.filter((x) => x._india).length >= 2 || picked.length >= 4) break;
+        }
+      }
+      if (picked.length < 4 && peoplePool.length) {
+        const p = peoplePool.find((x) => !isDup(x));
+        if (p) picked.push(p);
+      }
+      for (const e of eventsPool) {
+        if (!e._india && e.tag === "Science & Space" && !isDup(e)) {
+          picked.push(e);
+          if (picked.length >= 4) break;
+        }
+      }
+      for (const e of eventsPool) {
+        if (picked.length >= 4) break;
+        if (!isDup(e)) picked.push(e);
+      }
+      for (const p of peoplePool) {
+        if (picked.length >= 4) break;
+        if (!isDup(p)) picked.push(p);
+      }
+      return picked.slice(0, 4).map(({ year, title, desc, tag, url }) => ({ year, title, desc, tag, url }));
+    }
+
+    async function tryLoadLiveHistoryFromWiki(edition) {
+      const cacheKey = `na_history_${edition.editionDayKey}`;
+      try {
+        const cached = JSON.parse(localStorage.getItem(cacheKey) || "null");
+        if (cached && cached.historyDateKey === edition.dateKey && Array.isArray(cached.historyEvents) && cached.historyEvents.length >= 3) {
+          caData = Object.assign({}, caData, cached);
+          renderHistoryPanels();
+          return;
+        }
+      } catch {
+        /* Ignore corrupt cache */
+      }
+
+      try {
+        const res = await fetch(`https://en.wikipedia.org/api/rest_v1/feed/onthisday/all/${edition.mm}/${edition.dd}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const json = await res.json();
+        const curated = curateHistoryFromWiki(json, edition);
+        if (curated.length >= 3) {
+          const histPayload = {
+            historyDateKey: edition.dateKey,
+            historyDisplayDate: edition.displayDayMonth,
+            historyEvents: curated
+          };
+          try { localStorage.setItem(cacheKey, JSON.stringify(histPayload)); } catch {}
+          caData = Object.assign({}, caData, histPayload);
+          renderHistoryPanels();
+        }
+      } catch {
+        /* Keep existing history items silently */
+      }
+    }
+
     async function tryLoadLiveCurrentAffairs() {
       if (NA_CONFIG.liveDemoMode) return;
+      const edition = getSixAmIstEdition();
+      activeSixAmEditionKey = edition.editionDayKey;
       const istNow = new Date(Date.now() + 5.5 * 3600 * 1000);
-      const istDayKey = istNow.toISOString().slice(0, 10);
+      const istDayKey = edition.editionDayKey;
 
       try {
         const res = await fetch(`./data/current-affairs.json?d=${istDayKey}`, { cache: "no-store" });
@@ -6167,6 +6463,11 @@
         }
       } catch {
         /* Keep embedded fallback data silently */
+      }
+
+      const historyFresh = caData.historyDateKey === edition.dateKey && Array.isArray(caData.historyEvents) && caData.historyEvents.length >= 3;
+      if (!historyFresh) {
+        tryLoadLiveHistoryFromWiki(edition);
       }
 
       if ((caData.updatedAtISO || "").slice(0, 10) === istDayKey) return;
@@ -6190,6 +6491,13 @@
         }
       } catch {
         /* Keep existing current affairs if RSS proxy is unreachable */
+      }
+    }
+
+    function checkSixAmRollover() {
+      const latest = getSixAmIstEdition().editionDayKey;
+      if (activeSixAmEditionKey && latest !== activeSixAmEditionKey) {
+        tryLoadLiveCurrentAffairs();
       }
     }
 
@@ -7255,6 +7563,7 @@
       updatePomoUI();
       initCampusGallery();
       tryLoadLiveCurrentAffairs();
+      setInterval(checkSixAmRollover, 60000);
     })();
   </script>
   <script type="module">
